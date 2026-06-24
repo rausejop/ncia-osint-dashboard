@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NCIA OSINT · Procurement Intelligence Console</title>
+<meta name="description" content="NATO NCIA procurement opportunities, OSINT and standards console." />
+
+<!-- Leaflet (tactical geo view) — vendored locally -->
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+
+<style>
+:root{
+  --bg:#080b12; --bg2:#0c111c; --panel:#0f1623; --panel2:#131c2c; --elev:#16213400;
+  --border:#1d2a3d; --border2:#27384f;
+  --text:#e7eef6; --muted:#8da0b8; --faint:#5f7характ; --faint:#5f7390;
+  --accent:#2f6fed; --accent-2:#21c7d6; --gold:#d4af37; --ok:#3fb950; --warn:#d29922; --danger:#e5484d;
+  --mono:ui-monospace,"Cascadia Code","Source Code Pro",Menlo,Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --r:10px; --shadow:0 8px 30px rgba(0,0,0,.35); --side:248px; --head:60px;
+}
+html[data-theme="light"]{
+  --bg:#eef2f7; --bg2:#e6ecf4; --panel:#ffffff; --panel2:#f4f7fb;
+  --border:#d6dee9; --border2:#c2cedd; --text:#0b1320; --muted:#56657c; --faint:#7d8aa0;
+  --accent:#1b56d6; --accent-2:#0a93a6; --gold:#9a7d1e; --shadow:0 8px 26px rgba(20,40,80,.12);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  background:radial-gradient(1200px 600px at 80% -10%, rgba(47,111,237,.10), transparent 60%) ,var(--bg);
+  color:var(--text);font-family:var(--sans);font-size:14px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;overflow:hidden;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:6px}
+::-webkit-scrollbar-track{background:transparent}
+
+/* ---------- Header ---------- */
+header{
+  height:var(--head);display:flex;align-items:center;gap:18px;padding:0 18px;
+  background:linear-gradient(180deg,var(--panel),var(--bg2));
+  border-bottom:1px solid var(--border);position:relative;z-index:30;
+}
+.brand{display:flex;align-items:center;gap:12px;min-width:var(--side);}
+.brand .logo{width:38px;height:38px;flex:none}
+.brand .titles b{font-weight:700;letter-spacing:.5px;font-size:15px;display:block;line-height:1}
+.brand .titles span{font-size:10.5px;color:var(--muted);letter-spacing:2.5px;text-transform:uppercase}
+.search{flex:1;max-width:560px;position:relative}
+.search input{
+  width:100%;height:38px;border-radius:var(--r);border:1px solid var(--border2);
+  background:var(--panel2);color:var(--text);padding:0 14px 0 38px;font-size:13.5px;outline:none;
+}
+.search input:focus{border-color:var(--accent)}
+.search svg{position:absolute;left:12px;top:11px;width:16px;height:16px;color:var(--muted)}
+.spacer{flex:1}
+.hbtn{
+  height:38px;min-width:38px;padding:0 12px;border-radius:var(--r);border:1px solid var(--border2);
+  background:var(--panel2);color:var(--text);font-weight:600;font-size:12.5px;display:inline-flex;
+  align-items:center;gap:8px;transition:.15s}
+.hbtn:hover{border-color:var(--accent);color:var(--accent)}
+.hbtn .pill{font-family:var(--mono);font-size:11px}
+.lang b{color:var(--accent)}
+
+/* ---------- Layout ---------- */
+.app{display:flex;height:calc(100% - var(--head))}
+nav{
+  width:var(--side);flex:none;background:linear-gradient(180deg,var(--panel),var(--bg2));
+  border-right:1px solid var(--border);padding:14px 10px;overflow-y:auto;display:flex;flex-direction:column;gap:4px
+}
+.nav-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--faint);padding:12px 10px 6px}
+.nav-item{
+  display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:8px;color:var(--muted);
+  font-weight:600;font-size:13.5px;border:1px solid transparent;transition:.12s;user-select:none
+}
+.nav-item:hover{background:var(--panel2);color:var(--text)}
+.nav-item.active{background:linear-gradient(90deg,rgba(47,111,237,.18),transparent);color:var(--text);border-color:var(--border2)}
+.nav-item.active .ico{color:var(--accent)}
+.nav-item .ico{width:18px;height:18px;flex:none;color:var(--faint)}
+.nav-item .badge{margin-left:auto;font-family:var(--mono);font-size:10.5px;background:var(--panel2);
+  border:1px solid var(--border2);padding:1px 7px;border-radius:20px;color:var(--muted)}
+nav .foot{margin-top:auto;padding:10px;font-size:10.5px;color:var(--faint);line-height:1.5}
+
+main{flex:1;overflow-y:auto;padding:22px 26px 60px;position:relative}
+.view{display:none;animation:fade .25s ease}
+.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.page-head{display:flex;align-items:flex-end;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.page-head h1{font-size:22px;margin:0;font-weight:700;letter-spacing:.3px}
+.page-head .sub{color:var(--muted);font-size:13px}
+.page-head .tag{font-family:var(--mono);font-size:11px;color:var(--accent-2);border:1px solid var(--border2);
+  padding:3px 9px;border-radius:20px;background:var(--panel)}
+
+/* ---------- Cards / grids ---------- */
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-bottom:20px}
+.kpi{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--border);
+  border-radius:var(--r);padding:16px 16px 14px;position:relative;overflow:hidden}
+.kpi::after{content:"";position:absolute;inset:0 0 auto auto;width:80px;height:80px;
+  background:radial-gradient(circle at 70% 20%,rgba(47,111,237,.20),transparent 70%)}
+.kpi .k-label{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted)}
+.kpi .k-val{font-size:26px;font-weight:700;margin-top:6px;font-variant-numeric:tabular-nums}
+.kpi .k-val small{font-size:13px;color:var(--muted);font-weight:600}
+.kpi .k-sub{font-size:11.5px;color:var(--faint);margin-top:2px}
+.kpi.accent{border-color:var(--accent)}
+
+.panel{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--border);
+  border-radius:var(--r);padding:16px 18px;margin-bottom:18px}
+.panel h3{margin:0 0 12px;font-size:14px;letter-spacing:.4px;display:flex;align-items:center;gap:9px}
+.panel h3 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+@media(max-width:1100px){.grid2{grid-template-columns:1fr}}
+
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--border);margin-bottom:16px;flex-wrap:wrap}
+.tab{padding:9px 14px;border-radius:8px 8px 0 0;color:var(--muted);font-weight:600;font-size:13px;border:1px solid transparent;border-bottom:none}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--text);background:var(--panel);border-color:var(--border);position:relative;top:1px}
+.subview{display:none}.subview.active{display:block}
+.chartbox{height:300px;position:relative}
+.chartbox.tall{height:380px}
+#map{height:440px;border-radius:var(--r);border:1px solid var(--border);z-index:1}
+#three-wrap{height:440px;border-radius:var(--r);border:1px solid var(--border);overflow:hidden;position:relative;background:#05080f}
+#three-wrap .hint{position:absolute;left:12px;bottom:10px;font-size:11px;color:var(--muted);font-family:var(--mono);z-index:2}
+
+/* ---------- Opportunity cards ---------- */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+.chip{padding:7px 13px;border-radius:20px;border:1px solid var(--border2);background:var(--panel);color:var(--muted);
+  font-weight:600;font-size:12.5px}
+.chip:hover{color:var(--text)}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip .c{font-family:var(--mono);opacity:.8;margin-left:6px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--border);
+  border-radius:var(--r);padding:15px 16px;display:flex;flex-direction:column;gap:10px;transition:.15s;cursor:pointer;position:relative}
+.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow)}
+.card .ref{font-family:var(--mono);font-size:11px;color:var(--accent-2)}
+.card .ttl{font-weight:650;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.card .val{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.card .val.na{color:var(--faint);font-weight:600;font-size:13px}
+.tagm{font-size:10.5px;font-weight:700;letter-spacing:.4px;padding:3px 8px;border-radius:6px;text-transform:uppercase}
+.m-RFI-RFBV{background:rgba(33,199,214,.14);color:var(--accent-2);border:1px solid rgba(33,199,214,.3)}
+.m-Competitive-Procurement{background:rgba(47,111,237,.14);color:#6f9bff;border:1px solid rgba(47,111,237,.3)}
+.m-ICB-BOA{background:rgba(212,175,55,.14);color:var(--gold);border:1px solid rgba(212,175,55,.3)}
+.daterow{display:flex;gap:10px;flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+.daterow b{color:var(--text);font-weight:600;font-variant-numeric:tabular-nums}
+.closing-soon{color:var(--danger)!important}
+
+/* ---------- Tables ---------- */
+table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+table.tbl th,table.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border)}
+table.tbl th{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--panel)}
+table.tbl tr:hover td{background:var(--panel2)}
+table.tbl td .mono{font-family:var(--mono);font-size:12px}
+.obl{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px}
+.obl.Mandatory{background:rgba(63,185,80,.15);color:var(--ok);border:1px solid rgba(63,185,80,.3)}
+.obl.Candidate{background:rgba(210,153,34,.15);color:var(--warn);border:1px solid rgba(210,153,34,.3)}
+.st{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px}
+.st.ok{background:rgba(63,185,80,.15);color:var(--ok)}
+.st.moved{background:rgba(229,72,77,.13);color:var(--danger)}
+.iconbtn{background:var(--panel2);border:1px solid var(--border2);border-radius:7px;color:var(--muted);
+  width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center}
+.iconbtn:hover{color:var(--accent);border-color:var(--accent)}
+.btn{height:36px;padding:0 15px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;font-weight:650;font-size:13px;display:inline-flex;align-items:center;gap:8px}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.sec{background:var(--panel2);border-color:var(--border2);color:var(--text)}
+.btn:hover{filter:brightness(1.08)}
+
+/* ---------- Drawer (opportunity detail) ---------- */
+.scrim{position:fixed;inset:0;background:rgba(2,5,12,.6);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:.2s;z-index:40}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:560px;max-width:94vw;background:var(--panel);
+  border-left:1px solid var(--border2);box-shadow:var(--shadow);transform:translateX(100%);transition:.25s cubic-bezier(.2,.8,.2,1);z-index:41;display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.drawer .dh{padding:18px 20px;border-bottom:1px solid var(--border);display:flex;gap:12px;align-items:flex-start}
+.drawer .dh .ttl{font-weight:700;font-size:16px;line-height:1.35}
+.drawer .db{padding:20px;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+.drawer .close{margin-left:auto;font-size:22px;color:var(--muted);background:none;border:none;line-height:1}
+.field{display:grid;grid-template-columns:1fr;gap:3px}
+.field .l{font-size:10.5px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.field .v{font-size:13.5px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.desc{font-size:13.5px;line-height:1.6;color:var(--text)}
+.drawer .da{padding:16px 20px;border-top:1px solid var(--border);display:flex;gap:10px;flex-wrap:wrap}
+
+.note{font-size:12.5px;color:var(--muted);background:var(--panel2);border:1px solid var(--border);
+  border-left:3px solid var(--accent);border-radius:8px;padding:11px 14px;line-height:1.55}
+.note.warn{border-left-color:var(--warn)}
+.row-actions{display:flex;gap:6px}
+.empty{padding:40px;text-align:center;color:var(--faint)}
+.inp{height:34px;border-radius:7px;border:1px solid var(--border2);background:var(--panel2);color:var(--text);padding:0 10px;font-size:13px;width:100%}
+textarea.inp{height:auto;padding:8px 10px;min-height:64px;resize:vertical}
+.formgrid{display:grid;grid-template-columns:140px 1fr;gap:10px 14px;align-items:center}
+.badge-soft{font-family:var(--mono);font-size:11px;color:var(--muted);background:var(--panel2);border:1px solid var(--border2);padding:2px 8px;border-radius:6px}
+
+/* viewpoint grid */
+.vp-grid{overflow:auto}
+.vp-grid table{border-collapse:collapse;width:100%;min-width:680px}
+.vp-grid th,.vp-grid td{border:1px solid var(--border);padding:8px;text-align:center;font-size:12px}
+.vp-grid th{background:var(--panel2);color:var(--muted)}
+.vp-grid td.rowh{background:var(--panel2);font-weight:700;text-align:left;color:var(--text)}
+.vp-grid td .cell{font-family:var(--mono);font-size:11px;color:var(--accent-2)}
+.comp-card{border:1px solid var(--border);border-radius:var(--r);padding:14px;background:var(--panel2)}
+.comp-card h4{margin:0 0 6px;font-size:13.5px}
+.comp-card p{margin:0;font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="https://www.ncia.nato.int/" target="_blank" rel="noopener" title="ncia.nato.int" style="text-decoration:none;color:inherit">
+    <svg class="logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="NCIA">
+      <circle cx="32" cy="32" r="30" stroke="var(--accent)" stroke-width="2.5" fill="var(--panel)"/>
+      <circle cx="32" cy="32" r="22" stroke="var(--border2)" stroke-width="1"/>
+      <path d="M32 6 L34 30 L58 32 L34 34 L32 58 L30 34 L6 32 L30 30 Z" fill="var(--accent)"/>
+      <path d="M32 14 L33 31 L50 32 L33 33 L32 50 L31 33 L14 32 L31 31 Z" fill="var(--accent-2)" opacity=".8"/>
+      <circle cx="32" cy="32" r="3" fill="var(--gold)"/>
+    </svg>
+    <div class="titles">
+      <b>NCIA · OSINT</b>
+      <span data-i18n="brandSub">Procurement Intelligence</span>
+    </div>
+  </a>
+
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    <input id="globalSearch" type="search" autocomplete="off" />
+  </div>
+
+  <div class="spacer"></div>
+
+  <button class="hbtn lang" id="langBtn" title="Language">
+    <span id="langLabel"><b>ES</b> · EN</span>
+  </button>
+  <button class="hbtn" id="themeBtn" title="Theme">
+    <svg id="themeIcon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"></svg>
+    <span id="themeLabel"></span>
+  </button>
+</header>
+
+<div class="app">
+  <nav id="nav">
+    <div class="nav-label" data-i18n="navOverview">Overview</div>
+    <div class="nav-item active" data-view="dashboard"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span data-i18n="navDashboard">Dashboard</span></div>
+    <div class="nav-item" data-view="news"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span data-i18n="navNews">News</span></div>
+
+    <div class="nav-label" data-i18n="navBusiness">Business</div>
+    <div class="nav-item" data-view="opportunities"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18v13H3z"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span data-i18n="navOpps">RFI &amp; Opportunities</span><span class="badge" id="badgeOpps">0</span></div>
+    <div class="nav-item" data-view="coop"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg><span data-i18n="navCoop">Cooperation Portal</span></div>
+
+    <div class="nav-label" data-i18n="navAssurance">Assurance / GRC</div>
+    <div class="nav-item" data-view="cis"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="navCis">CIS Security Assessment</span></div>
+
+    <div class="nav-label" data-i18n="navStandards">Standards &amp; OSINT</div>
+    <div class="nav-item" data-view="nisp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v18H6a2 2 0 0 1-2-2z"/><path d="M9 7h7M9 11h7"/></svg><span>NISP Baseline 16</span></div>
+    <div class="nav-item" data-view="naf"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>NAF v4.1</span></div>
+    <div class="nav-item" data-view="osint"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>OSINT</span><span class="badge" id="badgeOsint">0</span></div>
+
+    <div class="nav-label" data-i18n="navReference">NATO Reference</div>
+    <div class="nav-item" data-view="purpose"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="navPurpose">NATO's Purpose</span></div>
+    <div class="nav-item" data-view="structure"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v6M6 21v-6M18 21v-6M6 15a6 6 0 0 1 12 0"/><circle cx="12" cy="3" r="1.6"/><circle cx="6" cy="21" r="1.6"/><circle cx="18" cy="21" r="1.6"/></svg><span data-i18n="navStructure">NATO Structure</span></div>
+    <div class="nav-item" data-view="milcom"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg><span data-i18n="navMilcom">Military Command</span></div>
+    <div class="nav-item" data-view="force"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg><span data-i18n="navForce">NATO Force Model</span></div>
+    <div class="nav-item" data-view="capdev"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l3-3 3 3 5-6"/></svg><span data-i18n="navCapdev">Capability Development</span></div>
+    <div class="nav-item" data-view="members"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span data-i18n="navMembers">Member Countries</span><span class="badge" id="badgeMembers">0</span></div>
+    <div class="nav-item" data-view="bodies"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="navBodies">NATO Bodies</span><span class="badge" id="badgeBodies">0</span></div>
+    <div class="nav-item" data-view="texts"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg><span data-i18n="navTexts">Official Texts</span></div>
+    <div class="nav-item" data-view="acronyms"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V5h16v2M9 20h6M12 5v15"/><path d="M5 12h3M16 12h3"/></svg><span>Acronyms</span><span class="badge" id="badgeAcr">0</span></div>
+
+    <div class="nav-label" data-i18n="navSystem">System</div>
+    <div class="nav-item" data-view="config"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-2.82 1.17V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 8 19.4l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09A1.65 1.65 0 0 0 15 4.6a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9z"/></svg><span data-i18n="navConfig">Configuration</span></div>
+
+    <div class="foot">
+      <span data-i18n="footSource">Source</span>: ncia.nato.int<br/>
+      <span id="footGen"></span>
+    </div>
+  </nav>
+
+  <main id="main"><!-- views injected --></main>
+</div>
+
+<!-- Opportunity drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+
+<!-- libs — vendored locally (no CDN dependency, offline-capable) -->
+<script src="vendor/chart.umd.min.js"></script>
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="vendor/OrbitControls.js"></script>
+
+<!-- data + app -->
+<script src="data/ncia-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

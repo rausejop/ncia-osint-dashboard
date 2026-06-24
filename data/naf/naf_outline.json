@@ -1,0 +1,163 @@
+{
+  "source": "NATO-Architecture-Framework-v4-1-en.pdf",
+  "characters": 15003320,
+  "viewpointCount": 39,
+  "viewpoints": [
+    {
+      "id": "L1",
+      "label": "L o g i c a l T a x o no m y"
+    },
+    {
+      "id": "L2",
+      "label": "L o g i c a l S t r uc t u r e"
+    },
+    {
+      "id": "L3",
+      "label": "L o g i c a l I nt e r a c t i o ns"
+    },
+    {
+      "id": "L4",
+      "label": "L o gi c a l A c t i v it ie s"
+    },
+    {
+      "id": "L5",
+      "label": "Lo g i c a l S ta te s"
+    },
+    {
+      "id": "L7",
+      "label": "I nf o r m a t i o n Mo de l"
+    },
+    {
+      "id": "L8",
+      "label": "L o g i c a l C o ns t r a i nt s"
+    },
+    {
+      "id": "A1",
+      "label": "Me t a da t a D e f i n i t i o ns"
+    },
+    {
+      "id": "A2",
+      "label": "A r c hi t e c t ur e P r o duc t s"
+    },
+    {
+      "id": "A3",
+      "label": "A r c hi t e c t ur e C o r r e s po nde nc e"
+    },
+    {
+      "id": "A4",
+      "label": "A r c hi t e c t ur e Me t ho l o g y"
+    },
+    {
+      "id": "A5",
+      "label": "A r c h i te c tu r e S ta tu s"
+    },
+    {
+      "id": "A6",
+      "label": "A r c hi t e c t ur e Ve r s i o ns"
+    },
+    {
+      "id": "A7",
+      "label": "A r c hi t e c t ur e Me t a da t a"
+    },
+    {
+      "id": "A8",
+      "label": "A r c hi t e c t ur e S t a nda r d s"
+    },
+    {
+      "id": "C1",
+      "label": "CAP AB I L I T Y T AXO N O M Y P ur po s e U sa g e & C o n"
+    },
+    {
+      "id": "C2",
+      "label": "EN TER P R IS E V I S IO N P ur po s e U sa g e & C o n c e"
+    },
+    {
+      "id": "C3",
+      "label": "C A P A BIL IT Y D EP EN D EN C I E S P ur po s e U sa g e"
+    },
+    {
+      "id": "C4",
+      "label": "S T ANDARD P RO C E S S E S P ur po s e U sa g e & C o n c"
+    },
+    {
+      "id": "C5",
+      "label": "EF F EC TS P ur po s e U sa g e & C o n c e r n s Ad d r e"
+    },
+    {
+      "id": "C7",
+      "label": "P ER F O R MA N C E C R I TER IA P ur po s e U sa g e & C o"
+    },
+    {
+      "id": "C8",
+      "label": "P L ANNI NG CO NS T R AI NT S P ur po s e U sa g e & C o n"
+    },
+    {
+      "id": "L6",
+      "label": "LO G IC A L S EQ U EN C E P ur po s e U sa g e & C o n c e"
+    },
+    {
+      "id": "S2",
+      "label": "S e rv i c e S t r u c t u r e v ie w p o in t"
+    },
+    {
+      "id": "P8",
+      "label": "Resource Constraints"
+    },
+    {
+      "id": "P7",
+      "label": "Data Model"
+    },
+    {
+      "id": "P6",
+      "label": "Resource Sequence"
+    },
+    {
+      "id": "P5",
+      "label": "Resource States"
+    },
+    {
+      "id": "P4",
+      "label": "Activity to Function Mapping"
+    },
+    {
+      "id": "P3",
+      "label": "Resource Interactions"
+    },
+    {
+      "id": "P2",
+      "label": "Resource Structure"
+    },
+    {
+      "id": "P1",
+      "label": "Resource Taxonomy"
+    },
+    {
+      "id": "S1",
+      "label": "Service to Capability Mapping"
+    },
+    {
+      "id": "S8",
+      "label": "Service Constraints"
+    },
+    {
+      "id": "S7",
+      "label": "Service Interface Parameters"
+    },
+    {
+      "id": "S6",
+      "label": "Service Sequence"
+    },
+    {
+      "id": "S5",
+      "label": "Service States"
+    },
+    {
+      "id": "S4",
+      "label": "Service Functions"
+    },
+    {
+      "id": "S3",
+      "label": "Service Interfaces"
+    }
+  ]
+}

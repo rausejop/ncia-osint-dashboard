@@ -1,0 +1,236 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:nisp",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:nisp/user-apps/RFC_5321",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "User Applications",
+        "es": "Aplicaciones de Usuario"
+      },
+      "identifier": "RFC 5321",
+      "title": {
+        "en": "Simple Mail Transfer Protocol (SMTP)",
+        "es": "Protocolo Simple de Transferencia de Correo (SMTP)"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/user-apps/RFC_9110",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "User Applications",
+        "es": "Aplicaciones de Usuario"
+      },
+      "identifier": "RFC 9110",
+      "title": {
+        "en": "HTTP Semantics",
+        "es": "Semántica HTTP"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/user-apps/STANAG_4406",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "User Applications",
+        "es": "Aplicaciones de Usuario"
+      },
+      "identifier": "STANAG 4406",
+      "title": {
+        "en": "Military Message Handling System (MMHS)",
+        "es": "Sistema Militar de Tratamiento de Mensajes (MMHS)"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/geo/OGC_WMS_1.3.0",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Geospatial / GIS",
+        "es": "Geoespacial / GIS"
+      },
+      "identifier": "OGC WMS 1.3.0",
+      "title": {
+        "en": "Web Map Service",
+        "es": "Servicio Web de Mapas"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/geo/OGC_WFS_2.0",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Geospatial / GIS",
+        "es": "Geoespacial / GIS"
+      },
+      "identifier": "OGC WFS 2.0",
+      "title": {
+        "en": "Web Feature Service",
+        "es": "Servicio Web de Entidades"
+      },
+      "ncia:obligation": "Candidate"
+    },
+    {
+      "@id": "ncia:nisp/geo/STANAG_2586",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Geospatial / GIS",
+        "es": "Geoespacial / GIS"
+      },
+      "identifier": "STANAG 2586",
+      "title": {
+        "en": "Geospatial Information Framework (GeoMeta)",
+        "es": "Marco de Información Geoespacial (GeoMeta)"
+      },
+      "ncia:obligation": "Candidate"
+    },
+    {
+      "@id": "ncia:nisp/messaging/STANAG_5527_(ADatP-3)",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Information Exchange / Messaging",
+        "es": "Intercambio de Información / Mensajería"
+      },
+      "identifier": "STANAG 5527 (ADatP-3)",
+      "title": {
+        "en": "NATO Message Text Formatting System (FORMETS)",
+        "es": "Sistema de Formateo de Texto de Mensajes OTAN (FORMETS)"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/messaging/MIP_/_JC3IEDM",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Information Exchange / Messaging",
+        "es": "Intercambio de Información / Mensajería"
+      },
+      "identifier": "MIP / JC3IEDM",
+      "title": {
+        "en": "Joint C3 Information Exchange Data Model",
+        "es": "Modelo de Datos de Intercambio de Información C3 Conjunto"
+      },
+      "ncia:obligation": "Candidate"
+    },
+    {
+      "@id": "ncia:nisp/messaging/NVG_2.0",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Information Exchange / Messaging",
+        "es": "Intercambio de Información / Mensajería"
+      },
+      "identifier": "NVG 2.0",
+      "title": {
+        "en": "NATO Vector Graphics",
+        "es": "Gráficos Vectoriales OTAN"
+      },
+      "ncia:obligation": "Candidate"
+    },
+    {
+      "@id": "ncia:nisp/comms/IETF_IPv6",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Communications Services",
+        "es": "Servicios de Comunicaciones"
+      },
+      "identifier": "IETF IPv6",
+      "title": {
+        "en": "Internet Protocol version 6",
+        "es": "Protocolo de Internet versión 6"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/comms/STANAG_4677",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Communications Services",
+        "es": "Servicios de Comunicaciones"
+      },
+      "identifier": "STANAG 4677",
+      "title": {
+        "en": "Dismounted Soldier Systems interoperability",
+        "es": "Interoperabilidad de Sistemas del Soldado a Pie"
+      },
+      "ncia:obligation": "Candidate"
+    },
+    {
+      "@id": "ncia:nisp/comms/STANAG_5066",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Communications Services",
+        "es": "Servicios de Comunicaciones"
+      },
+      "identifier": "STANAG 5066",
+      "title": {
+        "en": "HF Data Communications",
+        "es": "Comunicaciones de Datos HF"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/security/RFC_5246_/_TLS_1.2+",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Security Services",
+        "es": "Servicios de Seguridad"
+      },
+      "identifier": "RFC 5246 / TLS 1.2+",
+      "title": {
+        "en": "Transport Layer Security",
+        "es": "Seguridad de la Capa de Transporte"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/security/X.509_v3",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Security Services",
+        "es": "Servicios de Seguridad"
+      },
+      "identifier": "X.509 v3",
+      "title": {
+        "en": "Public Key Infrastructure Certificates",
+        "es": "Certificados de Infraestructura de Clave Pública"
+      },
+      "ncia:obligation": "Mandatory"
+    },
+    {
+      "@id": "ncia:nisp/security/ADatP-4774_/_4778",
+      "@type": "ncia:InteroperabilityStandard",
+      "ncia:serviceArea": {
+        "en": "Security Services",
+        "es": "Servicios de Seguridad"
+      },
+      "identifier": "ADatP-4774 / 4778",
+      "title": {
+        "en": "Confidentiality Metadata Labelling",
+        "es": "Etiquetado de Metadatos de Confidencialidad"
+      },
+      "ncia:obligation": "Candidate"
+    }
+  ]
+}

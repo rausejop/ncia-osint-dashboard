@@ -1,0 +1,10 @@
+# Test / scratch artifacts
+.playwright-mcp/
+*.log
+*.tmp
+ncia_pdfs_b64.json
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

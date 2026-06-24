@@ -1,0 +1,469 @@
+{
+  "config": {
+    "links": [
+      {
+        "id": "coi-portal",
+        "label": { "en": "COI Cooperation Portal", "es": "Portal de Cooperación COI" },
+        "url": "https://coi.nato.int/SiteAssets/Forms/AllItems.aspx?RootFolder=%2fSiteAssets%2fNCIA%2eDNBL%2eServiceCatalogue&FolderCTID=0x012000C421A026D0497C4ABC5CFE59D6E41ADB#InplviewHash0c0b7232-2167-471e-bc8c-2382e94278f9=FolderCTID%3D0x012000C421A026D0497C4ABC5CFE59D6E41ADB-SortField%3DModified-SortDir%3DDesc",
+        "note": { "en": "SharePoint portal (NATO authentication required).", "es": "Portal SharePoint (requiere autenticación NATO)." }
+      },
+      {
+        "id": "costed-catalogue",
+        "label": { "en": "Costed Customer Services Catalogue", "es": "Catálogo de Servicios al Cliente con Costes" },
+        "url": "https://coi.nato.int/SiteAssets/NCIA.DNBL.ServiceCatalogue/NCI%20Agency%20Pilot%20Services%20Cost%20Sheet%202026%20v10.2.pdf",
+        "note": { "en": "NCI Agency Pilot Services Cost Sheet 2026 v10.2 (PDF). A local copy is stored under pdfs/external/.", "es": "Hoja de Costes de Servicios Piloto de la NCI Agency 2026 v10.2 (PDF). Copia local en pdfs/external/." },
+        "localCopy": "pdfs/external/NCI-Agency-Pilot-Services-Cost-Sheet-2026-v10.2.pdf"
+      },
+      {
+        "id": "nisp",
+        "label": { "en": "NATO Interoperability Standards & Profiles (NISP)", "es": "Normas y Perfiles de Interoperabilidad OTAN (NISP)" },
+        "url": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+        "note": { "en": "NISP Baseline 16 Catalogue (5 Sep 2024). Restricted host (HTTP 403 from public internet). Place the PDF in data/nisp/ to parse it locally with scripts/parse_nisp.py.", "es": "Catálogo NISP Baseline 16 (5 sep 2024). Host restringido (HTTP 403 desde Internet público). Coloque el PDF en data/nisp/ para procesarlo localmente con scripts/parse_nisp.py." }
+      },
+      {
+        "id": "naf",
+        "label": { "en": "NATO Architecture Framework (NAF) v4.1", "es": "Marco de Arquitectura OTAN (NAF) v4.1" },
+        "url": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf",
+        "note": { "en": "Reference page: https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc/nato-architecture-framework-version . A local copy is stored under data/naf/.", "es": "Página de referencia: https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc/nato-architecture-framework-version . Copia local en data/naf/." },
+        "localCopy": "data/naf/NATO-Architecture-Framework-v4-1-en.pdf"
+      }
+    ]
+  },
+
+  "cooperationPortal": {
+    "sourceUrl": "https://coi.nato.int/SiteAssets/Forms/AllItems.aspx?RootFolder=%2fSiteAssets%2fNCIA%2eDNBL%2eServiceCatalogue",
+    "note": {
+      "en": "The COI Cooperation Portal (NCIA.DNBL.ServiceCatalogue) is a NATO SharePoint library requiring authentication. The rows below are editable (add / edit / delete) and persist in your browser (localStorage). Seeded with the known Costed Customer Services Catalogue document.",
+      "es": "El Portal de Cooperación COI (NCIA.DNBL.ServiceCatalogue) es una biblioteca SharePoint de la OTAN que requiere autenticación. Las filas siguientes son editables (añadir / editar / eliminar) y se conservan en su navegador (localStorage). Precargado con el documento conocido del Catálogo de Servicios al Cliente con Costes."
+    },
+    "items": [
+      {
+        "name": "NCI Agency Pilot Services Cost Sheet 2026 v10.2.pdf",
+        "version": "10.2",
+        "modified": "2026-01-15",
+        "modifiedBy": "NCIA DNBL Service Catalogue",
+        "url": "https://coi.nato.int/SiteAssets/NCIA.DNBL.ServiceCatalogue/NCI%20Agency%20Pilot%20Services%20Cost%20Sheet%202026%20v10.2.pdf",
+        "localCopy": "pdfs/external/NCI-Agency-Pilot-Services-Cost-Sheet-2026-v10.2.pdf"
+      }
+    ]
+  },
+
+  "osint": {
+    "query": "site:ncia.nato.int filetype:pdf",
+    "googleUrl": "https://www.google.com/search?q=site%3Ancia.nato.int+filetype%3Apdf",
+    "note": {
+      "en": "Open-source results from the Google dork site:ncia.nato.int filetype:pdf. Each PDF link discovered is stored below. The table is extensible from the Settings chapter or via scripts/osint_collect.py.",
+      "es": "Resultados de fuentes abiertas del dork de Google site:ncia.nato.int filetype:pdf. Cada enlace PDF descubierto se almacena abajo. La tabla es ampliable desde el capítulo Configuración o con scripts/osint_collect.py."
+    },
+    "items": [
+      { "title": { "en": "NCI Agency Annual Report 2024", "es": "Informe Anual NCI Agency 2024" }, "category": "Publications", "url": "https://www.ncia.nato.int/resources/site1/General/about_us/publications/ncia_annual_report_2024_final_digital.pdf", "status": "ok" },
+      { "title": { "en": "NCI Agency Annual Report 2021", "es": "Informe Anual NCI Agency 2021" }, "category": "Publications", "url": "https://www.ncia.nato.int/resources/site1/general/about_us/publications/nci_agency_annual_report_2021.pdf", "status": "ok" },
+      { "title": { "en": "NCI Academy Cyberspace Learning Catalogue 2024 v8", "es": "Catálogo de Formación en Ciberespacio NCI Academy 2024 v8" }, "category": "Training", "url": "https://www.ncia.nato.int/resources/site1/general/what%20we%20do/nci%20academy/nci_academy_cyberspace_learning_catalogue_2024_v8.pdf", "status": "ok" },
+      { "title": { "en": "Technology Strategy towards 2030", "es": "Estrategia Tecnológica hacia 2030" }, "category": "Strategy", "url": "https://www.ncia.nato.int/resources/site1/General/newsroom/publications/Public_NCIA_Technology%20Strategy_external_v6%20-%20digital.pdf", "status": "ok" },
+      { "title": { "en": "NCIA Organizational Chart", "es": "Organigrama NCIA" }, "category": "Organization", "url": "https://www.ncia.nato.int/resources/site1/general/ncia-org-chart.pdf", "status": "ok", "localCopy": "pdfs/external/ncia_org_chart.pdf" },
+      { "title": { "en": "NCI Agency Communicator (March 2015)", "es": "NCI Agency Communicator (marzo 2015)" }, "category": "Publications", "url": "https://www.ncia.nato.int/resources/site1/general/about_us/communicator/2015_03_nci_agency_communicator.pdf", "status": "ok" },
+      { "title": { "en": "Biography — Antonio Calderón", "es": "Biografía — Antonio Calderón" }, "category": "Biography", "url": "https://www.ncia.nato.int/resources/site1/General/about_us/bio/bio_antonio_calderon.pdf", "status": "ok" },
+      { "title": { "en": "Biography — Wiebe Nauta", "es": "Biografía — Wiebe Nauta" }, "category": "Biography", "url": "https://www.ncia.nato.int/resources/site1/general/about_us/bio/bio_wiebe_nauta.pdf", "status": "ok" },
+      { "title": { "en": "Job Description — Engineer (Functional Area Services)", "es": "Descripción de Puesto — Ingeniero (Functional Area Services)" }, "category": "Careers", "url": "https://www.ncia.nato.int/resources/site1/general/employment/Job_Descriptions/200342_JD_Engineer%20(Functional%20Area%20Services)_A2.pdf", "status": "ok" },
+      { "title": { "en": "Speakers and Biographies — NATO Edge 22", "es": "Ponentes y Biografías — NATO Edge 22" }, "category": "Events", "url": "https://www.ncia.nato.int/resources/site1/general/business/natoedge/speakersnatoedge22.pdf", "status": "ok" },
+      { "title": { "en": "NFPF General Terms and Conditions (web)", "es": "Términos y Condiciones Generales NFPF (web)" }, "category": "Business", "url": "https://www.ncia.nato.int/resources/site1/general/business/nfpf/20210406_nfpf_general_terms_and_conditions_for_web.pdf", "status": "ok" },
+      { "title": { "en": "NFPF General Terms and Conditions (Dec 2023)", "es": "Términos y Condiciones Generales NFPF (dic 2023)" }, "category": "Business", "url": "https://www.ncia.nato.int/resources/site1/general/business/nfpf/nfpf-general-terms-and-conditions_dec2023.pdf", "status": "ok" },
+      { "title": { "en": "NFPF Leaflet (Nov 2020)", "es": "Folleto NFPF (nov 2020)" }, "category": "Business", "url": "https://www.ncia.nato.int/resources/site1/general/business/nfpf/20201104_nfpf_leaflet.pdf", "status": "ok" },
+      { "title": { "en": "NITEC19 — Business Opportunities in Network Services & IT Infrastructure", "es": "NITEC19 — Oportunidades de Negocio en Servicios de Red e Infraestructura TI" }, "category": "Business", "url": "https://www.ncia.nato.int/resources/site1/general/business/future/nitec19-business-opportunities-in-network-services-and-it-infrastructure.pdf", "status": "ok" },
+      { "title": { "en": "NATO Supply Chain Security Requirements (NSCSR) — excerpt", "es": "Requisitos de Seguridad de la Cadena de Suministro OTAN (NSCSR) — extracto" }, "category": "Policy", "url": "https://www.ncia.nato.int/resources/site1/general/business/policies-regulations/20170330_nscsr.pdf", "status": "ok" },
+      { "title": { "en": "NCI Agency Supplier Code of Conduct", "es": "Código de Conducta de Proveedores NCI Agency" }, "category": "Policy", "url": "https://www.ncia.nato.int/resources/site1/general/business/coc/suppliercodeofconduct.pdf", "status": "ok" },
+      { "title": { "en": "NATO Space Pitch Day 2021 — Terms of Reference", "es": "NATO Space Pitch Day 2021 — Términos de Referencia" }, "category": "Events", "url": "https://www.ncia.nato.int/resources/site1/general/business/nato_space_pitch_day_2021_tor.pdf", "status": "ok" },
+      { "title": { "en": "LTX 2020 RFI v4", "es": "LTX 2020 RFI v4" }, "category": "Business", "url": "https://ncia.nato.int/Industry/Documents/LTX%202020%20RFI%20v4.pdf", "status": "moved" },
+      { "title": { "en": "MS-CO-14892 KMSHACA — Bulletin Board (final)", "es": "MS-CO-14892 KMSHACA — Tablón de Anuncios (final)" }, "category": "Business", "url": "https://www.ncia.nato.int/Industry/Documents/MS-CO-%2014892%20-KMSHACA%20-%20for%20bulletin%20board%20final.pdf", "status": "moved" }
+    ]
+  },
+
+  "naf": {
+    "sourceUrl": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf",
+    "referenceUrl": "https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc/nato-architecture-framework-version",
+    "localCopy": "data/naf/NATO-Architecture-Framework-v4-1-en.pdf",
+    "version": "4.1",
+    "governance": { "en": "Maintained by the Architecture Capability Team (ACaT) under the Digital Policy Committee (DPC).", "es": "Mantenido por el Architecture Capability Team (ACaT) bajo el Digital Policy Committee (DPC)." },
+    "summary": {
+      "en": "The NATO Architecture Framework Version 4.1 (NAFv4.1) is the standard for developing and describing enterprise architectures for both military and business use across NATO. It standardises how architecture artefacts are produced and communicated, so that capability planners, operational staff, systems engineers and procurement teams share one coherent description of the enterprise.",
+      "es": "El Marco de Arquitectura OTAN Versión 4.1 (NAFv4.1) es el estándar para desarrollar y describir arquitecturas empresariales de uso militar y de negocio en toda la OTAN. Estandariza cómo se producen y comunican los artefactos de arquitectura, de modo que planificadores de capacidades, personal operativo, ingenieros de sistemas y equipos de adquisición compartan una descripción coherente de la organización."
+    },
+    "components": [
+      { "key": "Methodology", "name": { "en": "Methodology", "es": "Metodología" }, "desc": { "en": "Guidance for developing architectures and running architecture projects (the Architecture Development Method).", "es": "Guía para desarrollar arquitecturas y ejecutar proyectos de arquitectura (Método de Desarrollo de Arquitectura)." } },
+      { "key": "Viewpoints", "name": { "en": "Viewpoints", "es": "Puntos de Vista" }, "desc": { "en": "Conventions for the construction, interpretation and use of architecture views to communicate the enterprise architecture to different stakeholders.", "es": "Convenciones para la construcción, interpretación y uso de vistas de arquitectura para comunicar la arquitectura empresarial a distintos interesados." } },
+      { "key": "MetaModel", "name": { "en": "Meta-Model (NMM)", "es": "Meta-Modelo (NMM)" }, "desc": { "en": "The NATO Meta-Model: commercial meta-models (UAF, ArchiMate) aligned with NATO policy that define the elements and relationships used in views.", "es": "El Meta-Modelo OTAN: meta-modelos comerciales (UAF, ArchiMate) alineados con la política OTAN que definen los elementos y relaciones usados en las vistas." } },
+      { "key": "Supporting", "name": { "en": "Supporting Material", "es": "Material de Apoyo" }, "desc": { "en": "Glossary, references, bibliography and modelling guidelines (UAF DMM and ArchiMate).", "es": "Glosario, referencias, bibliografía y guías de modelado (UAF DMM y ArchiMate)." } }
+    ],
+    "gridNote": {
+      "en": "NAFv4 organises viewpoints in a grid. Rows are subject areas (the 'what'); columns are aspects (the 'how it is described'). A viewpoint is identified by its row letter + column number, e.g. C1 = Capability Taxonomy, L2 = Logical Structure, P3 = Programme Connectivity.",
+      "es": "NAFv4 organiza los puntos de vista en una rejilla. Las filas son áreas temáticas (el 'qué'); las columnas son aspectos (el 'cómo se describe'). Un punto de vista se identifica por su letra de fila + número de columna, p. ej. C1 = Taxonomía de Capacidades, L2 = Estructura Lógica, P3 = Conectividad de Programa." },
+    "rows": [
+      { "code": "A", "name": { "en": "Architecture Meta-data (All Views)", "es": "Metadatos de Arquitectura (Todas las Vistas)" } },
+      { "code": "C", "name": { "en": "Capability", "es": "Capacidad" } },
+      { "code": "O", "name": { "en": "Operational / Concepts", "es": "Operacional / Conceptos" } },
+      { "code": "S", "name": { "en": "Service Specification", "es": "Especificación de Servicios" } },
+      { "code": "L", "name": { "en": "Logical (Resource Specification)", "es": "Lógico (Especificación de Recursos)" } },
+      { "code": "P", "name": { "en": "Programme", "es": "Programa" } },
+      { "code": "T", "name": { "en": "Technical / Standards", "es": "Técnico / Normas" } }
+    ],
+    "cols": [
+      { "code": "1", "name": { "en": "Taxonomy", "es": "Taxonomía" } },
+      { "code": "2", "name": { "en": "Structure", "es": "Estructura" } },
+      { "code": "3", "name": { "en": "Connectivity", "es": "Conectividad" } },
+      { "code": "4", "name": { "en": "Processes / Behaviour", "es": "Procesos / Comportamiento" } },
+      { "code": "5", "name": { "en": "States", "es": "Estados" } },
+      { "code": "6", "name": { "en": "Sequences", "es": "Secuencias" } },
+      { "code": "7", "name": { "en": "Information / Data", "es": "Información / Datos" } },
+      { "code": "8", "name": { "en": "Constraints", "es": "Restricciones" } }
+    ],
+    "viewpointsSample": [
+      { "id": "A1", "name": { "en": "Architecture Principles", "es": "Principios de Arquitectura" } },
+      { "id": "Cv1", "name": { "en": "Capability Taxonomy", "es": "Taxonomía de Capacidades" } },
+      { "id": "Cv2", "name": { "en": "Enterprise Vision", "es": "Visión Empresarial" } },
+      { "id": "Cv4", "name": { "en": "Capability Dependencies", "es": "Dependencias de Capacidades" } },
+      { "id": "Ov1", "name": { "en": "High-Level Operational Concept", "es": "Concepto Operacional de Alto Nivel" } },
+      { "id": "Ov2", "name": { "en": "Operational Nodes / Connectivity", "es": "Nodos Operacionales / Conectividad" } },
+      { "id": "Sv1", "name": { "en": "Service Taxonomy", "es": "Taxonomía de Servicios" } },
+      { "id": "Lv2", "name": { "en": "Logical Scenario / Resource Structure", "es": "Escenario Lógico / Estructura de Recursos" } },
+      { "id": "Pv2", "name": { "en": "Programme Timelines", "es": "Cronogramas de Programa" } },
+      { "id": "Tv1", "name": { "en": "Standards Profile", "es": "Perfil de Normas" } }
+    ]
+  },
+
+  "nisp": {
+    "sourceUrl": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+    "localFolder": "data/nisp/",
+    "baseline": "16",
+    "date": "2024-09-05",
+    "standard": "ADatP-34",
+    "parsed": false,
+    "summary": {
+      "en": "The NATO Interoperability Standards and Profiles (NISP, ADatP-34) provides the minimum set of standards and profiles needed to achieve interoperability across NATO Communication and Information Systems. Baseline 16 (5 Sep 2024) is structured in three volumes — Volume 1 (Management/Introduction), Volume 2 (Standards catalogue: Mandatory & Candidate), Volume 3 (Profiles) — and is organised along the C3 Taxonomy. The catalogue PDF is hosted on a restricted NATO host; the representative entries below illustrate the structure. Place the official PDF in data/nisp/ and run scripts/parse_nisp.py to populate the full catalogue.",
+      "es": "Las Normas y Perfiles de Interoperabilidad de la OTAN (NISP, ADatP-34) proporcionan el conjunto mínimo de normas y perfiles necesarios para lograr interoperabilidad entre los Sistemas de Información y Comunicaciones de la OTAN. La Baseline 16 (5 sep 2024) se estructura en tres volúmenes — Volumen 1 (Gestión/Introducción), Volumen 2 (catálogo de Normas: Obligatorias y Candidatas), Volumen 3 (Perfiles) — y se organiza según la Taxonomía C3. El PDF del catálogo está alojado en un host OTAN restringido; las entradas representativas siguientes ilustran la estructura. Coloque el PDF oficial en data/nisp/ y ejecute scripts/parse_nisp.py para poblar el catálogo completo." },
+    "serviceAreas": [
+      {
+        "id": "user-apps", "name": { "en": "User Applications", "es": "Aplicaciones de Usuario" },
+        "standards": [
+          { "ref": "RFC 5321", "title": { "en": "Simple Mail Transfer Protocol (SMTP)", "es": "Protocolo Simple de Transferencia de Correo (SMTP)" }, "obligation": "Mandatory" },
+          { "ref": "RFC 9110", "title": { "en": "HTTP Semantics", "es": "Semántica HTTP" }, "obligation": "Mandatory" },
+          { "ref": "STANAG 4406", "title": { "en": "Military Message Handling System (MMHS)", "es": "Sistema Militar de Tratamiento de Mensajes (MMHS)" }, "obligation": "Mandatory" }
+        ]
+      },
+      {
+        "id": "geo", "name": { "en": "Geospatial / GIS", "es": "Geoespacial / GIS" },
+        "standards": [
+          { "ref": "OGC WMS 1.3.0", "title": { "en": "Web Map Service", "es": "Servicio Web de Mapas" }, "obligation": "Mandatory" },
+          { "ref": "OGC WFS 2.0", "title": { "en": "Web Feature Service", "es": "Servicio Web de Entidades" }, "obligation": "Candidate" },
+          { "ref": "STANAG 2586", "title": { "en": "Geospatial Information Framework (GeoMeta)", "es": "Marco de Información Geoespacial (GeoMeta)" }, "obligation": "Candidate" }
+        ]
+      },
+      {
+        "id": "messaging", "name": { "en": "Information Exchange / Messaging", "es": "Intercambio de Información / Mensajería" },
+        "standards": [
+          { "ref": "STANAG 5527 (ADatP-3)", "title": { "en": "NATO Message Text Formatting System (FORMETS)", "es": "Sistema de Formateo de Texto de Mensajes OTAN (FORMETS)" }, "obligation": "Mandatory" },
+          { "ref": "MIP / JC3IEDM", "title": { "en": "Joint C3 Information Exchange Data Model", "es": "Modelo de Datos de Intercambio de Información C3 Conjunto" }, "obligation": "Candidate" },
+          { "ref": "NVG 2.0", "title": { "en": "NATO Vector Graphics", "es": "Gráficos Vectoriales OTAN" }, "obligation": "Candidate" }
+        ]
+      },
+      {
+        "id": "comms", "name": { "en": "Communications Services", "es": "Servicios de Comunicaciones" },
+        "standards": [
+          { "ref": "IETF IPv6", "title": { "en": "Internet Protocol version 6", "es": "Protocolo de Internet versión 6" }, "obligation": "Mandatory" },
+          { "ref": "STANAG 4677", "title": { "en": "Dismounted Soldier Systems interoperability", "es": "Interoperabilidad de Sistemas del Soldado a Pie" }, "obligation": "Candidate" },
+          { "ref": "STANAG 5066", "title": { "en": "HF Data Communications", "es": "Comunicaciones de Datos HF" }, "obligation": "Mandatory" }
+        ]
+      },
+      {
+        "id": "security", "name": { "en": "Security Services", "es": "Servicios de Seguridad" },
+        "standards": [
+          { "ref": "RFC 5246 / TLS 1.2+", "title": { "en": "Transport Layer Security", "es": "Seguridad de la Capa de Transporte" }, "obligation": "Mandatory" },
+          { "ref": "X.509 v3", "title": { "en": "Public Key Infrastructure Certificates", "es": "Certificados de Infraestructura de Clave Pública" }, "obligation": "Mandatory" },
+          { "ref": "ADatP-4774 / 4778", "title": { "en": "Confidentiality Metadata Labelling", "es": "Etiquetado de Metadatos de Confidencialidad" }, "obligation": "Candidate" }
+        ]
+      }
+    ]
+  },
+
+  "natoBodies": {
+    "sourceUrl": "https://www.nato.int/en/work-with-us/careers/nato-body-locations",
+    "note": {
+      "en": "NATO bodies, commands and agencies and their host locations. NCI Agency sites are highlighted. Coordinates are approximate (city level) and drive the tactical map.",
+      "es": "Organismos, mandos y agencias de la OTAN y sus sedes. Las sedes de la NCI Agency están resaltadas. Las coordenadas son aproximadas (a nivel de ciudad) y alimentan el mapa táctico."
+    },
+    "items": [
+      { "name": "Allied Command Operations", "acronym": "ACO", "city": "Mons (SHAPE)", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.4986, "lon": 3.9700, "ncia": false },
+      { "name": "Allied Command Transformation", "acronym": "ACT", "city": "Norfolk", "country": { "en": "United States", "es": "Estados Unidos" }, "lat": 36.8508, "lon": -76.2859, "ncia": false },
+      { "name": "Centre for Maritime Research and Experimentation", "acronym": "CMRE", "city": "La Spezia", "country": { "en": "Italy", "es": "Italia" }, "lat": 44.1025, "lon": 9.8267, "ncia": false },
+      { "name": "Collaboration Support Office", "acronym": "CSO", "city": "Neuilly-sur-Seine", "country": { "en": "France", "es": "Francia" }, "lat": 48.8846, "lon": 2.2685, "ncia": false },
+      { "name": "Defence Innovation Accelerator for the North Atlantic", "acronym": "DIANA", "city": "London", "country": { "en": "United Kingdom", "es": "Reino Unido" }, "lat": 51.5074, "lon": -0.1278, "ncia": false },
+      { "name": "Headquarters Allied Air Command", "acronym": "HQ AIRCOM", "city": "Ramstein", "country": { "en": "Germany", "es": "Alemania" }, "lat": 49.4369, "lon": 7.6003, "ncia": false },
+      { "name": "Allied Land Command", "acronym": "HQ LANDCOM", "city": "Izmir", "country": { "en": "Türkiye", "es": "Turquía" }, "lat": 38.4237, "lon": 27.1428, "ncia": false },
+      { "name": "International Military Staff", "acronym": "IMS", "city": "Brussels", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.8798, "lon": 4.4258, "ncia": false },
+      { "name": "International Staff of NATO", "acronym": "IS", "city": "Brussels", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.8798, "lon": 4.4258, "ncia": false },
+      { "name": "Allied Joint Force Command Naples", "acronym": "JFC Naples", "city": "Naples", "country": { "en": "Italy", "es": "Italia" }, "lat": 40.8518, "lon": 14.2681, "ncia": false },
+      { "name": "Allied Joint Force Command Brunssum", "acronym": "JFCBS", "city": "Brunssum", "country": { "en": "Netherlands", "es": "Países Bajos" }, "lat": 50.9469, "lon": 5.9722, "ncia": false },
+      { "name": "Allied Joint Support and Enabling Command", "acronym": "JSEC", "city": "Ulm", "country": { "en": "Germany", "es": "Alemania" }, "lat": 48.4011, "lon": 9.9876, "ncia": false },
+      { "name": "Joint Warfare Centre", "acronym": "JWC", "city": "Stavanger", "country": { "en": "Norway", "es": "Noruega" }, "lat": 58.9700, "lon": 5.7331, "ncia": false },
+      { "name": "Kosovo Force", "acronym": "KFOR", "city": "Pristina", "country": { "en": "Kosovo", "es": "Kosovo" }, "lat": 42.6629, "lon": 21.1655, "ncia": false },
+      { "name": "Allied Maritime Command", "acronym": "MARCOM", "city": "Northwood", "country": { "en": "United Kingdom", "es": "Reino Unido" }, "lat": 51.6164, "lon": -0.4180, "ncia": false },
+      { "name": "NATO Helicopter Design & Development PLO Agency", "acronym": "NAHEMA", "city": "Aix-en-Provence", "country": { "en": "France", "es": "Francia" }, "lat": 43.5297, "lon": 5.4474, "ncia": false },
+      { "name": "NATO MEADS Management Agency", "acronym": "NAMEADSMA", "city": "Huntsville", "country": { "en": "United States", "es": "Estados Unidos" }, "lat": 34.7304, "lon": -86.5861, "ncia": false },
+      { "name": "NATO AEW&C Programme Management Agency", "acronym": "NAPMA", "city": "Brunssum", "country": { "en": "Netherlands", "es": "Países Bajos" }, "lat": 50.9469, "lon": 5.9722, "ncia": false },
+      { "name": "NATO School", "acronym": "NSO", "city": "Oberammergau", "country": { "en": "Germany", "es": "Alemania" }, "lat": 47.5980, "lon": 11.0660, "ncia": false },
+      { "name": "NATO Communications and Information Agency (HQ)", "acronym": "NCIA", "city": "The Hague", "country": { "en": "Netherlands", "es": "Países Bajos" }, "lat": 52.0705, "lon": 4.3007, "ncia": true },
+      { "name": "NCI Agency — Brussels", "acronym": "NCIA", "city": "Brussels", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.8503, "lon": 4.3517, "ncia": true },
+      { "name": "NCI Agency — Mons / SHAPE", "acronym": "NCIA", "city": "Mons", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.4541, "lon": 3.9523, "ncia": true },
+      { "name": "NCI Agency — Braine-l'Alleud", "acronym": "NCIA", "city": "Braine-l'Alleud", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.6837, "lon": 4.3676, "ncia": true },
+      { "name": "NCI Agency — Oeiras", "acronym": "NCIA", "city": "Oeiras", "country": { "en": "Portugal", "es": "Portugal" }, "lat": 38.6868, "lon": -9.3107, "ncia": true },
+      { "name": "NATO Defense College", "acronym": "NDC", "city": "Rome", "country": { "en": "Italy", "es": "Italia" }, "lat": 41.9028, "lon": 12.4964, "ncia": false },
+      { "name": "NATO EF2000 and Tornado Management Agency", "acronym": "NETMA", "city": "Munich", "country": { "en": "Germany", "es": "Alemania" }, "lat": 48.1351, "lon": 11.5820, "ncia": false },
+      { "name": "NATO Programming Centre", "acronym": "NPC", "city": "Glons", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.7600, "lon": 5.4200, "ncia": false },
+      { "name": "NATO Standardization Office", "acronym": "NSO", "city": "Brussels", "country": { "en": "Belgium", "es": "Bélgica" }, "lat": 50.8798, "lon": 4.4258, "ncia": false },
+      { "name": "NATO Support and Procurement Agency", "acronym": "NSPA", "city": "Capellen", "country": { "en": "Luxembourg", "es": "Luxemburgo" }, "lat": 49.6450, "lon": 5.9911, "ncia": false },
+      { "name": "NATO Airborne Early Warning & Control Force", "acronym": "NAEW&CF", "city": "Geilenkirchen", "country": { "en": "Germany", "es": "Alemania" }, "lat": 50.9606, "lon": 6.0420, "ncia": false }
+    ]
+  },
+
+  "officialTexts": {
+    "sourceUrl": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts",
+    "note": {
+      "en": "NATO publishes its founding treaty, strategic concepts, summit declarations, communiqués, official policies, statements and protocols of accession. The database is filterable by date, language (12+) and document type. Key reference texts are listed below.",
+      "es": "La OTAN publica su tratado fundacional, conceptos estratégicos, declaraciones de cumbres, comunicados, políticas oficiales, declaraciones y protocolos de adhesión. La base de datos es filtrable por fecha, idioma (12+) y tipo de documento. A continuación se listan textos de referencia clave."
+    },
+    "categories": [
+      { "key": "treaty", "name": { "en": "Founding Treaty", "es": "Tratado Fundacional" } },
+      { "key": "strategic", "name": { "en": "Strategic Concepts", "es": "Conceptos Estratégicos" } },
+      { "key": "summit", "name": { "en": "Summit Declarations & Communiqués", "es": "Declaraciones de Cumbres y Comunicados" } },
+      { "key": "policy", "name": { "en": "Official Policies", "es": "Políticas Oficiales" } },
+      { "key": "statement", "name": { "en": "Statements", "es": "Declaraciones" } },
+      { "key": "accession", "name": { "en": "Protocols of Accession", "es": "Protocolos de Adhesión" } }
+    ],
+    "items": [
+      { "title": { "en": "The North Atlantic Treaty (1949)", "es": "El Tratado del Atlántico Norte (1949)" }, "category": "treaty", "date": "1949-04-04", "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm" },
+      { "title": { "en": "NATO 2022 Strategic Concept", "es": "Concepto Estratégico de la OTAN 2022" }, "category": "strategic", "date": "2022-06-29", "url": "https://www.nato.int/strategic-concept/" },
+      { "title": { "en": "Active Engagement, Modern Defence — Strategic Concept 2010", "es": "Compromiso Activo, Defensa Moderna — Concepto Estratégico 2010" }, "category": "strategic", "date": "2010-11-19", "url": "https://www.nato.int/cps/en/natohq/official_texts_68580.htm" },
+      { "title": { "en": "Washington Summit Declaration (2024)", "es": "Declaración de la Cumbre de Washington (2024)" }, "category": "summit", "date": "2024-07-10", "url": "https://www.nato.int/cps/en/natohq/official_texts_227678.htm" },
+      { "title": { "en": "Vilnius Summit Communiqué (2023)", "es": "Comunicado de la Cumbre de Vilna (2023)" }, "category": "summit", "date": "2023-07-11", "url": "https://www.nato.int/cps/en/natohq/official_texts_217320.htm" },
+      { "title": { "en": "Madrid Summit Declaration (2022)", "es": "Declaración de la Cumbre de Madrid (2022)" }, "category": "summit", "date": "2022-06-29", "url": "https://www.nato.int/cps/en/natohq/official_texts_196951.htm" }
+    ]
+  },
+
+  "cisAssessment": {
+    "refs": {
+      "ajp6": "AJP-6 — Allied Joint Doctrine for Communication and Information Systems",
+      "ac322": "AC/322-D/0048-REV3 — NATO Council directive on CIS Security (InfoSec)"
+    },
+    "note": {
+      "en": "GRC capability that cross-walks the AJP-6 operational framework with the technical, governance and risk-management requirements of NATO CIS Security directive AC/322-D/0048-REV3. Set the mission classification and target ambition, edit the current maturity of each control, and read the gap analysis and CIS Security Capability Roadmap (radar). Edits persist locally in your browser.",
+      "es": "Capacidad GRC que cruza el marco operacional AJP-6 con los requisitos técnicos, de gobernanza y de gestión de riesgos de la directiva de Seguridad CIS de la OTAN AC/322-D/0048-REV3. Fije la clasificación de la misión y el nivel de ambición objetivo, edite la madurez actual de cada control, y consulte el análisis de brechas y el CIS Security Capability Roadmap (radar). Los cambios se conservan localmente en su navegador."
+    },
+    "maturityLevels": [
+      { "level": 1, "name": { "en": "Initial / Ad-hoc", "es": "Inicial / Ad-hoc" }, "desc": { "en": "Reactive to incidents; minimal AC/322-D/0048 controls.", "es": "Reactivo a incidentes; controles mínimos de AC/322-D/0048." } },
+      { "level": 2, "name": { "en": "Repeatable", "es": "Repetible" }, "desc": { "en": "Basic InfoSec processes documented.", "es": "Procesos básicos de InfoSec documentados." } },
+      { "level": 3, "name": { "en": "Defined", "es": "Definido" }, "desc": { "en": "Full alignment with NCIA directives and AJP-6 doctrine.", "es": "Alineación total con las directivas de la NCIA y la doctrina AJP-6." } },
+      { "level": 4, "name": { "en": "Managed", "es": "Gestionado" }, "desc": { "en": "Continuous cyber metrics and constant audits.", "es": "Métricas continuas de ciberseguridad y auditorías constantes." } },
+      { "level": 5, "name": { "en": "Optimized", "es": "Optimizado" }, "desc": { "en": "Proactive resilience against advanced persistent threats (APT).", "es": "Resiliencia proactiva ante amenazas avanzadas persistentes (APT)." } }
+    ],
+    "classifications": [
+      { "code": "NU", "name": { "en": "NATO Unclassified", "es": "NATO Unclassified" }, "base": 2 },
+      { "code": "NR", "name": { "en": "NATO Restricted", "es": "NATO Restricted" }, "base": 3 },
+      { "code": "NC", "name": { "en": "NATO Confidential", "es": "NATO Confidential" }, "base": 4 },
+      { "code": "NS", "name": { "en": "NATO Secret", "es": "NATO Secret" }, "base": 5 }
+    ],
+    "dimensions": [
+      { "code": "D", "name": { "en": "Doctrine", "es": "Doctrina" } },
+      { "code": "O", "name": { "en": "Organisation", "es": "Organización" } },
+      { "code": "T", "name": { "en": "Training", "es": "Entrenamiento" } },
+      { "code": "M", "name": { "en": "Materiel", "es": "Material" } },
+      { "code": "L", "name": { "en": "Leadership", "es": "Liderazgo" } },
+      { "code": "P", "name": { "en": "Personnel", "es": "Personal" } },
+      { "code": "F", "name": { "en": "Facilities", "es": "Infraestructura" } },
+      { "code": "I", "name": { "en": "Interoperability", "es": "Interoperabilidad" } }
+    ],
+    "domains": [
+      {
+        "id": "gov", "name": { "en": "Security Governance & Accreditation", "es": "Gobernanza de Seguridad y Acreditación" },
+        "controls": [
+          { "id": "gov-saa", "dimension": "O", "ref": "AC/322-D/0048 §Governance", "title": { "en": "Security Accreditation Authority (SAA) appointed", "es": "Autoridad de Acreditación de Seguridad (SAA) designada" }, "ajp6": { "en": "Command CIS governance", "es": "Gobernanza CIS del mando" }, "targetByClass": { "NU": 3, "NR": 3, "NC": 4, "NS": 4 }, "current": 2, "mitigation": { "en": "Formalise the accreditation process before the NATO accreditation board.", "es": "Formalizar el proceso de acreditación ante la junta de acreditación de la OTAN." } },
+          { "id": "gov-ssrs", "dimension": "D", "ref": "AC/322-D/0048 §SSRS", "title": { "en": "System Security Requirement Statements (SSRS) & ATO", "es": "Declaraciones de Requisitos de Seguridad del Sistema (SSRS) y ATO" }, "ajp6": { "en": "Risk-managed authorisation to operate", "es": "Autorización para operar gestionada por riesgo" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 5 }, "current": 2, "mitigation": { "en": "Compile and submit the SSRS package to obtain the ATO.", "es": "Compilar y enviar el paquete SSRS para obtener la ATO." } }
+        ]
+      },
+      {
+        "id": "pers", "name": { "en": "Personnel Security", "es": "Seguridad del Personal" },
+        "controls": [
+          { "id": "pers-clr", "dimension": "P", "ref": "AC/322-D/0048 §Personnel", "title": { "en": "Security clearances to classification level", "es": "Habilitaciones de seguridad al nivel de clasificación" }, "ajp6": { "en": "Trusted operators", "es": "Operadores de confianza" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 5 }, "current": 3, "mitigation": { "en": "Verify clearances match the maximum classification processed.", "es": "Verificar que las habilitaciones igualan la clasificación máxima procesada." } },
+          { "id": "pers-awa", "dimension": "T", "ref": "AC/322-D/0048 §Awareness", "title": { "en": "Security awareness & role-based training", "es": "Concienciación de seguridad y formación por roles" }, "ajp6": { "en": "Trained CIS workforce", "es": "Fuerza de trabajo CIS formada" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 3, "NS": 4 }, "current": 2, "mitigation": { "en": "Establish recurring role-based InfoSec training.", "es": "Establecer formación InfoSec recurrente por roles." } }
+        ]
+      },
+      {
+        "id": "phys", "name": { "en": "Physical & Environmental Security", "es": "Seguridad Física y del Entorno" },
+        "controls": [
+          { "id": "phys-zone", "dimension": "F", "ref": "AC/322-D/0048 §Physical", "title": { "en": "NATO security zones & TEMPEST", "es": "Zonas de seguridad OTAN y TEMPEST" }, "ajp6": { "en": "Protected CIS facilities", "es": "Instalaciones CIS protegidas" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 5 }, "current": 3, "mitigation": { "en": "Validate security zoning and emanation security for the classification.", "es": "Validar la zonificación de seguridad y la seguridad de emanaciones para la clasificación." } }
+        ]
+      },
+      {
+        "id": "tech", "name": { "en": "Technical CIS Security Controls", "es": "Controles Técnicos de Seguridad CIS" },
+        "controls": [
+          { "id": "tech-crypto", "dimension": "M", "ref": "AC/322-D/0048 §Crypto", "title": { "en": "NATO-approved cryptography for data in transit", "es": "Criptografía aprobada por la OTAN para datos en tránsito" }, "ajp6": { "en": "Confidentiality in transit", "es": "Confidencialidad en tránsito" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 5 }, "current": 3, "mitigation": { "en": "Migrate from standard algorithms to NCIA-homologated military crypto gateways.", "es": "Migrar de algoritmos estándar a pasarelas de cifrado militar homologadas por la NCIA." } },
+          { "id": "tech-seg", "dimension": "M", "ref": "AC/322-D/0048 §Segmentation", "title": { "en": "Network segmentation & boundary protection", "es": "Segmentación de red y protección de fronteras" }, "ajp6": { "en": "Survivability in degraded environments", "es": "Supervivencia en entornos degradados" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 4 }, "current": 3, "mitigation": { "en": "Enforce boundary protection between security domains.", "es": "Aplicar protección de fronteras entre dominios de seguridad." } },
+          { "id": "tech-vuln", "dimension": "M", "ref": "AC/322-D/0048 §VulnMgmt", "title": { "en": "Vulnerability & patch management", "es": "Gestión de vulnerabilidades y parches" }, "ajp6": { "en": "Sustained availability", "es": "Disponibilidad sostenida" }, "targetByClass": { "NU": 3, "NR": 3, "NC": 4, "NS": 4 }, "current": 2, "mitigation": { "en": "Automate vulnerability scanning and patch SLAs.", "es": "Automatizar el escaneo de vulnerabilidades y los SLA de parcheo." } },
+          { "id": "tech-log", "dimension": "M", "ref": "AC/322-D/0048 §Audit", "title": { "en": "Centralised log monitoring (SIEM)", "es": "Monitorización centralizada de logs (SIEM)" }, "ajp6": { "en": "Detection & accountability", "es": "Detección y trazabilidad" }, "targetByClass": { "NU": 3, "NR": 4, "NC": 4, "NS": 5 }, "current": 3, "mitigation": { "en": "Tune SIEM use-cases and retention to directive requirements.", "es": "Ajustar casos de uso y retención del SIEM a los requisitos de la directiva." } }
+        ]
+      },
+      {
+        "id": "cyber", "name": { "en": "Cyber Defence", "es": "Ciberdefensa" },
+        "controls": [
+          { "id": "cyber-ncirc", "dimension": "I", "ref": "AC/322-D/0048 §CyberDefence", "title": { "en": "Incident monitoring & NCIRC connection", "es": "Monitorización de incidentes y conexión al NCIRC" }, "ajp6": { "en": "Computer network defence", "es": "Defensa de redes informáticas" }, "targetByClass": { "NU": 3, "NR": 4, "NC": 5, "NS": 5 }, "current": 3, "mitigation": { "en": "Integrate the local SIEM with NCIA threat-intelligence flows (NCIRC).", "es": "Integrar el SIEM local con los flujos de inteligencia de amenazas de la NCIA (NCIRC)." } },
+          { "id": "cyber-ir", "dimension": "O", "ref": "AC/322-D/0048 §IR", "title": { "en": "Incident response & surge capacity", "es": "Respuesta a incidentes y capacidad de refuerzo" }, "ajp6": { "en": "Resilience under contested cyber", "es": "Resiliencia ante ciber disputado" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 5 }, "current": 2, "mitigation": { "en": "Establish an IR framework agreement and playbooks.", "es": "Establecer un acuerdo marco de respuesta a incidentes y playbooks." } }
+        ]
+      },
+      {
+        "id": "fmn", "name": { "en": "Interoperability & Federated Mission Networking", "es": "Interoperabilidad y Federated Mission Networking" },
+        "controls": [
+          { "id": "fmn-join", "dimension": "I", "ref": "AC/322-D/0048 §Federation", "title": { "en": "Secure ability to join an FMN federation", "es": "Capacidad de unirse de forma segura a una federación FMN" }, "ajp6": { "en": "Secure federated interoperability", "es": "Interoperabilidad federada segura" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 4 }, "current": 2, "mitigation": { "en": "Adopt FMN Spiral profiles and cross-domain labelling (ADatP-4774/4778).", "es": "Adoptar los perfiles FMN Spiral y el etiquetado entre dominios (ADatP-4774/4778)." } }
+        ]
+      },
+      {
+        "id": "risk", "name": { "en": "Risk Management & Resilience", "es": "Gestión de Riesgos y Resiliencia" },
+        "controls": [
+          { "id": "risk-rmp", "dimension": "D", "ref": "AC/322-D/0048 §RMP", "title": { "en": "Risk Management Process (categorise, threats, safeguards, test)", "es": "Proceso de Gestión de Riesgos (categorizar, amenazas, salvaguardas, pruebas)" }, "ajp6": { "en": "Mission risk ownership", "es": "Propiedad del riesgo de misión" }, "targetByClass": { "NU": 3, "NR": 3, "NC": 4, "NS": 5 }, "current": 2, "mitigation": { "en": "Run the full RMP lifecycle with penetration testing and config audits.", "es": "Ejecutar el ciclo completo del RMP con pruebas de penetración y auditorías de configuración." } },
+          { "id": "risk-avail", "dimension": "M", "ref": "AC/322-D/0048 §Availability", "title": { "en": "Availability & survivability in disputed environments", "es": "Disponibilidad y supervivencia en entornos disputados" }, "ajp6": { "en": "Availability · Survivability · Security", "es": "Disponibilidad · Supervivencia · Seguridad" }, "targetByClass": { "NU": 2, "NR": 3, "NC": 4, "NS": 4 }, "current": 3, "mitigation": { "en": "Design redundancy and graceful degradation for contested operations.", "es": "Diseñar redundancia y degradación controlada para operaciones disputadas." } }
+        ]
+      }
+    ]
+  },
+
+  "natoStructure": {
+    "sourceUrl": "https://www.nato.int/en/about-us/organization/nato-structure",
+    "note": {
+      "en": "NATO's organisation combines a political and a military structure, supported by agencies and committees. All decisions are taken by consensus.",
+      "es": "La organización de la OTAN combina una estructura política y una militar, apoyadas por agencias y comités. Todas las decisiones se toman por consenso."
+    },
+    "groups": [
+      {
+        "id": "civilian", "name": { "en": "Civilian structure", "es": "Estructura civil" }, "icon": "users",
+        "items": [
+          { "name": "North Atlantic Council", "acronym": "NAC", "desc": { "en": "Principal political decision-making body where representatives of all member countries take decisions by consensus.", "es": "Principal órgano de decisión política donde los representantes de todos los países miembros deciden por consenso." } },
+          { "name": "Nuclear Planning Group", "acronym": "NPG", "desc": { "en": "Senior body on nuclear policy and planning, with authority equal to the NAC on nuclear matters.", "es": "Órgano superior de política y planeamiento nuclear, con autoridad equivalente al NAC en asuntos nucleares." } },
+          { "name": "Secretary General", "acronym": "SG", "desc": { "en": "Heads NATO, chairs key meetings and is the Alliance's top international civil servant, supported by the Office of the Secretary General.", "es": "Dirige la OTAN, preside reuniones clave y es el máximo funcionario civil de la Alianza, apoyado por la Oficina del Secretario General." } },
+          { "name": "International Staff", "acronym": "IS", "desc": { "en": "Main civilian administrative body. Divisions include Defence Industry, Innovation and Armaments (D2IA), Defence Policy and Planning (DPP), Operations (OPS), Political Affairs and Security Policy (PASP) and the Council Secretariat (CONSEC).", "es": "Principal cuerpo administrativo civil. Sus divisiones incluyen Industria de Defensa, Innovación y Armamento (D2IA), Política y Planeamiento de Defensa (DPP), Operaciones (OPS), Asuntos Políticos y Política de Seguridad (PASP) y la Secretaría del Consejo (CONSEC)." } },
+          { "name": "NATO Committees & National Delegations", "acronym": "—", "desc": { "en": "Specialised committees report to the NAC; permanent national delegations represent each member country at NATO HQ.", "es": "Comités especializados dependientes del NAC; delegaciones nacionales permanentes representan a cada país miembro en la sede de la OTAN." } }
+        ]
+      },
+      {
+        "id": "military", "name": { "en": "Military Structure", "es": "Estructura Militar" }, "icon": "shield",
+        "items": [
+          { "name": "Military Committee", "acronym": "MC", "desc": { "en": "NATO's senior military authority and the primary source of military advice to the NAC and NPG.", "es": "Máxima autoridad militar de la OTAN y principal fuente de asesoramiento militar al NAC y al NPG." } },
+          { "name": "International Military Staff", "acronym": "IMS", "desc": { "en": "Supports the Military Committee with operational divisions and specialised offices.", "es": "Apoya al Comité Militar con divisiones operativas y oficinas especializadas." } },
+          { "name": "Allied Command Operations", "acronym": "ACO / SHAPE", "desc": { "en": "Responsible for the planning and execution of all NATO military operations, headquartered at SHAPE in Mons, Belgium.", "es": "Responsable del planeamiento y ejecución de todas las operaciones militares de la OTAN, con sede en SHAPE en Mons, Bélgica." } },
+          { "name": "Allied Command Transformation", "acronym": "ACT", "desc": { "en": "Leads military transformation, training and capability development, based in Norfolk, Virginia (USA).", "es": "Lidera la transformación militar, el adiestramiento y el desarrollo de capacidades, con sede en Norfolk, Virginia (EE. UU.)." } }
+        ]
+      },
+      {
+        "id": "agencies", "name": { "en": "Agencies & Organisations", "es": "Agencias y Organizaciones" }, "icon": "grid",
+        "items": [
+          { "name": "NATO Communications and Information Agency", "acronym": "NCI Agency", "desc": { "en": "The Alliance's principal C3 capability and CIS service provider.", "es": "Principal capacidad C3 de la Alianza y proveedor de servicios CIS." } },
+          { "name": "NATO Support and Procurement Agency", "acronym": "NSPA", "desc": { "en": "Cost-efficient acquisition, logistics, operational and systems support and services.", "es": "Adquisición, logística y apoyo operativo y de sistemas con eficiencia de costes." } },
+          { "name": "Science and Technology Organization", "acronym": "STO", "desc": { "en": "Delivers innovation, advice and scientific solutions to maintain NATO's technological edge.", "es": "Aporta innovación, asesoramiento y soluciones científicas para mantener la ventaja tecnológica de la OTAN." } },
+          { "name": "Defence Innovation Accelerator for the North Atlantic", "acronym": "DIANA", "desc": { "en": "Works with researchers and entrepreneurs across the Alliance to develop dual-use deep technologies.", "es": "Trabaja con investigadores y emprendedores de la Alianza para desarrollar tecnologías profundas de doble uso." } },
+          { "name": "International Board of Auditors for NATO", "acronym": "IBAN", "desc": { "en": "Independent audit of NATO bodies and accounts.", "es": "Auditoría independiente de los organismos y cuentas de la OTAN." } }
+        ]
+      }
+    ]
+  },
+
+  "natoPurpose": {
+    "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_68144.htm",
+    "updated": "2025-11-11",
+    "intro": {
+      "en": "NATO's essential and enduring purpose is to safeguard the freedom and security of all its members. It does this through political and military means, ensuring the collective defence of all Allies, against all threats, from all directions.",
+      "es": "El propósito esencial y perdurable de la OTAN es salvaguardar la libertad y la seguridad de todos sus miembros. Lo hace por medios políticos y militares, garantizando la defensa colectiva de todos los Aliados, frente a todas las amenazas y desde todas las direcciones."
+    },
+    "sections": [
+      { "id": "goal", "title": { "en": "Peace and security in Europe and North America", "es": "Paz y seguridad en Europa y Norteamérica" }, "body": { "en": "NATO strives to secure a lasting peace based on its members' common values of individual liberty, democracy, human rights and the rule of law. NATO embodies the transatlantic bond, whereby the security of Allies in Europe and North America is inextricably linked.", "es": "La OTAN busca asegurar una paz duradera basada en los valores comunes de sus miembros: libertad individual, democracia, derechos humanos y Estado de Derecho. La OTAN encarna el vínculo transatlántico, por el cual la seguridad de los Aliados en Europa y Norteamérica está indisolublemente unida." } },
+      { "id": "collective-defence", "title": { "en": "Collective defence", "es": "Defensa colectiva" }, "body": { "en": "The principle of collective defence — an attack against one Ally is considered an attack against all — is at the heart of NATO. No single member is forced to rely solely on its national capabilities, creating a sense of shared security, solidarity and cohesion within the Alliance.", "es": "El principio de defensa colectiva —un ataque contra un Aliado se considera un ataque contra todos— está en el corazón de la OTAN. Ningún miembro debe depender únicamente de sus capacidades nacionales, lo que genera un sentido de seguridad compartida, solidaridad y cohesión en la Alianza." } },
+      { "id": "engaging-outside", "title": { "en": "Stability at home by engaging outside NATO", "es": "Estabilidad interna mediante el compromiso exterior" }, "body": { "en": "Crises and conflicts beyond Allied borders can jeopardise members' security. NATO contributes to peace and stability through crisis prevention and management and partnerships worldwide — projecting its values, managing crises, stabilising post-conflict situations and supporting reconstruction.", "es": "Las crisis y conflictos más allá de las fronteras aliadas pueden poner en peligro la seguridad de los miembros. La OTAN contribuye a la paz y la estabilidad mediante la prevención y gestión de crisis y asociaciones en todo el mundo: proyectando sus valores, gestionando crisis, estabilizando situaciones posconflicto y apoyando la reconstrucción." } },
+      { "id": "consensus", "title": { "en": "Decisions through consultation and consensus", "es": "Decisiones por consulta y consenso" }, "body": { "en": "As an intergovernmental organisation, NATO is a unique forum where members consult on any issue and decide on political and military matters affecting their security. All NATO decisions are made by consensus, after discussion and consultation.", "es": "Como organización intergubernamental, la OTAN es un foro único donde los miembros consultan cualquier asunto y deciden sobre cuestiones políticas y militares que afectan a su seguridad. Todas las decisiones de la OTAN se toman por consenso, tras debate y consulta." } },
+      { "id": "strategic-direction", "title": { "en": "Setting NATO's strategic direction", "es": "Dirección estratégica de la OTAN" }, "body": { "en": "NATO's fundamental security tasks are laid down in the North Atlantic Treaty (1949) and translated into detail in the Organization's strategic concepts — the authoritative statement of the Alliance's objectives and the highest-level guidance on the political and military means to achieve them.", "es": "Las tareas fundamentales de seguridad de la OTAN se establecen en el Tratado del Atlántico Norte (1949) y se detallan en los conceptos estratégicos de la Organización, la declaración autorizada de los objetivos de la Alianza y la guía del más alto nivel sobre los medios políticos y militares para alcanzarlos." } },
+      { "id": "adapting", "title": { "en": "Adapting to new security challenges", "es": "Adaptación a los nuevos retos de seguridad" }, "body": { "en": "During the Cold War NATO focused on collective defence against the Soviet Union. New threats such as terrorism then emerged, and Russia's war of aggression against Ukraine — the illegal annexation of Crimea in 2014 and the full-scale invasion in 2022 — radically altered the security environment. NATO responds through deterrence and defence, crisis prevention and management, and cooperative security, as set out in the 2022 Strategic Concept.", "es": "Durante la Guerra Fría la OTAN se centró en la defensa colectiva frente a la Unión Soviética. Después surgieron nuevas amenazas como el terrorismo, y la guerra de agresión de Rusia contra Ucrania —la anexión ilegal de Crimea en 2014 y la invasión a gran escala en 2022— alteró radicalmente el entorno de seguridad. La OTAN responde mediante disuasión y defensa, prevención y gestión de crisis, y seguridad cooperativa, conforme al Concepto Estratégico de 2022." } }
+    ]
+  },
+
+  "news": {
+    "sourceLabel": "NCIA / NCISG",
+    "items": [
+      {
+        "id": "firefly-opteval-2026",
+        "date": "2026-05-29",
+        "tags": ["DCIS", "Firefly", "FMN", "MDO", "OpTEval"],
+        "location": { "en": "Wesel, Germany — 1st NATO Signal Battalion (1NSB)", "es": "Wesel, Alemania — 1.º Batallón de Transmisiones de la OTAN (1NSB)" },
+        "title": { "en": "New DCIS capabilities for NATO — Firefly Operational Test and Evaluation", "es": "Nuevas capacidades DCIS para la OTAN — Test y Evaluación Operativa de Firefly" },
+        "summary": {
+          "en": "Between 4 and 29 May 2026, the NATO CIS Group (NCISG), supported by NCIA and NSPA, conducted the Firefly (FF) Operational Test and Evaluation (OpTEval) at the 1st NATO Signal Battalion in Wesel, Germany. 60 personnel took part as support staff and crew. The activity assessed Firefly's ability to deliver Deployable Communication and Information Systems (DCIS) services for operational headquarters and liaison teams, ensuring the capability is ready to meet NATO's new Level of Ambition (LoA).",
+          "es": "Entre el 4 y el 29 de mayo de 2026, el NATO CIS Group (NCISG), con apoyo de la NCIA y la NSPA, realizó el Test y Evaluación Operativa (OpTEval) de Firefly (FF) en el 1.º Batallón de Transmisiones de la OTAN en Wesel, Alemania. 60 efectivos participaron como personal de apoyo y dotación. La actividad evaluó la capacidad de Firefly para prestar servicios de Sistemas de Información y Comunicaciones Desplegables (DCIS) a cuarteles generales operativos y equipos de enlace, asegurando que la capacidad está lista para el nuevo Nivel de Ambición (LoA) de la OTAN."
+        },
+        "body": {
+          "en": "NATO's Firefly is a secure, modular, scalable and deployable communication and information system designed to provide a theatre-level 'defence cloud' capability for NATO operations. It enables headquarters and deployed forces to receive, process, analyse and share operational data in near real time. The system supports collaboration between static headquarters and deployed forces, improving situational awareness and decision-making while contributing to the information-sharing needed for multi-domain operations (MDO). It is also intended to strengthen interoperability among NATO nations and non-NATO affiliates through standards such as Federated Mission Networking (FMN).",
+          "es": "Firefly es un sistema de información y comunicaciones seguro, modular, escalable y desplegable, diseñado para proporcionar una capacidad de 'nube de defensa' a nivel de teatro para las operaciones de la OTAN. Permite a los cuarteles generales y a las fuerzas desplegadas recibir, procesar, analizar y compartir datos operativos casi en tiempo real. El sistema favorece la colaboración entre cuarteles estáticos y fuerzas desplegadas, mejorando la conciencia situacional y la toma de decisiones y contribuyendo al intercambio de información necesario para las operaciones multidominio (MDO). También busca reforzar la interoperabilidad entre naciones de la OTAN y afiliados no OTAN mediante estándares como Federated Mission Networking (FMN)."
+        }
+      }
+    ]
+  },
+
+  "forceModel": {
+    "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49137.htm",
+    "intro": {
+      "en": "The NATO Force Model is the framework through which the Alliance organises, manages, activates and commands Allied national forces in support of NATO's three core tasks. It enables a more proactive force posture by increasing responsiveness, readiness and combat power. Allies designate national forces available to SACEUR in peacetime and identify a larger pool deployable during crisis or conflict.",
+      "es": "El NATO Force Model es el marco mediante el cual la Alianza organiza, gestiona, activa y manda las fuerzas nacionales aliadas en apoyo de las tres tareas fundamentales de la OTAN. Permite una postura de fuerzas más proactiva al aumentar la capacidad de respuesta, la disponibilidad y la potencia de combate. Los Aliados designan fuerzas nacionales disponibles para SACEUR en tiempo de paz e identifican un conjunto mayor desplegable en crisis o conflicto."
+    },
+    "tiers": [
+      { "tier": 1, "readiness": "0–10", "name": { "en": "Tier 1 — Very high readiness", "es": "Tier 1 — Muy alta disponibilidad" } },
+      { "tier": 2, "readiness": "10–30", "name": { "en": "Tier 2 — High readiness", "es": "Tier 2 — Alta disponibilidad" } },
+      { "tier": 3, "readiness": "30–180", "name": { "en": "Tier 3 — Follow-on forces", "es": "Tier 3 — Fuerzas de seguimiento" } }
+    ],
+    "sections": [
+      { "id": "aco", "title": { "en": "Allied Command Operations (ACO / SHAPE)", "es": "Mando Aliado de Operaciones (ACO / SHAPE)" }, "body": { "en": "ACO is responsible for the planning and execution of all Alliance operations. SACEUR assumes overall command at the strategic level from SHAPE in Mons, Belgium. ACO is one of two Strategic Commands; the other is Allied Command Transformation (ACT). Together with subordinate organisations they form the NATO Command Structure (NCS), whose function is to respond to security threats and, should deterrence fail, provide a capable military response to an armed attack against any Ally.", "es": "El ACO es responsable del planeamiento y ejecución de todas las operaciones de la Alianza. SACEUR asume el mando general a nivel estratégico desde SHAPE en Mons, Bélgica. El ACO es uno de los dos Mandos Estratégicos; el otro es el Mando Aliado de Transformación (ACT). Junto con sus organizaciones subordinadas forman la Estructura de Mando de la OTAN (NCS), cuya función es responder a las amenazas a la seguridad y, si falla la disuasión, dar una respuesta militar capaz a un ataque armado contra cualquier Aliado." } },
+      { "id": "arf", "title": { "en": "Allied Reaction Force (ARF)", "es": "Fuerza de Reacción Aliada (ARF)" }, "body": { "en": "A high-readiness, multinational, multi-domain component of the NATO Force Model composed of land, maritime, air, Special Operations Forces, cyber, space, logistics and strategic communications elements. Sourced by voluntary force generation plus augmentation from the Force Model, it operates under SACEUR and was activated in July 2024.", "es": "Componente multinacional y multidominio de muy alta disponibilidad del NATO Force Model, compuesto por elementos terrestres, marítimos, aéreos, de Operaciones Especiales, ciber, espacio, logística y comunicaciones estratégicas. Se nutre de generación de fuerzas voluntaria más refuerzo del Force Model, opera bajo SACEUR y fue activada en julio de 2024." } },
+      { "id": "readiness", "title": { "en": "NATO Readiness Process", "es": "Proceso de Disponibilidad de la OTAN" }, "body": { "en": "A framework within which Allies declare, report, verify and enhance the readiness of their forces, ensuring they are prepared and available for the NATO Force Model. It evolved from the 2018 NATO Readiness Initiative (30 manoeuvre battalions, 30 air squadrons and 30 naval combatants at 30 days' readiness or less).", "es": "Marco mediante el cual los Aliados declaran, informan, verifican y mejoran la disponibilidad de sus fuerzas, asegurando que están preparadas y disponibles para el NATO Force Model. Evolucionó de la Iniciativa de Disponibilidad de 2018 (30 batallones de maniobra, 30 escuadrones aéreos y 30 buques de combate a 30 días de disponibilidad o menos)." } },
+      { "id": "evolution", "title": { "en": "Evolution — from NRF to the Force Model", "es": "Evolución — de la NRF al Force Model" }, "body": { "en": "From 2002 to 2024 the NATO Response Force (NRF) was the primary tool for force generation and rapid response. At the 2022 Madrid Summit, after Russia's invasion of Ukraine, Allies agreed to create the NATO Force Model. At the 2023 Vilnius Summit they approved new regional defence plans and agreed to establish the ARF. In July 2024 the ARF was activated and the NATO Force Model replaced the NRF.", "es": "De 2002 a 2024, la NATO Response Force (NRF) fue la herramienta principal de generación de fuerzas y respuesta rápida. En la Cumbre de Madrid de 2022, tras la invasión rusa de Ucrania, los Aliados acordaron crear el NATO Force Model. En la Cumbre de Vilna de 2023 aprobaron nuevos planes regionales de defensa y acordaron establecer la ARF. En julio de 2024 se activó la ARF y el NATO Force Model sustituyó a la NRF." } }
+    ]
+  },
+
+  "militaryCommand": {
+    "sourceUrl": "https://shape.nato.int/about/aco-capabilities2/command-structure",
+    "intro": {
+      "en": "Allied Command Operations (ACO) is a three-tier command — strategic, operational and tactical — structured by functionality rather than geography. It exercises command and control of static and deployable headquarters and of joint and combined forces across the full range of NATO's military missions.",
+      "es": "El Mando Aliado de Operaciones (ACO) es un mando de tres niveles —estratégico, operacional y táctico— estructurado por funcionalidad y no por geografía. Ejerce el mando y control de cuarteles generales estáticos y desplegables y de fuerzas conjuntas y combinadas en toda la gama de misiones militares de la OTAN."
+    },
+    "tiers": [
+      {
+        "level": "strategic", "name": { "en": "Strategic Level — SHAPE", "es": "Nivel Estratégico — SHAPE" },
+        "entities": [
+          { "name": "Supreme Headquarters Allied Powers Europe", "acronym": "SHAPE", "location": "Mons, Belgium", "web": "shape.nato.int", "desc": { "en": "Strategic headquarters that prepares, plans, conducts and executes NATO military operations. Headed by SACEUR (traditionally a US flag/general officer, dual-hatted as commander of US European Command), responsible to the Military Committee.", "es": "Cuartel general estratégico que prepara, planea, conduce y ejecuta las operaciones militares de la OTAN. Dirigido por SACEUR (tradicionalmente un oficial general de EE. UU., con doble función como comandante del US European Command), responsable ante el Comité Militar." } }
+        ]
+      },
+      {
+        "level": "operational", "name": { "en": "Operational Level — Joint Force Commands", "es": "Nivel Operacional — Mandos de Fuerza Conjunta" },
+        "entities": [
+          { "name": "Joint Force Command Brunssum", "acronym": "JFCBS", "location": "Brunssum, Netherlands", "web": "jfcbs.nato.int", "desc": { "en": "Standing JFC able to plan, conduct and sustain NATO operations from static location or as a deployed Joint Task Force HQ.", "es": "JFC permanente capaz de planear, conducir y sostener operaciones de la OTAN desde su sede estática o como cuartel general de Fuerza de Tarea Conjunta desplegado." } },
+          { "name": "Joint Force Command Naples", "acronym": "JFC Naples", "location": "Naples, Italy", "web": "jfcnaples.nato.int", "desc": { "en": "Standing JFC providing operational command and control for NATO operations and regional engagement.", "es": "JFC permanente que proporciona mando y control operacional para operaciones de la OTAN y compromiso regional." } },
+          { "name": "Joint Force Command Norfolk", "acronym": "JFC Norfolk", "location": "Norfolk, USA", "web": "jfcnorfolk.nato.int", "desc": { "en": "Standing JFC focused on protecting transatlantic lines of communication.", "es": "JFC permanente centrado en proteger las líneas de comunicación transatlánticas." } }
+        ]
+      },
+      {
+        "level": "tactical", "name": { "en": "Tactical Level — Single Service Commands & CIS", "es": "Nivel Táctico — Mandos de Servicio Único y CIS" },
+        "entities": [
+          { "name": "Allied Land Command", "acronym": "LANDCOM", "location": "Izmir, Türkiye", "web": "lc.nato.int", "desc": { "en": "Deployable land command and control; principal land advisor to the Alliance.", "es": "Mando y control terrestre desplegable; principal asesor terrestre de la Alianza." } },
+          { "name": "Allied Maritime Command", "acronym": "MARCOM", "location": "Northwood, UK", "web": "mc.nato.int", "desc": { "en": "Command and control for the full spectrum of joint maritime operations; principal maritime advisor.", "es": "Mando y control de todo el espectro de operaciones marítimas conjuntas; principal asesor marítimo." } },
+          { "name": "Allied Air Command", "acronym": "AIRCOM", "location": "Ramstein, Germany", "web": "ac.nato.int", "desc": { "en": "Plans and directs the air component and air & missile defence. Reinforced by three CAOCs (Uedem, Torrejón, Bodø) and the Deployable Air C2 Centre (DACCC, Poggio Renatico). CAOCs monitor up to 30,000 air movements/day and run Air Policing with Quick Reaction Alert.", "es": "Planea y dirige el componente aéreo y la defensa aérea y antimisil. Reforzado por tres CAOC (Uedem, Torrejón, Bodø) y el Centro de Mando y Control Aéreo Desplegable (DACCC, Poggio Renatico). Los CAOC vigilan hasta 30.000 movimientos aéreos/día y ejecutan el Air Policing con Quick Reaction Alert." } },
+          { "name": "NATO CIS Group", "acronym": "NCISG", "location": "Mons, Belgium", "web": "ncisg.nato.int", "desc": { "en": "Provides deployable CIS support for ACO and coordinates C2 services for operations. Supported by three NATO Signal Battalions (Wesel, Grazzanise, Bydgoszcz). Static/central CIS is provided by the NCIA, which is not part of the NCS.", "es": "Proporciona apoyo CIS desplegable para el ACO y coordina los servicios C2 para operaciones. Apoyado por tres Batallones de Transmisiones de la OTAN (Wesel, Grazzanise, Bydgoszcz). El CIS estático/central lo provee la NCIA, que no forma parte de la NCS." } }
+        ]
+      }
+    ],
+    "assets": [
+      { "name": "Naval Striking and Support Forces NATO", "acronym": "STRIKFORNATO", "location": "Oeiras, Portugal", "web": "sfn.nato.int", "desc": { "en": "Rapidly deployable maritime HQ providing scalable C2; 13 participating nations; integrates US maritime forces into NATO operations.", "es": "Cuartel general marítimo de despliegue rápido que proporciona C2 escalable; 13 naciones participantes; integra las fuerzas marítimas de EE. UU. en operaciones de la OTAN." } },
+      { "name": "NATO Airborne Early Warning & Control Force", "acronym": "NAEW&CF", "location": "Geilenkirchen, Germany", "web": "awacs.nato.int", "desc": { "en": "Operates 14 NATO E-3A AWACS (E-3A Component, 19 nations) and the future GBR E-7 Wedgetail component at RAF Lossiemouth; FOBs in Konya, Aktion, Trapani and a FOL in Ørland.", "es": "Opera 14 AWACS NATO E-3A (Componente E-3A, 19 naciones) y el futuro componente británico E-7 Wedgetail en RAF Lossiemouth; FOB en Konya, Aktion, Trapani y un FOL en Ørland." } },
+      { "name": "NATO Intelligence, Surveillance & Reconnaissance Force", "acronym": "NISRF", "location": "Sigonella, Italy", "web": "nisrf.nato.int", "desc": { "en": "Foundational JISR element acting as a Federated PED node; operates the Alliance Ground Surveillance (AGS) fleet of five RQ-4D 'Phoenix' UAVs with all-weather SAR.", "es": "Elemento fundacional del JISR que actúa como nodo PED federado; opera la flota Alliance Ground Surveillance (AGS) de cinco UAV RQ-4D 'Phoenix' con radar SAR en todo tiempo." } }
+    ]
+  }
+}

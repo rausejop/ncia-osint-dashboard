@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:official-texts",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:official-text/0",
+      "@type": "Legislation",
+      "title": {
+        "en": "The North Atlantic Treaty (1949)",
+        "es": "El Tratado del Atlántico Norte (1949)"
+      },
+      "ncia:category": "treaty",
+      "datePublished": "1949-04-04",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+    },
+    {
+      "@id": "ncia:official-text/1",
+      "@type": "Legislation",
+      "title": {
+        "en": "NATO 2022 Strategic Concept",
+        "es": "Concepto Estratégico de la OTAN 2022"
+      },
+      "ncia:category": "strategic",
+      "datePublished": "2022-06-29",
+      "url": "https://www.nato.int/strategic-concept/"
+    },
+    {
+      "@id": "ncia:official-text/2",
+      "@type": "Legislation",
+      "title": {
+        "en": "Active Engagement, Modern Defence — Strategic Concept 2010",
+        "es": "Compromiso Activo, Defensa Moderna — Concepto Estratégico 2010"
+      },
+      "ncia:category": "strategic",
+      "datePublished": "2010-11-19",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_68580.htm"
+    },
+    {
+      "@id": "ncia:official-text/3",
+      "@type": "Legislation",
+      "title": {
+        "en": "Washington Summit Declaration (2024)",
+        "es": "Declaración de la Cumbre de Washington (2024)"
+      },
+      "ncia:category": "summit",
+      "datePublished": "2024-07-10",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_227678.htm"
+    },
+    {
+      "@id": "ncia:official-text/4",
+      "@type": "Legislation",
+      "title": {
+        "en": "Vilnius Summit Communiqué (2023)",
+        "es": "Comunicado de la Cumbre de Vilna (2023)"
+      },
+      "ncia:category": "summit",
+      "datePublished": "2023-07-11",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_217320.htm"
+    },
+    {
+      "@id": "ncia:official-text/5",
+      "@type": "Legislation",
+      "title": {
+        "en": "Madrid Summit Declaration (2022)",
+        "es": "Declaración de la Cumbre de Madrid (2022)"
+      },
+      "ncia:category": "summit",
+      "datePublished": "2022-06-29",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_196951.htm"
+    }
+  ]
+}

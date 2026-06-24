@@ -1,0 +1,35 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:cooperation-portal",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:cooperation/0",
+      "@type": "DigitalDocument",
+      "name": "NCI Agency Pilot Services Cost Sheet 2026 v10.2.pdf",
+      "version": "10.2",
+      "dateModified": "2026-01-15",
+      "editor": "NCIA DNBL Service Catalogue",
+      "url": "https://coi.nato.int/SiteAssets/NCIA.DNBL.ServiceCatalogue/NCI%20Agency%20Pilot%20Services%20Cost%20Sheet%202026%20v10.2.pdf"
+    }
+  ]
+}

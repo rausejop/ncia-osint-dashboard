@@ -1,0 +1,78 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:config",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:config/coi-portal",
+      "@type": "ncia:ConfiguredLink",
+      "label": {
+        "en": "COI Cooperation Portal",
+        "es": "Portal de Cooperación COI"
+      },
+      "url": "https://coi.nato.int/SiteAssets/Forms/AllItems.aspx?RootFolder=%2fSiteAssets%2fNCIA%2eDNBL%2eServiceCatalogue&FolderCTID=0x012000C421A026D0497C4ABC5CFE59D6E41ADB#InplviewHash0c0b7232-2167-471e-bc8c-2382e94278f9=FolderCTID%3D0x012000C421A026D0497C4ABC5CFE59D6E41ADB-SortField%3DModified-SortDir%3DDesc",
+      "note": {
+        "en": "SharePoint portal (NATO authentication required).",
+        "es": "Portal SharePoint (requiere autenticación NATO)."
+      }
+    },
+    {
+      "@id": "ncia:config/costed-catalogue",
+      "@type": "ncia:ConfiguredLink",
+      "label": {
+        "en": "Costed Customer Services Catalogue",
+        "es": "Catálogo de Servicios al Cliente con Costes"
+      },
+      "url": "https://coi.nato.int/SiteAssets/NCIA.DNBL.ServiceCatalogue/NCI%20Agency%20Pilot%20Services%20Cost%20Sheet%202026%20v10.2.pdf",
+      "note": {
+        "en": "NCI Agency Pilot Services Cost Sheet 2026 v10.2 (PDF). A local copy is stored under pdfs/external/.",
+        "es": "Hoja de Costes de Servicios Piloto de la NCI Agency 2026 v10.2 (PDF). Copia local en pdfs/external/."
+      }
+    },
+    {
+      "@id": "ncia:config/nisp",
+      "@type": "ncia:ConfiguredLink",
+      "label": {
+        "en": "NATO Interoperability Standards & Profiles (NISP)",
+        "es": "Normas y Perfiles de Interoperabilidad OTAN (NISP)"
+      },
+      "url": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+      "note": {
+        "en": "NISP Baseline 16 Catalogue (5 Sep 2024). Restricted host (HTTP 403 from public internet). Place the PDF in data/nisp/ to parse it locally with scripts/parse_nisp.py.",
+        "es": "Catálogo NISP Baseline 16 (5 sep 2024). Host restringido (HTTP 403 desde Internet público). Coloque el PDF en data/nisp/ para procesarlo localmente con scripts/parse_nisp.py."
+      }
+    },
+    {
+      "@id": "ncia:config/naf",
+      "@type": "ncia:ConfiguredLink",
+      "label": {
+        "en": "NATO Architecture Framework (NAF) v4.1",
+        "es": "Marco de Arquitectura OTAN (NAF) v4.1"
+      },
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf",
+      "note": {
+        "en": "Reference page: https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc/nato-architecture-framework-version . A local copy is stored under data/naf/.",
+        "es": "Página de referencia: https://www.nato.int/en/about-us/organization/nato-structure/digital-policy-committee-dpc/nato-architecture-framework-version . Copia local en data/naf/."
+      }
+    }
+  ]
+}

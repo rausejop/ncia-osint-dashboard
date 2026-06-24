@@ -1,0 +1,235 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:osint",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:osint/0",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NCI Agency Annual Report 2024",
+        "es": "Informe Anual NCI Agency 2024"
+      },
+      "ncia:category": "Publications",
+      "url": "https://www.ncia.nato.int/resources/site1/General/about_us/publications/ncia_annual_report_2024_final_digital.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/1",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NCI Agency Annual Report 2021",
+        "es": "Informe Anual NCI Agency 2021"
+      },
+      "ncia:category": "Publications",
+      "url": "https://www.ncia.nato.int/resources/site1/general/about_us/publications/nci_agency_annual_report_2021.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/2",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NCI Academy Cyberspace Learning Catalogue 2024 v8",
+        "es": "Catálogo de Formación en Ciberespacio NCI Academy 2024 v8"
+      },
+      "ncia:category": "Training",
+      "url": "https://www.ncia.nato.int/resources/site1/general/what%20we%20do/nci%20academy/nci_academy_cyberspace_learning_catalogue_2024_v8.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/3",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "Technology Strategy towards 2030",
+        "es": "Estrategia Tecnológica hacia 2030"
+      },
+      "ncia:category": "Strategy",
+      "url": "https://www.ncia.nato.int/resources/site1/General/newsroom/publications/Public_NCIA_Technology%20Strategy_external_v6%20-%20digital.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/4",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NCIA Organizational Chart",
+        "es": "Organigrama NCIA"
+      },
+      "ncia:category": "Organization",
+      "url": "https://www.ncia.nato.int/resources/site1/general/ncia-org-chart.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/5",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NCI Agency Communicator (March 2015)",
+        "es": "NCI Agency Communicator (marzo 2015)"
+      },
+      "ncia:category": "Publications",
+      "url": "https://www.ncia.nato.int/resources/site1/general/about_us/communicator/2015_03_nci_agency_communicator.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/6",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "Biography — Antonio Calderón",
+        "es": "Biografía — Antonio Calderón"
+      },
+      "ncia:category": "Biography",
+      "url": "https://www.ncia.nato.int/resources/site1/General/about_us/bio/bio_antonio_calderon.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/7",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "Biography — Wiebe Nauta",
+        "es": "Biografía — Wiebe Nauta"
+      },
+      "ncia:category": "Biography",
+      "url": "https://www.ncia.nato.int/resources/site1/general/about_us/bio/bio_wiebe_nauta.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/8",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "Job Description — Engineer (Functional Area Services)",
+        "es": "Descripción de Puesto — Ingeniero (Functional Area Services)"
+      },
+      "ncia:category": "Careers",
+      "url": "https://www.ncia.nato.int/resources/site1/general/employment/Job_Descriptions/200342_JD_Engineer%20(Functional%20Area%20Services)_A2.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/9",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "Speakers and Biographies — NATO Edge 22",
+        "es": "Ponentes y Biografías — NATO Edge 22"
+      },
+      "ncia:category": "Events",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/natoedge/speakersnatoedge22.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/10",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NFPF General Terms and Conditions (web)",
+        "es": "Términos y Condiciones Generales NFPF (web)"
+      },
+      "ncia:category": "Business",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/nfpf/20210406_nfpf_general_terms_and_conditions_for_web.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/11",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NFPF General Terms and Conditions (Dec 2023)",
+        "es": "Términos y Condiciones Generales NFPF (dic 2023)"
+      },
+      "ncia:category": "Business",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/nfpf/nfpf-general-terms-and-conditions_dec2023.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/12",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NFPF Leaflet (Nov 2020)",
+        "es": "Folleto NFPF (nov 2020)"
+      },
+      "ncia:category": "Business",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/nfpf/20201104_nfpf_leaflet.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/13",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NITEC19 — Business Opportunities in Network Services & IT Infrastructure",
+        "es": "NITEC19 — Oportunidades de Negocio en Servicios de Red e Infraestructura TI"
+      },
+      "ncia:category": "Business",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/future/nitec19-business-opportunities-in-network-services-and-it-infrastructure.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/14",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NATO Supply Chain Security Requirements (NSCSR) — excerpt",
+        "es": "Requisitos de Seguridad de la Cadena de Suministro OTAN (NSCSR) — extracto"
+      },
+      "ncia:category": "Policy",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/policies-regulations/20170330_nscsr.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/15",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NCI Agency Supplier Code of Conduct",
+        "es": "Código de Conducta de Proveedores NCI Agency"
+      },
+      "ncia:category": "Policy",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/coc/suppliercodeofconduct.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/16",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "NATO Space Pitch Day 2021 — Terms of Reference",
+        "es": "NATO Space Pitch Day 2021 — Términos de Referencia"
+      },
+      "ncia:category": "Events",
+      "url": "https://www.ncia.nato.int/resources/site1/general/business/nato_space_pitch_day_2021_tor.pdf",
+      "ncia:status": "ok"
+    },
+    {
+      "@id": "ncia:osint/17",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "LTX 2020 RFI v4",
+        "es": "LTX 2020 RFI v4"
+      },
+      "ncia:category": "Business",
+      "url": "https://ncia.nato.int/Industry/Documents/LTX%202020%20RFI%20v4.pdf",
+      "ncia:status": "moved"
+    },
+    {
+      "@id": "ncia:osint/18",
+      "@type": "ncia:DiscoveredDocument",
+      "title": {
+        "en": "MS-CO-14892 KMSHACA — Bulletin Board (final)",
+        "es": "MS-CO-14892 KMSHACA — Tablón de Anuncios (final)"
+      },
+      "ncia:category": "Business",
+      "url": "https://www.ncia.nato.int/Industry/Documents/MS-CO-%2014892%20-KMSHACA%20-%20for%20bulletin%20board%20final.pdf",
+      "ncia:status": "moved"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+  "total": 32,
+  "note": {
+    "en": "NATO has 32 member countries. It was created in 1949 by 12 founding members; 20 more joined through 10 rounds of enlargement. Membership remains open under Article 10 of the North Atlantic Treaty, with accession decided by the North Atlantic Council by consensus.",
+    "es": "La OTAN tiene 32 países miembros. Fue creada en 1949 por 12 miembros fundadores; otros 20 se incorporaron a través de 10 rondas de ampliación. La adhesión permanece abierta en virtud del Artículo 10 del Tratado del Atlántico Norte, y se decide por consenso en el Consejo del Atlántico Norte."
+  },
+  "countries": [
+    { "name": { "en": "Albania", "es": "Albania" }, "iso": "AL", "year": 2009, "founder": false, "lat": 41.3275, "lon": 19.8187 },
+    { "name": { "en": "Belgium", "es": "Bélgica" }, "iso": "BE", "year": 1949, "founder": true, "lat": 50.8503, "lon": 4.3517 },
+    { "name": { "en": "Bulgaria", "es": "Bulgaria" }, "iso": "BG", "year": 2004, "founder": false, "lat": 42.6977, "lon": 23.3219 },
+    { "name": { "en": "Canada", "es": "Canadá" }, "iso": "CA", "year": 1949, "founder": true, "lat": 45.4215, "lon": -75.6972 },
+    { "name": { "en": "Croatia", "es": "Croacia" }, "iso": "HR", "year": 2009, "founder": false, "lat": 45.8150, "lon": 15.9819 },
+    { "name": { "en": "Czechia", "es": "Chequia" }, "iso": "CZ", "year": 1999, "founder": false, "lat": 50.0755, "lon": 14.4378 },
+    { "name": { "en": "Denmark", "es": "Dinamarca" }, "iso": "DK", "year": 1949, "founder": true, "lat": 55.6761, "lon": 12.5683 },
+    { "name": { "en": "Estonia", "es": "Estonia" }, "iso": "EE", "year": 2004, "founder": false, "lat": 59.4370, "lon": 24.7536 },
+    { "name": { "en": "Finland", "es": "Finlandia" }, "iso": "FI", "year": 2023, "founder": false, "lat": 60.1699, "lon": 24.9384 },
+    { "name": { "en": "France", "es": "Francia" }, "iso": "FR", "year": 1949, "founder": true, "lat": 48.8566, "lon": 2.3522 },
+    { "name": { "en": "Germany", "es": "Alemania" }, "iso": "DE", "year": 1955, "founder": false, "lat": 52.5200, "lon": 13.4050 },
+    { "name": { "en": "Greece", "es": "Grecia" }, "iso": "GR", "year": 1952, "founder": false, "lat": 37.9838, "lon": 23.7275 },
+    { "name": { "en": "Hungary", "es": "Hungría" }, "iso": "HU", "year": 1999, "founder": false, "lat": 47.4979, "lon": 19.0402 },
+    { "name": { "en": "Iceland", "es": "Islandia" }, "iso": "IS", "year": 1949, "founder": true, "lat": 64.1466, "lon": -21.9426 },
+    { "name": { "en": "Italy", "es": "Italia" }, "iso": "IT", "year": 1949, "founder": true, "lat": 41.9028, "lon": 12.4964 },
+    { "name": { "en": "Latvia", "es": "Letonia" }, "iso": "LV", "year": 2004, "founder": false, "lat": 56.9496, "lon": 24.1052 },
+    { "name": { "en": "Lithuania", "es": "Lituania" }, "iso": "LT", "year": 2004, "founder": false, "lat": 54.6872, "lon": 25.2797 },
+    { "name": { "en": "Luxembourg", "es": "Luxemburgo" }, "iso": "LU", "year": 1949, "founder": true, "lat": 49.6116, "lon": 6.1319 },
+    { "name": { "en": "Montenegro", "es": "Montenegro" }, "iso": "ME", "year": 2017, "founder": false, "lat": 42.4304, "lon": 19.2594 },
+    { "name": { "en": "North Macedonia", "es": "Macedonia del Norte" }, "iso": "MK", "year": 2020, "founder": false, "lat": 41.9981, "lon": 21.4254 },
+    { "name": { "en": "Norway", "es": "Noruega" }, "iso": "NO", "year": 1949, "founder": true, "lat": 59.9139, "lon": 10.7522 },
+    { "name": { "en": "Poland", "es": "Polonia" }, "iso": "PL", "year": 1999, "founder": false, "lat": 52.2297, "lon": 21.0122 },
+    { "name": { "en": "Portugal", "es": "Portugal" }, "iso": "PT", "year": 1949, "founder": true, "lat": 38.7223, "lon": -9.1393 },
+    { "name": { "en": "Romania", "es": "Rumanía" }, "iso": "RO", "year": 2004, "founder": false, "lat": 44.4268, "lon": 26.1025 },
+    { "name": { "en": "Slovakia", "es": "Eslovaquia" }, "iso": "SK", "year": 2004, "founder": false, "lat": 48.1486, "lon": 17.1077 },
+    { "name": { "en": "Slovenia", "es": "Eslovenia" }, "iso": "SI", "year": 2004, "founder": false, "lat": 46.0569, "lon": 14.5058 },
+    { "name": { "en": "Spain", "es": "España" }, "iso": "ES", "year": 1982, "founder": false, "lat": 40.4168, "lon": -3.7038 },
+    { "name": { "en": "Sweden", "es": "Suecia" }, "iso": "SE", "year": 2024, "founder": false, "lat": 59.3293, "lon": 18.0686 },
+    { "name": { "en": "The Netherlands", "es": "Países Bajos" }, "iso": "NL", "year": 1949, "founder": true, "lat": 52.3676, "lon": 4.9041 },
+    { "name": { "en": "Türkiye", "es": "Türkiye" }, "iso": "TR", "year": 1952, "founder": false, "lat": 39.9334, "lon": 32.8597 },
+    { "name": { "en": "United Kingdom", "es": "Reino Unido" }, "iso": "GB", "year": 1949, "founder": true, "lat": 51.5074, "lon": -0.1278 },
+    { "name": { "en": "United States", "es": "Estados Unidos" }, "iso": "US", "year": 1949, "founder": true, "lat": 38.9072, "lon": -77.0369 }
+  ],
+  "rounds": [
+    {
+      "year": 1949,
+      "label": { "en": "Founding members", "es": "Miembros fundadores" },
+      "countries": ["Belgium", "Canada", "Denmark", "France", "Iceland", "Italy", "Luxembourg", "Norway", "Portugal", "The Netherlands", "United Kingdom", "United States"]
+    },
+    {
+      "year": 1952,
+      "label": { "en": "First enlargement", "es": "Primera ampliación" },
+      "countries": ["Greece", "Türkiye"]
+    },
+    {
+      "year": 1955,
+      "label": { "en": "West Germany joins", "es": "Adhesión de Alemania Occidental" },
+      "countries": ["Germany"]
+    },
+    {
+      "year": 1982,
+      "label": { "en": "Spain joins", "es": "Adhesión de España" },
+      "countries": ["Spain"]
+    },
+    {
+      "year": 1999,
+      "label": { "en": "First post-Cold War enlargement", "es": "Primera ampliación tras la Guerra Fría" },
+      "countries": ["Czechia", "Hungary", "Poland"]
+    },
+    {
+      "year": 2004,
+      "label": { "en": "Largest enlargement", "es": "Mayor ampliación" },
+      "countries": ["Bulgaria", "Estonia", "Latvia", "Lithuania", "Romania", "Slovakia", "Slovenia"]
+    },
+    {
+      "year": 2009,
+      "label": { "en": "Western Balkans enlargement", "es": "Ampliación de los Balcanes Occidentales" },
+      "countries": ["Albania", "Croatia"]
+    },
+    {
+      "year": 2017,
+      "label": { "en": "Montenegro joins", "es": "Adhesión de Montenegro" },
+      "countries": ["Montenegro"]
+    },
+    {
+      "year": 2020,
+      "label": { "en": "North Macedonia joins", "es": "Adhesión de Macedonia del Norte" },
+      "countries": ["North Macedonia"]
+    },
+    {
+      "year": 2023,
+      "label": { "en": "Finland joins", "es": "Adhesión de Finlandia" },
+      "countries": ["Finland"]
+    },
+    {
+      "year": 2024,
+      "label": { "en": "Sweden joins", "es": "Adhesión de Suecia" },
+      "countries": ["Sweden"]
+    }
+  ],
+  "history": [
+    {
+      "id": "founding-1949",
+      "title": { "en": "1949 – The 12 founding members", "es": "1949 – Los 12 miembros fundadores" },
+      "body": {
+        "en": "The North Atlantic Treaty was signed in Washington, D.C., on 4 April 1949 by 12 founding members: Belgium, Canada, Denmark, France, Iceland, Italy, Luxembourg, the Netherlands, Norway, Portugal, the United Kingdom and the United States. The Treaty created a transatlantic alliance for collective defence, with Article 5 establishing that an armed attack against one ally is considered an attack against all. Article 10 left the door open to the accession of other European states able to contribute to security in the North Atlantic area.",
+        "es": "El Tratado del Atlántico Norte se firmó en Washington D.C. el 4 de abril de 1949 por 12 miembros fundadores: Bélgica, Canadá, Dinamarca, Francia, Islandia, Italia, Luxemburgo, los Países Bajos, Noruega, Portugal, el Reino Unido y los Estados Unidos. El Tratado creó una alianza transatlántica de defensa colectiva, con el Artículo 5 que establece que un ataque armado contra un aliado se considera un ataque contra todos. El Artículo 10 dejó abierta la puerta a la adhesión de otros Estados europeos capaces de contribuir a la seguridad en la zona del Atlántico Norte."
+      }
+    },
+    {
+      "id": "accession-1952",
+      "title": { "en": "1952 – Greece and Türkiye", "es": "1952 – Grecia y Türkiye" },
+      "body": {
+        "en": "Greece and Türkiye joined NATO on 18 February 1952, in the Alliance's first round of enlargement. Their accession extended NATO's reach into the south-eastern Mediterranean and anchored both countries in the Western security framework during the early Cold War. The decision was taken by the North Atlantic Council by consensus, under Article 10 of the Washington Treaty.",
+        "es": "Grecia y Türkiye ingresaron en la OTAN el 18 de febrero de 1952, en la primera ronda de ampliación de la Alianza. Su adhesión extendió la presencia de la OTAN al sureste del Mediterráneo y ancló a ambos países en el marco de seguridad occidental durante los primeros años de la Guerra Fría. La decisión la adoptó por consenso el Consejo del Atlántico Norte, en virtud del Artículo 10 del Tratado de Washington."
+      }
+    },
+    {
+      "id": "accession-1955",
+      "title": { "en": "1955 – Germany", "es": "1955 – Alemania" },
+      "body": {
+        "en": "The Federal Republic of Germany (West Germany) acceded to NATO on 6 May 1955, integrating it into Western collective defence and allowing for a controlled rearmament within the Alliance. The move prompted the Soviet Union to establish the Warsaw Pact days later, cementing the division of Europe. Following reunification in 1990, NATO membership extended to the territory of the former East Germany.",
+        "es": "La República Federal de Alemania (Alemania Occidental) se adhirió a la OTAN el 6 de mayo de 1955, integrándose en la defensa colectiva occidental y permitiendo un rearme controlado dentro de la Alianza. La medida llevó a la Unión Soviética a crear el Pacto de Varsovia pocos días después, consolidando la división de Europa. Tras la reunificación de 1990, la pertenencia a la OTAN se extendió al territorio de la antigua Alemania Oriental."
+      }
+    },
+    {
+      "id": "accession-1982",
+      "title": { "en": "1982 – Spain", "es": "1982 – España" },
+      "body": {
+        "en": "Spain joined NATO on 30 May 1982, following its transition to democracy after the Franco era. Spanish membership was confirmed by a national referendum in 1986, though Spain initially remained outside the integrated military command structure, which it joined fully in 1999. Its accession strengthened NATO's presence on the south-western flank and in the Atlantic approaches.",
+        "es": "España ingresó en la OTAN el 30 de mayo de 1982, tras su transición a la democracia después de la era de Franco. La pertenencia española se confirmó mediante un referéndum nacional en 1986, aunque España permaneció inicialmente fuera de la estructura de mando militar integrada, a la que se incorporó plenamente en 1999. Su adhesión reforzó la presencia de la OTAN en el flanco suroeste y en los accesos atlánticos."
+      }
+    },
+    {
+      "id": "enlargement-1999",
+      "title": { "en": "1999 – First post-Cold War enlargement: Czechia, Hungary, Poland; launch of the Membership Action Plan", "es": "1999 – Primera ampliación tras la Guerra Fría: Chequia, Hungría, Polonia; lanzamiento del Plan de Acción para la Adhesión" },
+      "body": {
+        "en": "On 12 March 1999, the Czech Republic, Hungary and Poland became the first former Warsaw Pact states to join NATO, marking the Alliance's first enlargement after the end of the Cold War. At the Washington Summit weeks later, NATO launched the Membership Action Plan (MAP) to help aspiring countries prepare for possible membership through tailored advice and reform support. The accessions reflected the consensus-based, open-door policy enshrined in Article 10.",
+        "es": "El 12 de marzo de 1999, la República Checa, Hungría y Polonia se convirtieron en los primeros Estados del antiguo Pacto de Varsovia en ingresar en la OTAN, marcando la primera ampliación de la Alianza tras el fin de la Guerra Fría. En la Cumbre de Washington, semanas después, la OTAN lanzó el Plan de Acción para la Adhesión (MAP) para ayudar a los países aspirantes a prepararse para una posible adhesión mediante asesoramiento y apoyo a las reformas. Las adhesiones reflejaron la política de puertas abiertas, basada en el consenso, consagrada en el Artículo 10."
+      }
+    },
+    {
+      "id": "enlargement-2004",
+      "title": { "en": "2004 – Largest enlargement: Bulgaria, Estonia, Latvia, Lithuania, Romania, Slovakia, Slovenia", "es": "2004 – Mayor ampliación: Bulgaria, Estonia, Letonia, Lituania, Rumanía, Eslovaquia, Eslovenia" },
+      "body": {
+        "en": "On 29 March 2004, seven countries—Bulgaria, Estonia, Latvia, Lithuania, Romania, Slovakia and Slovenia—joined NATO simultaneously in the Alliance's largest single round of enlargement. The accession brought the three Baltic states and several Central and South-Eastern European nations into NATO, many of them former members of the Soviet bloc. The decision was endorsed by the North Atlantic Council by consensus under Article 10 of the North Atlantic Treaty.",
+        "es": "El 29 de marzo de 2004, siete países —Bulgaria, Estonia, Letonia, Lituania, Rumanía, Eslovaquia y Eslovenia— ingresaron en la OTAN de forma simultánea en la mayor ronda de ampliación de la Alianza. La adhesión incorporó a la OTAN a los tres Estados bálticos y a varias naciones de Europa Central y del Sureste, muchas de ellas antiguos miembros del bloque soviético. La decisión fue respaldada por consenso por el Consejo del Atlántico Norte en virtud del Artículo 10 del Tratado del Atlántico Norte."
+      }
+    },
+    {
+      "id": "accession-2009",
+      "title": { "en": "2009 – Albania and Croatia", "es": "2009 – Albania y Croacia" },
+      "body": {
+        "en": "Albania and Croatia joined NATO on 1 April 2009, extending the Alliance further into the Western Balkans. Both had completed the Membership Action Plan and met the political, military and economic criteria for membership. Their accession contributed to stability in a region marked by the conflicts of the 1990s.",
+        "es": "Albania y Croacia ingresaron en la OTAN el 1 de abril de 2009, extendiendo la Alianza aún más en los Balcanes Occidentales. Ambas habían completado el Plan de Acción para la Adhesión y cumplían los criterios políticos, militares y económicos exigidos. Su adhesión contribuyó a la estabilidad en una región marcada por los conflictos de la década de 1990."
+      }
+    },
+    {
+      "id": "accession-2017",
+      "title": { "en": "2017 – Montenegro", "es": "2017 – Montenegro" },
+      "body": {
+        "en": "Montenegro became NATO's 29th member on 5 June 2017, the first country to join in the post-2009 period. Its accession came despite reported attempts to destabilise the country, and reaffirmed NATO's open-door policy in the Western Balkans. The decision followed completion of the Membership Action Plan and consensus approval by the North Atlantic Council.",
+        "es": "Montenegro se convirtió en el 29.º miembro de la OTAN el 5 de junio de 2017, el primer país en ingresar en el periodo posterior a 2009. Su adhesión se produjo pese a los presuntos intentos de desestabilizar el país, y reafirmó la política de puertas abiertas de la OTAN en los Balcanes Occidentales. La decisión siguió a la finalización del Plan de Acción para la Adhesión y a la aprobación por consenso del Consejo del Atlántico Norte."
+      }
+    },
+    {
+      "id": "accession-2020",
+      "title": { "en": "2020 – North Macedonia; Prespa Agreement resolved the name issue", "es": "2020 – Macedonia del Norte; el Acuerdo de Prespa resolvió la cuestión del nombre" },
+      "body": {
+        "en": "North Macedonia joined NATO on 27 March 2020 as the Alliance's 30th member. Its accession was made possible by the 2018 Prespa Agreement with Greece, which resolved a long-standing dispute over the country's name and lifted Greek objections to membership. The accession further consolidated NATO's presence in the Western Balkans.",
+        "es": "Macedonia del Norte ingresó en la OTAN el 27 de marzo de 2020 como el 30.º miembro de la Alianza. Su adhesión fue posible gracias al Acuerdo de Prespa de 2018 con Grecia, que resolvió una larga disputa sobre el nombre del país y levantó las objeciones griegas a la adhesión. La incorporación consolidó aún más la presencia de la OTAN en los Balcanes Occidentales."
+      }
+    },
+    {
+      "id": "accession-2023",
+      "title": { "en": "2023 – Finland, after Russia's 2022 invasion of Ukraine", "es": "2023 – Finlandia, tras la invasión rusa de Ucrania de 2022" },
+      "body": {
+        "en": "Finland became NATO's 31st member on 4 April 2023, ending decades of military non-alignment. Its application, submitted jointly with Sweden in May 2022, was a direct response to Russia's full-scale invasion of Ukraine. Finnish accession roughly doubled the length of NATO's land border with Russia and reinforced the Alliance's northern and Baltic flank.",
+        "es": "Finlandia se convirtió en el 31.º miembro de la OTAN el 4 de abril de 2023, poniendo fin a décadas de no alineamiento militar. Su solicitud, presentada junto con Suecia en mayo de 2022, fue una respuesta directa a la invasión a gran escala de Ucrania por parte de Rusia. La adhesión finlandesa prácticamente duplicó la longitud de la frontera terrestre de la OTAN con Rusia y reforzó el flanco septentrional y báltico de la Alianza."
+      }
+    },
+    {
+      "id": "accession-2024",
+      "title": { "en": "2024 – Sweden, 32nd member", "es": "2024 – Suecia, 32.º miembro" },
+      "body": {
+        "en": "Sweden became NATO's 32nd member on 7 March 2024, abandoning more than two centuries of non-alignment. Its accession followed protracted ratification, including the lifting of objections by Türkiye and Hungary. Together with Finland's membership, Swedish accession transformed the Baltic Sea into a body of water surrounded almost entirely by NATO members.",
+        "es": "Suecia se convirtió en el 32.º miembro de la OTAN el 7 de marzo de 2024, abandonando más de dos siglos de no alineamiento. Su adhesión llegó tras una prolongada ratificación, incluida la retirada de las objeciones de Türkiye y Hungría. Junto con la pertenencia de Finlandia, la adhesión sueca convirtió el mar Báltico en una masa de agua rodeada casi por completo por miembros de la OTAN."
+      }
+    }
+  ]
+}

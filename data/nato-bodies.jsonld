@@ -1,0 +1,596 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:nato-bodies",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:nato-body/0",
+      "@type": "GovernmentOrganization",
+      "name": "Allied Command Operations",
+      "alternateName": "ACO",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mons (SHAPE)",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.4986,
+        "longitude": 3.97
+      }
+    },
+    {
+      "@id": "ncia:nato-body/1",
+      "@type": "GovernmentOrganization",
+      "name": "Allied Command Transformation",
+      "alternateName": "ACT",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Norfolk",
+        "addressCountry": {
+          "en": "United States",
+          "es": "Estados Unidos"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 36.8508,
+        "longitude": -76.2859
+      }
+    },
+    {
+      "@id": "ncia:nato-body/2",
+      "@type": "GovernmentOrganization",
+      "name": "Centre for Maritime Research and Experimentation",
+      "alternateName": "CMRE",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "La Spezia",
+        "addressCountry": {
+          "en": "Italy",
+          "es": "Italia"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 44.1025,
+        "longitude": 9.8267
+      }
+    },
+    {
+      "@id": "ncia:nato-body/3",
+      "@type": "GovernmentOrganization",
+      "name": "Collaboration Support Office",
+      "alternateName": "CSO",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Neuilly-sur-Seine",
+        "addressCountry": {
+          "en": "France",
+          "es": "Francia"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 48.8846,
+        "longitude": 2.2685
+      }
+    },
+    {
+      "@id": "ncia:nato-body/4",
+      "@type": "GovernmentOrganization",
+      "name": "Defence Innovation Accelerator for the North Atlantic",
+      "alternateName": "DIANA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "London",
+        "addressCountry": {
+          "en": "United Kingdom",
+          "es": "Reino Unido"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 51.5074,
+        "longitude": -0.1278
+      }
+    },
+    {
+      "@id": "ncia:nato-body/5",
+      "@type": "GovernmentOrganization",
+      "name": "Headquarters Allied Air Command",
+      "alternateName": "HQ AIRCOM",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ramstein",
+        "addressCountry": {
+          "en": "Germany",
+          "es": "Alemania"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 49.4369,
+        "longitude": 7.6003
+      }
+    },
+    {
+      "@id": "ncia:nato-body/6",
+      "@type": "GovernmentOrganization",
+      "name": "Allied Land Command",
+      "alternateName": "HQ LANDCOM",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Izmir",
+        "addressCountry": {
+          "en": "Türkiye",
+          "es": "Turquía"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 38.4237,
+        "longitude": 27.1428
+      }
+    },
+    {
+      "@id": "ncia:nato-body/7",
+      "@type": "GovernmentOrganization",
+      "name": "International Military Staff",
+      "alternateName": "IMS",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brussels",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.8798,
+        "longitude": 4.4258
+      }
+    },
+    {
+      "@id": "ncia:nato-body/8",
+      "@type": "GovernmentOrganization",
+      "name": "International Staff of NATO",
+      "alternateName": "IS",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brussels",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.8798,
+        "longitude": 4.4258
+      }
+    },
+    {
+      "@id": "ncia:nato-body/9",
+      "@type": "GovernmentOrganization",
+      "name": "Allied Joint Force Command Naples",
+      "alternateName": "JFC Naples",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Naples",
+        "addressCountry": {
+          "en": "Italy",
+          "es": "Italia"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 40.8518,
+        "longitude": 14.2681
+      }
+    },
+    {
+      "@id": "ncia:nato-body/10",
+      "@type": "GovernmentOrganization",
+      "name": "Allied Joint Force Command Brunssum",
+      "alternateName": "JFCBS",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brunssum",
+        "addressCountry": {
+          "en": "Netherlands",
+          "es": "Países Bajos"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.9469,
+        "longitude": 5.9722
+      }
+    },
+    {
+      "@id": "ncia:nato-body/11",
+      "@type": "GovernmentOrganization",
+      "name": "Allied Joint Support and Enabling Command",
+      "alternateName": "JSEC",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ulm",
+        "addressCountry": {
+          "en": "Germany",
+          "es": "Alemania"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 48.4011,
+        "longitude": 9.9876
+      }
+    },
+    {
+      "@id": "ncia:nato-body/12",
+      "@type": "GovernmentOrganization",
+      "name": "Joint Warfare Centre",
+      "alternateName": "JWC",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Stavanger",
+        "addressCountry": {
+          "en": "Norway",
+          "es": "Noruega"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 58.97,
+        "longitude": 5.7331
+      }
+    },
+    {
+      "@id": "ncia:nato-body/13",
+      "@type": "GovernmentOrganization",
+      "name": "Kosovo Force",
+      "alternateName": "KFOR",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pristina",
+        "addressCountry": {
+          "en": "Kosovo",
+          "es": "Kosovo"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 42.6629,
+        "longitude": 21.1655
+      }
+    },
+    {
+      "@id": "ncia:nato-body/14",
+      "@type": "GovernmentOrganization",
+      "name": "Allied Maritime Command",
+      "alternateName": "MARCOM",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Northwood",
+        "addressCountry": {
+          "en": "United Kingdom",
+          "es": "Reino Unido"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 51.6164,
+        "longitude": -0.418
+      }
+    },
+    {
+      "@id": "ncia:nato-body/15",
+      "@type": "GovernmentOrganization",
+      "name": "NATO Helicopter Design & Development PLO Agency",
+      "alternateName": "NAHEMA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Aix-en-Provence",
+        "addressCountry": {
+          "en": "France",
+          "es": "Francia"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 43.5297,
+        "longitude": 5.4474
+      }
+    },
+    {
+      "@id": "ncia:nato-body/16",
+      "@type": "GovernmentOrganization",
+      "name": "NATO MEADS Management Agency",
+      "alternateName": "NAMEADSMA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Huntsville",
+        "addressCountry": {
+          "en": "United States",
+          "es": "Estados Unidos"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 34.7304,
+        "longitude": -86.5861
+      }
+    },
+    {
+      "@id": "ncia:nato-body/17",
+      "@type": "GovernmentOrganization",
+      "name": "NATO AEW&C Programme Management Agency",
+      "alternateName": "NAPMA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brunssum",
+        "addressCountry": {
+          "en": "Netherlands",
+          "es": "Países Bajos"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.9469,
+        "longitude": 5.9722
+      }
+    },
+    {
+      "@id": "ncia:nato-body/18",
+      "@type": "GovernmentOrganization",
+      "name": "NATO School",
+      "alternateName": "NSO",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Oberammergau",
+        "addressCountry": {
+          "en": "Germany",
+          "es": "Alemania"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 47.598,
+        "longitude": 11.066
+      }
+    },
+    {
+      "@id": "ncia:nato-body/19",
+      "@type": "GovernmentOrganization",
+      "name": "NATO Communications and Information Agency (HQ)",
+      "alternateName": "NCIA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "The Hague",
+        "addressCountry": {
+          "en": "Netherlands",
+          "es": "Países Bajos"
+        }
+      },
+      "ncia:isNCIA": true,
+      "ncia:geo": {
+        "latitude": 52.0705,
+        "longitude": 4.3007
+      }
+    },
+    {
+      "@id": "ncia:nato-body/20",
+      "@type": "GovernmentOrganization",
+      "name": "NCI Agency — Brussels",
+      "alternateName": "NCIA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brussels",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": true,
+      "ncia:geo": {
+        "latitude": 50.8503,
+        "longitude": 4.3517
+      }
+    },
+    {
+      "@id": "ncia:nato-body/21",
+      "@type": "GovernmentOrganization",
+      "name": "NCI Agency — Mons / SHAPE",
+      "alternateName": "NCIA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mons",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": true,
+      "ncia:geo": {
+        "latitude": 50.4541,
+        "longitude": 3.9523
+      }
+    },
+    {
+      "@id": "ncia:nato-body/22",
+      "@type": "GovernmentOrganization",
+      "name": "NCI Agency — Braine-l'Alleud",
+      "alternateName": "NCIA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braine-l'Alleud",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": true,
+      "ncia:geo": {
+        "latitude": 50.6837,
+        "longitude": 4.3676
+      }
+    },
+    {
+      "@id": "ncia:nato-body/23",
+      "@type": "GovernmentOrganization",
+      "name": "NCI Agency — Oeiras",
+      "alternateName": "NCIA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Oeiras",
+        "addressCountry": {
+          "en": "Portugal",
+          "es": "Portugal"
+        }
+      },
+      "ncia:isNCIA": true,
+      "ncia:geo": {
+        "latitude": 38.6868,
+        "longitude": -9.3107
+      }
+    },
+    {
+      "@id": "ncia:nato-body/24",
+      "@type": "GovernmentOrganization",
+      "name": "NATO Defense College",
+      "alternateName": "NDC",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rome",
+        "addressCountry": {
+          "en": "Italy",
+          "es": "Italia"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 41.9028,
+        "longitude": 12.4964
+      }
+    },
+    {
+      "@id": "ncia:nato-body/25",
+      "@type": "GovernmentOrganization",
+      "name": "NATO EF2000 and Tornado Management Agency",
+      "alternateName": "NETMA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Munich",
+        "addressCountry": {
+          "en": "Germany",
+          "es": "Alemania"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 48.1351,
+        "longitude": 11.582
+      }
+    },
+    {
+      "@id": "ncia:nato-body/26",
+      "@type": "GovernmentOrganization",
+      "name": "NATO Programming Centre",
+      "alternateName": "NPC",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Glons",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.76,
+        "longitude": 5.42
+      }
+    },
+    {
+      "@id": "ncia:nato-body/27",
+      "@type": "GovernmentOrganization",
+      "name": "NATO Standardization Office",
+      "alternateName": "NSO",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brussels",
+        "addressCountry": {
+          "en": "Belgium",
+          "es": "Bélgica"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.8798,
+        "longitude": 4.4258
+      }
+    },
+    {
+      "@id": "ncia:nato-body/28",
+      "@type": "GovernmentOrganization",
+      "name": "NATO Support and Procurement Agency",
+      "alternateName": "NSPA",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Capellen",
+        "addressCountry": {
+          "en": "Luxembourg",
+          "es": "Luxemburgo"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 49.645,
+        "longitude": 5.9911
+      }
+    },
+    {
+      "@id": "ncia:nato-body/29",
+      "@type": "GovernmentOrganization",
+      "name": "NATO Airborne Early Warning & Control Force",
+      "alternateName": "NAEW&CF",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Geilenkirchen",
+        "addressCountry": {
+          "en": "Germany",
+          "es": "Alemania"
+        }
+      },
+      "ncia:isNCIA": false,
+      "ncia:geo": {
+        "latitude": 50.9606,
+        "longitude": 6.042
+      }
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:opportunities",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:opportunity/RFI-424365-CETIS",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFI-424365-CETIS",
+      "title": {
+        "en": "DESIGN AND IMPLEMENTATION OF CENTRALISED ENCRYPTED TRAFFIC INTERCEPTION SYSTEM",
+        "es": "DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA CENTRALIZADO DE INTERCEPTACIÓN DE TRÁFICO CIFRADO"
+      },
+      "description": {
+        "en": "The NATO Communications and Information Agency (NCIA) is conducting market research to identify qualified vendors and gather input on potential solutions to support the upcoming acquisition for Encrypted Traffic Interception (ETI) solutions. To that end, the attached Request for Information (RFI) 424365 is issued to solicit feedback from capable and interested industry partners.",
+        "es": "La Agencia de Comunicaciones e Información de la OTAN (NCIA) está llevando a cabo un estudio de mercado para identificar proveedores cualificados y recabar aportaciones sobre posibles soluciones que respalden la próxima adquisición de soluciones de Interceptación de Tráfico Cifrado (ETI). Con ese fin, se emite la presente Solicitud de Información (RFI) 424365 para solicitar comentarios de socios industriales capacitados e interesados."
+      },
+      "ncia:method": {
+        "en": "Request for Information",
+        "es": "Solicitud de Información (RFI)"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "18/06/2026",
+      "ncia:plannedSolicitationRelease": null,
+      "ncia:plannedClosingDate": "08/07/2026",
+      "ncia:plannedContractAward": null,
+      "ncia:category": "RFI-RFBV",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2667&ver=1",
+      "ncia:localPdf": "pdfs/RFI-RFBV/RFI-424365-CETIS_pg2667.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/424346-PBN",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "424346-PBN Comms WLAN",
+      "title": {
+        "en": "NATO ENTERPRISE PBN WIRELESS LAN",
+        "es": "RED LAN INALÁMBRICA PBN DE LA EMPRESA OTAN"
+      },
+      "description": {
+        "en": "The NCI Agency currently operates NATO's NATO UNCLASSIFIED (NU) business network across the NATO Enterprise. In addition to being the bearer for business services at both NU and NATO RESTRICTED (NR), among the most critical services offered by this network is secure Internet and Cloud Access. This opportunity concerns the emerging Protected Business Network (PBN) Wireless LAN.",
+        "es": "La Agencia NCI opera actualmente la red corporativa NATO UNCLASSIFIED (NU) de la OTAN en todo el ámbito de la Empresa OTAN. Además de servir como portadora de los servicios corporativos tanto en NU como en NATO RESTRICTED (NR), entre los servicios más críticos que ofrece esta red figura el acceso seguro a Internet y a la nube. Esta oportunidad se refiere a la emergente red LAN inalámbrica de la Red Corporativa Protegida (PBN)."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "12/06/2026",
+      "ncia:plannedSolicitationRelease": "17/07/2026",
+      "ncia:plannedClosingDate": "21/08/2026",
+      "ncia:plannedContractAward": "30/10/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2659&ver=1",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/424346-PBN-Comms-WLAN_pg2659.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFI-07296-VTC",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFI-07296-VTC",
+      "title": {
+        "en": "NCIA REQUEST FOR INFORMATION (RFI) NATO WIDE STUDIO (NWS) VTC MAINTENANCE SUPPORT",
+        "es": "SOLICITUD DE INFORMACIÓN (RFI) DE LA NCIA — SOPORTE DE MANTENIMIENTO DE VTC PARA NATO WIDE STUDIO (NWS)"
+      },
+      "description": {
+        "en": "The NCIA is conducting market research to support the upcoming acquisition for a NATO WIDE STUDIO (NWS) VTC maintenance support contract. RFI-07296-VTC is issued for planning purposes only and is not a request for bids; it is part of NCIA's effort to understand the marketplace, available capabilities and potential acquisition strategies.",
+        "es": "La NCIA está llevando a cabo un estudio de mercado para respaldar la próxima adquisición de un contrato de soporte de mantenimiento de VTC para NATO WIDE STUDIO (NWS). La RFI-07296-VTC se emite únicamente con fines de planificación y no constituye una solicitud de ofertas; forma parte del esfuerzo de la NCIA por comprender el mercado, las capacidades disponibles y las posibles estrategias de adquisición."
+      },
+      "ncia:method": {
+        "en": "Request for Information",
+        "es": "Solicitud de Información (RFI)"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "15/06/2026",
+      "ncia:plannedSolicitationRelease": null,
+      "ncia:plannedClosingDate": "03/07/2026",
+      "ncia:plannedContractAward": null,
+      "ncia:category": "RFI-RFBV",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2655&ver=2",
+      "ncia:localPdf": "pdfs/RFI-RFBV/RFI-07296-VTC_pg2655.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFI-424358-FEM",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFI-424358-FEM",
+      "title": {
+        "en": "FORENSICS EVIDENCE MANAGEMENT (FEM) SYSTEM",
+        "es": "SISTEMA DE GESTIÓN DE EVIDENCIAS FORENSES (FEM)"
+      },
+      "description": {
+        "en": "The NCIA is conducting market research to support the upcoming acquisition for a Forensics Evidence Management (FEM) System. RFI 424358 is issued for planning and budgeting purposes only and is not a request for bids.",
+        "es": "La NCIA está llevando a cabo un estudio de mercado para respaldar la próxima adquisición de un Sistema de Gestión de Evidencias Forenses (FEM). La RFI 424358 se emite únicamente con fines de planificación y presupuestación, y no constituye una solicitud de ofertas."
+      },
+      "ncia:method": {
+        "en": "Request for Information",
+        "es": "Solicitud de Información (RFI)"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "12/06/2026",
+      "ncia:plannedSolicitationRelease": null,
+      "ncia:plannedClosingDate": "06/07/2026",
+      "ncia:plannedContractAward": null,
+      "ncia:category": "RFI-RFBV",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2654&ver=2",
+      "ncia:localPdf": "pdfs/RFI-RFBV/RFI-424358-FEM_pg2654.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/ON-X",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "ON-X",
+      "title": {
+        "en": "OPERATIONAL NETWORK – EXTENSION (ON-X)",
+        "es": "RED OPERATIVA – AMPLIACIÓN (ON-X)"
+      },
+      "description": {
+        "en": "Market research to support the upcoming acquisition for the Operational Network – Extension programme. Anticipated scope includes private cloud infrastructure, data centre facilities, migration and/or delivery of core digital workplace services, and service operation management. NCIA invites early industry engagement in a hybrid event on 2–3 July 2026.",
+        "es": "Estudio de mercado para respaldar la próxima adquisición del programa Red Operativa – Ampliación. El alcance previsto incluye infraestructura de nube privada, instalaciones de centro de datos, la migración o entrega de los servicios esenciales de puesto de trabajo digital, y la gestión de la operación de servicios. La NCIA invita a una participación temprana de la industria en un evento híbrido los días 2 y 3 de julio de 2026."
+      },
+      "ncia:method": {
+        "en": "Request for Information",
+        "es": "Solicitud de Información (RFI)"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "11/06/2026",
+      "ncia:plannedSolicitationRelease": null,
+      "ncia:plannedClosingDate": "24/06/2026",
+      "ncia:plannedContractAward": null,
+      "ncia:category": "RFI-RFBV",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2653&ver=2",
+      "ncia:localPdf": "pdfs/RFI-RFBV/ON-X_pg2653.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFBV-07260-AVL",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFBV-07260-AVL",
+      "title": {
+        "en": "AUDIO VISUAL LIFECYCLE SERVICES (AVLS)",
+        "es": "SERVICIOS DE CICLO DE VIDA AUDIOVISUAL (AVLS)"
+      },
+      "description": {
+        "en": "A Request for Bidders View (RFBV) to verify that NCIA's technical documents are sound from a contractual and technical perspective and to gather input on potential improvements to support the NCIA ESOC Call Center. Issued solely for informational purposes; it does not constitute an RFP, RFQ or invitation for bid.",
+        "es": "Una Solicitud de Opinión de Licitadores (RFBV) destinada a verificar que los documentos técnicos de la NCIA son sólidos desde una perspectiva contractual y técnica, y a recabar aportaciones sobre posibles mejoras para respaldar el Centro de Atención (Call Center) del ESOC de la NCIA. Se emite únicamente con fines informativos; no constituye una RFP, una RFQ ni una invitación a licitar."
+      },
+      "ncia:method": {
+        "en": "Request for Information",
+        "es": "Solicitud de Información (RFI)"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "10/06/2026",
+      "ncia:plannedSolicitationRelease": null,
+      "ncia:plannedClosingDate": "15/07/2026",
+      "ncia:plannedContractAward": null,
+      "ncia:category": "RFI-RFBV",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2652&ver=2",
+      "ncia:localPdf": "pdfs/RFI-RFBV/RFBV-07260-AVL_pg2652.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-424368-DCS",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-424368-DCS",
+      "title": {
+        "en": "DATA CENTRIC SECURITY MILESTONE 1 – BASIC LABELLING",
+        "es": "SEGURIDAD CENTRADA EN LOS DATOS HITO 1 – ETIQUETADO BÁSICO"
+      },
+      "description": {
+        "en": "NCI Agency was mandated to provide NATO with capability enhancements to facilitate labelling of the Federated Mission Networking (FMN) Spiral 4 Core and Distributed Collaboration Services on the Operational Network. It intends to procure a COTS software labelling tool targeting informal email and Microsoft Office documents, with adaptation and independent verification/validation against NATO labelling standards ADatP-4774, ADatP-4778 & ADatP-5636.",
+        "es": "La Agencia NCI recibió el mandato de proporcionar a la OTAN mejoras de capacidad para facilitar el etiquetado de los Servicios de Colaboración Esenciales y Distribuidos de la Federated Mission Networking (FMN) Spiral 4 en la Red Operativa. Tiene la intención de adquirir una herramienta de etiquetado de software COTS orientada al correo electrónico informal y a los documentos de Microsoft Office, con adaptación y verificación/validación independiente conforme a los estándares de etiquetado de la OTAN ADatP-4774, ADatP-4778 y ADatP-5636."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "1.300.000,00 €",
+      "ncia:estimatedValueEUR": 1300000,
+      "ncia:opportunityRelease": "04/06/2026",
+      "ncia:plannedSolicitationRelease": "15/06/2026",
+      "ncia:plannedClosingDate": "06/07/2026",
+      "ncia:plannedContractAward": "31/07/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2651&ver=1",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-424368-DCS_pg2651.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-424341-WilMA",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-424341-WilMA",
+      "title": {
+        "en": "PROVIDE WIRELESS PROJECTS IMPLEMENTATION (Wi IMA)",
+        "es": "PROPORCIONAR LA IMPLEMENTACIÓN DE PROYECTOS INALÁMBRICOS (Wi IMA)"
+      },
+      "description": {
+        "en": "Provide an Implementation Management Authority (IMA) role to co-ordinate the efforts of the various Territorial Host Nations involved with implementing the Beyond Line of Site Access Point (BLOS AP) programme.",
+        "es": "Proporcionar una función de Autoridad de Gestión de la Implementación (IMA) para coordinar los esfuerzos de las distintas Naciones Anfitrionas Territoriales implicadas en la implementación del programa de Punto de Acceso Más Allá de la Línea de Vista (BLOS AP)."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "1.000.000,00 €",
+      "ncia:estimatedValueEUR": 1000000,
+      "ncia:opportunityRelease": "28/05/2026",
+      "ncia:plannedSolicitationRelease": "06/07/2026",
+      "ncia:plannedClosingDate": "11/08/2026",
+      "ncia:plannedContractAward": "01/09/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2642&ver=3",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-424341-WilMA_pg2642.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-424362-IR",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-424362-IR",
+      "title": {
+        "en": "FRAMEWORK AGREEMENT FOR PROVISION OF INCIDENT RESPONSE SERVICES",
+        "es": "ACUERDO MARCO PARA LA PRESTACIÓN DE SERVICIOS DE RESPUESTA A INCIDENTES"
+      },
+      "description": {
+        "en": "NCIA intends to establish a Framework Agreement for the provision of Incident Response services and surge capacity, engaging qualified industry partners to give NATO immediate access to specialised expertise, advanced technologies and scalable resources to prepare for, manage, mitigate and recover from cyber security incidents.",
+        "es": "La NCIA tiene la intención de establecer un Acuerdo Marco para la prestación de servicios de Respuesta a Incidentes y capacidad de refuerzo, contando con socios industriales cualificados para dar a la OTAN acceso inmediato a conocimientos especializados, tecnologías avanzadas y recursos escalables con los que prepararse, gestionar, mitigar y recuperarse de incidentes de ciberseguridad."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "400.000,00 €",
+      "ncia:estimatedValueEUR": 400000,
+      "ncia:opportunityRelease": "21/05/2026",
+      "ncia:plannedSolicitationRelease": "30/06/2026",
+      "ncia:plannedClosingDate": "15/08/2026",
+      "ncia:plannedContractAward": "15/11/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2640&ver=3",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-424362-IR_pg2640.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-424334-ARTEMIS-AAM",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-424334-ARTEMIS-AAM",
+      "title": {
+        "en": "PROVISION OF SYSTEM SOFTWARE ENGINEERING SERVICES AND SYSTEM TRANSITION FOR ADDITIONAL MODULES FOR ADVANCED RAPID, TARGETING AND EFFECTS MISSION INFORMATION SYSTEM (ARTEMIS)",
+        "es": "PRESTACIÓN DE SERVICIOS DE INGENIERÍA DE SOFTWARE DE SISTEMAS Y TRANSICIÓN DEL SISTEMA PARA LOS MÓDULOS ADICIONALES DEL ADVANCED RAPID, TARGETING AND EFFECTS MISSION INFORMATION SYSTEM (ARTEMIS)"
+      },
+      "description": {
+        "en": "ARTEMIS is the next generation Joint Targeting System enabling NATO to enhance, expand and improve federated Target Material Production. ARTEMIS Additional Modules (AAM) will deliver an enhanced, scalable, cloud-ready architecture supporting improved interoperability, maintainability and future capability expansion across diverse target types.",
+        "es": "ARTEMIS es el Sistema Conjunto de Designación de Objetivos de nueva generación que permite a la OTAN mejorar, ampliar y perfeccionar la Producción Federada de Material de Objetivos. Los Módulos Adicionales de ARTEMIS (AAM) proporcionarán una arquitectura mejorada, escalable y preparada para la nube que respaldará una mayor interoperabilidad, mantenibilidad y la expansión de capacidades futuras para diversos tipos de objetivos."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "20.430.000,00 €",
+      "ncia:estimatedValueEUR": 20430000,
+      "ncia:opportunityRelease": "20/05/2026",
+      "ncia:plannedSolicitationRelease": "30/06/2026",
+      "ncia:plannedClosingDate": "15/09/2026",
+      "ncia:plannedContractAward": "30/12/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2638&ver=4",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-424334-ARTEMIS-AAM_pg2638.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFI-187262-GEOAI",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFI-187262-GEOAI",
+      "title": {
+        "en": "GEOAI SOLUTIONS TO SUPPORT SELECTED NATO USE CASES",
+        "es": "SOLUCIONES GEOAI PARA RESPALDAR CASOS DE USO SELECCIONADOS DE LA OTAN"
+      },
+      "description": {
+        "en": "Market research to identify potential sources and gather information regarding industry capabilities, and to identify the availability and technical capability of qualified NATO-nation businesses able to provide GeoAI services. Issued solely for informational purposes.",
+        "es": "Estudio de mercado para identificar posibles fuentes y recabar información sobre las capacidades de la industria, así como para determinar la disponibilidad y la capacidad técnica de las empresas cualificadas de las naciones de la OTAN capaces de prestar servicios de GeoAI. Se emite únicamente con fines informativos."
+      },
+      "ncia:method": {
+        "en": "Request for Information",
+        "es": "Solicitud de Información (RFI)"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "12/05/2026",
+      "ncia:plannedSolicitationRelease": null,
+      "ncia:plannedClosingDate": "23/06/2026",
+      "ncia:plannedContractAward": null,
+      "ncia:category": "RFI-RFBV",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2635&ver=7",
+      "ncia:localPdf": "pdfs/RFI-RFBV/RFI-187262-GEOAI_pg2635.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-424358-TSSU",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-424358-TSSU",
+      "title": {
+        "en": "TIER 2 TOOLS AND SECURITY SYSTEMS UPLIFT",
+        "es": "MEJORA DE HERRAMIENTAS Y SISTEMAS DE SEGURIDAD DE NIVEL 2 (TIER 2)"
+      },
+      "description": {
+        "en": "Competition type: Basic Ordering Agreement Plus (BOA+) Best Value. Tier 2 Tools and Security Systems Uplift — design, hardware supply and implementation, allowing re-design of current system capabilities. Five subtasks related to Tier-2 systems used by NCSC for Signature Distribution, Vulnerability Assessment, Forensics Evidence Management and Malware analysis.",
+        "es": "Tipo de competición: Basic Ordering Agreement Plus (BOA+) Mejor Valor. Mejora de Herramientas y Sistemas de Seguridad de Nivel 2 (Tier 2) — diseño, suministro de hardware e implementación, que permite el rediseño de las capacidades actuales del sistema. Cinco subtareas relacionadas con los sistemas de Nivel 2 utilizados por el NCSC para Distribución de Firmas, Evaluación de Vulnerabilidades, Gestión de Evidencias Forenses y análisis de Malware."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "7.700.000,00 €",
+      "ncia:estimatedValueEUR": 7700000,
+      "ncia:opportunityRelease": "27/04/2026",
+      "ncia:plannedSolicitationRelease": "01/09/2026",
+      "ncia:plannedClosingDate": "05/10/2026",
+      "ncia:plannedContractAward": "14/12/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2627&ver=3",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-424358-TSSU_pg2627.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-424357-SIEM",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-424357-SIEM",
+      "title": {
+        "en": "TIER 2 & 3 UPLIFT OF THE SIEM",
+        "es": "MEJORA DE NIVEL 2 Y 3 (TIER 2 Y 3) DEL SIEM"
+      },
+      "description": {
+        "en": "Competition type: Basic Ordering Agreement Plus (BOA+) Best Value. Tier 2+3 Uplift of the SIEM including build of DEV environment: design, hardware supply and implementation to expand the existing NCSC SIEM and increase capacity, plus the Development and Reference environments on Tier-2.",
+        "es": "Tipo de competición: Basic Ordering Agreement Plus (BOA+) Mejor Valor. Mejora de Nivel 2+3 (Tier 2+3) del SIEM, incluida la construcción del entorno DEV: diseño, suministro de hardware e implementación para ampliar el SIEM existente del NCSC e incrementar su capacidad, además de los entornos de Desarrollo y de Referencia en el Nivel 2 (Tier-2)."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "14.400.000,00 €",
+      "ncia:estimatedValueEUR": 14400000,
+      "ncia:opportunityRelease": "27/04/2026",
+      "ncia:plannedSolicitationRelease": "01/09/2026",
+      "ncia:plannedClosingDate": "06/10/2026",
+      "ncia:plannedContractAward": "06/01/2027",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2626&ver=3",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-424357-SIEM_pg2626.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424332-DCEP-UAM",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424332-DCEP-UAM",
+      "title": {
+        "en": "REFRESH AND SUSTAIN DCIS EQUIPMENT POOL WP3 - PROVISION OF USER ACCESS MODULES",
+        "es": "RENOVACIÓN Y SOSTENIMIENTO DEL FONDO DE EQUIPOS DCIS WP3 - PROVISIÓN DE MÓDULOS DE ACCESO DE USUARIO"
+      },
+      "description": {
+        "en": "Delivery of User Access Modules including installation materials. NCIA intends to establish an Indefinite Duration Indefinite Quantity (IDIQ) Framework Contract for up to 5 years or a ceiling of EUR 12,000,000 (whichever comes first), with an initial Task Order placed at contract award. Scope limited to provision of equipment and materials including warranty services.",
+        "es": "Entrega de Módulos de Acceso de Usuario, incluidos los materiales de instalación. La NCIA tiene la intención de establecer un Contrato Marco de Duración Indefinida y Cantidad Indefinida (IDIQ) por un máximo de 5 años o un techo de 12.000.000 EUR (lo que ocurra primero), con una Orden de Trabajo inicial emitida en el momento de la adjudicación del contrato. El alcance se limita a la provisión de equipos y materiales, incluidos los servicios de garantía."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "30/03/2026",
+      "ncia:plannedSolicitationRelease": "13/04/2026",
+      "ncia:plannedClosingDate": "28/04/2026",
+      "ncia:plannedContractAward": "30/06/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2617&ver=2",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424332-DCEP-UAM_pg2617.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-423324-ITMSI",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-423324-ITMSI",
+      "title": {
+        "en": "IT MODERNISATION RECOVERY INCREMENT 1 (ITM-RC1) WP12.A – SERVICE INTEGRATION",
+        "es": "RECUPERACIÓN DE LA MODERNIZACIÓN DE TI INCREMENTO 1 (ITM-RC1) WP12.A – INTEGRACIÓN DE SERVICIOS"
+      },
+      "description": {
+        "en": "The NCI Agency notifies the NATO Nations of its intent to request quotations for work to support the integration of Agency services and to achieve service operations for the services implemented by the ITM-RC1 project.",
+        "es": "La Agencia NCI notifica a las Naciones de la OTAN su intención de solicitar ofertas para los trabajos destinados a respaldar la integración de los servicios de la Agencia y a alcanzar la operación de los servicios implementados por el proyecto ITM-RC1."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "97.200.000,00 €",
+      "ncia:estimatedValueEUR": 97200000,
+      "ncia:opportunityRelease": "17/03/2026",
+      "ncia:plannedSolicitationRelease": "27/04/2026",
+      "ncia:plannedClosingDate": "19/06/2026",
+      "ncia:plannedContractAward": "10/07/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2614&ver=8",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-423324-ITMSI_pg2614.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-424348-IEAC",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-424348-IEAC",
+      "title": {
+        "en": "INFORMATION ENVIRONMENT ASSESSMENT CAPABILITY (IEAC) AUDIENCE RESEARCH",
+        "es": "CAPACIDAD DE EVALUACIÓN DEL ENTORNO DE INFORMACIÓN (IEAC) — INVESTIGACIÓN DE AUDIENCIAS"
+      },
+      "description": {
+        "en": "NCIA is establishing for its Information Environment Assessment (IEA) community a Framework Agreement to execute Audience Research campaigns covering Quantitative Research, Qualitative Research, and Analysis and Reporting across all NATO member nations, via a multi-award IDIQ contract.",
+        "es": "La NCIA está estableciendo para su comunidad de Evaluación del Entorno de Información (IEA) un Acuerdo Marco para ejecutar campañas de Investigación de Audiencias que abarcan Investigación Cuantitativa, Investigación Cualitativa, y Análisis y Elaboración de Informes en todas las naciones miembros de la OTAN, mediante un contrato IDIQ de adjudicación múltiple."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "3.500.000,00 €",
+      "ncia:estimatedValueEUR": 3500000,
+      "ncia:opportunityRelease": "09/03/2026",
+      "ncia:plannedSolicitationRelease": "30/04/2026",
+      "ncia:plannedClosingDate": "15/06/2026",
+      "ncia:plannedContractAward": "30/11/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2611&ver=4",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-424348-IEAC_pg2611.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-424210-IEAC",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-424210-IEAC",
+      "title": {
+        "en": "INFORMATION ENVIRONMENT ASSESSMENT CAPABILITY (IEAC) DATA PLATFORM",
+        "es": "CAPACIDAD DE EVALUACIÓN DEL ENTORNO DE INFORMACIÓN (IEAC) — PLATAFORMA DE DATOS"
+      },
+      "description": {
+        "en": "NCIA is procuring for its IEA community a modern data platform supporting analytically enhanced data products and reports; collaboration, RFI management, tasking, coordination and dissemination; data enrichment, labelling and information management; orchestration of NATO-procured commercial online data-services through web APIs; and indicators and warnings.",
+        "es": "La NCIA está adquiriendo para su comunidad IEA una plataforma de datos moderna que respalda productos e informes de datos analíticamente mejorados; la colaboración, la gestión de RFI, la asignación de tareas, la coordinación y la diseminación; el enriquecimiento de datos, el etiquetado y la gestión de la información; la orquestación de servicios comerciales de datos en línea adquiridos por la OTAN mediante API web; e indicadores y alertas."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "5.000.000,00 €",
+      "ncia:estimatedValueEUR": 5000000,
+      "ncia:opportunityRelease": "09/03/2026",
+      "ncia:plannedSolicitationRelease": "30/04/2026",
+      "ncia:plannedClosingDate": "15/06/2026",
+      "ncia:plannedContractAward": "30/11/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2610&ver=3",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-424210-IEAC_pg2610.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-186487-CWIX",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-186487-CWIX",
+      "title": {
+        "en": "NATO BEACON PROJECTS AND MULTI-DOMAIN C2 FOCUS AREA AT CWIX 2026",
+        "es": "PROYECTOS NATO BEACON Y ÁREA DE INTERÉS DE MANDO Y CONTROL MULTIDOMINIO EN CWIX 2026"
+      },
+      "description": {
+        "en": "Foundation for NATO to utilise the SitaWare Headquarters software suite in the context of the NATO Beacon Project Next Generation Targeting (NGT). Primarily involves attendance at planning conferences ahead of CWIX 2026 and support to a dedicated Multi-Domain Operation (MDO) environment at CWIX 2026, Joint Force Training Centre, Bydgoszcz, Poland.",
+        "es": "Base para que la OTAN utilice el conjunto de software SitaWare Headquarters en el contexto del Proyecto NATO Beacon Next Generation Targeting (NGT). Implica principalmente la asistencia a conferencias de planificación previas a CWIX 2026 y el apoyo a un entorno dedicado de Operación Multidominio (MDO) en CWIX 2026, en el Joint Force Training Centre, Bydgoszcz, Polonia."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "27/02/2026",
+      "ncia:plannedSolicitationRelease": "09/03/2026",
+      "ncia:plannedClosingDate": "23/03/2026",
+      "ncia:plannedContractAward": "01/04/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2605&ver=3",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-186487-CWIX_pg2605.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFQ-CO-424345-NBIIC",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFQ-CO-424345-NBIIC",
+      "title": {
+        "en": "THE OPERATIONS AND MAINTENANCE OF NATO BIOMETRICS IDENTITY INTELLIGENCE CAPABILITY FOR KFOR",
+        "es": "LA OPERACIÓN Y EL MANTENIMIENTO DE LA CAPACIDAD DE INTELIGENCIA DE IDENTIDAD BIOMÉTRICA DE LA OTAN PARA KFOR"
+      },
+      "description": {
+        "en": "Establish a contract for Annual JISR Support – NATO Biometrics Identity Intelligence Capability for KFOR. Scope: (1) O&M services to all biometric equipment for KFOR J2X Vetting Team, ensuring availability, security and continued evolution; (2) specialised training on the delivered equipment and awareness training for technical exploitation in the KFOR AOO.",
+        "es": "Establecer un contrato de Apoyo JISR Anual – Capacidad de Inteligencia de Identidad Biométrica de la OTAN para KFOR. Alcance: (1) servicios de operación y mantenimiento (O&M) de todos los equipos biométricos del Equipo de Verificación (Vetting Team) J2X de KFOR, garantizando su disponibilidad, seguridad y evolución continua; (2) formación especializada sobre los equipos entregados y formación de concienciación para la explotación técnica en el área de operaciones (AOO) de KFOR."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "19/02/2026",
+      "ncia:plannedSolicitationRelease": "23/02/2026",
+      "ncia:plannedClosingDate": "18/03/2026",
+      "ncia:plannedContractAward": "31/03/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2597&ver=2",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFQ-CO-424345-NBIIC_pg2597.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-424333-ARTEMIS-ABM",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-424333-ARTEMIS-ABM",
+      "title": {
+        "en": "PROVISION OF SYSTEM SOFTWARE ENGINEERING SERVICES AND SYSTEM TRANSITION FOR BASIC MODULES FOR ADVANCED RAPID, TARGETING AND EFFECTS MISSION INFORMATION SYSTEM (ARTEMIS)",
+        "es": "PRESTACIÓN DE SERVICIOS DE INGENIERÍA DE SOFTWARE DE SISTEMAS Y TRANSICIÓN DEL SISTEMA PARA LOS MÓDULOS BÁSICOS DEL ADVANCED RAPID, TARGETING AND EFFECTS MISSION INFORMATION SYSTEM (ARTEMIS)"
+      },
+      "description": {
+        "en": "ARTEMIS is the next generation Joint Targeting System. The aim of IFB-424333-ARTEMIS-ABM is to deliver two main work packages: (a) System Software Engineering Services and (b) System Transition.",
+        "es": "ARTEMIS es el Sistema Conjunto de Designación de Objetivos de nueva generación. El objetivo de IFB-424333-ARTEMIS-ABM es entregar dos paquetes de trabajo principales: (a) Servicios de Ingeniería de Software de Sistemas y (b) Transición del Sistema."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "12/02/2026",
+      "ncia:plannedSolicitationRelease": "30/03/2026",
+      "ncia:plannedClosingDate": "26/05/2026",
+      "ncia:plannedContractAward": "15/10/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2589&ver=2",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-424333-ARTEMIS-ABM_pg2589.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424340-e-FIT",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424340-e-FIT",
+      "title": {
+        "en": "COTS IT HARDWARE AND ASSOCIATED SUPPORT – SERVER AND STORAGE EQUIPMENT INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) FRAMEWORK",
+        "es": "HARDWARE DE TI COTS Y SOPORTE ASOCIADO – CONTRATO MARCO DE ENTREGA INDEFINIDA Y CANTIDAD INDEFINIDA (IDIQ) PARA EQUIPOS DE SERVIDOR Y ALMACENAMIENTO"
+      },
+      "description": {
+        "en": "Part of the Enterprise Frequent and Swift Transaction (e-FAST) Contracts Programme. NCI Agency seeks to establish a single-award firm-fixed-price IDIQ framework agreement (e-FIT) for COTS IT Hardware and Associated Support — Server and Storage Equipment, as the preferred vehicle for commercial IT on an 'as needed' basis.",
+        "es": "Forma parte del Programa de Contratos Enterprise Frequent and Swift Transaction (e-FAST). La Agencia NCI busca establecer un acuerdo marco IDIQ de adjudicación única y precio fijo firme (e-FIT) para Hardware de TI COTS y Soporte Asociado — Equipos de Servidor y Almacenamiento, como el vehículo preferente para la TI comercial 'según se necesite'."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "150.000.000,00 €",
+      "ncia:estimatedValueEUR": 150000000,
+      "ncia:opportunityRelease": "12/02/2026",
+      "ncia:plannedSolicitationRelease": "23/03/2026",
+      "ncia:plannedClosingDate": "29/05/2026",
+      "ncia:plannedContractAward": "17/08/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2588&ver=10",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424340-e-FIT_pg2588.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-42602799-AirC2ISInc2-D2A",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-42602799-AirC2ISInc2-D2A",
+      "title": {
+        "en": "AIR COMMAND AND CONTROL INFORMATION SYSTEM INCREMENT 2 (AIRC2IS INC2) DEFENCE DESIGN ANALYSIS (D2A) SIMULATION TOOL",
+        "es": "SISTEMA DE INFORMACIÓN DE MANDO Y CONTROL AÉREO INCREMENTO 2 (AIRC2IS INC2) — HERRAMIENTA DE SIMULACIÓN DE ANÁLISIS DE DISEÑO DE DEFENSA (D2A)"
+      },
+      "description": {
+        "en": "The AirC2IS Inc2 project provides a system to enhance NATO Ballistic Missile Defence (BMD) planning for the Integrated Air and Missile Defence (IAMD) mission, via a unified tool suite: (i) a Planner including AirC2IS functional services, and (ii) a D2A simulation-based application. This NPO's scope is the capability's D2A portion.",
+        "es": "El proyecto AirC2IS Inc2 proporciona un sistema para mejorar la planificación de la Defensa contra Misiles Balísticos (BMD) de la OTAN para la misión de Defensa Aérea y Antimisiles Integrada (IAMD), mediante un conjunto unificado de herramientas: (i) un Planificador que incluye los servicios funcionales de AirC2IS, y (ii) una aplicación basada en simulación D2A. El alcance de esta NPO es la parte D2A de la capacidad."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "09/02/2026",
+      "ncia:plannedSolicitationRelease": "25/06/2026",
+      "ncia:plannedClosingDate": "14/08/2026",
+      "ncia:plannedContractAward": "07/12/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2584&ver=4",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-42602799-AirC2ISInc2-D2A_pg2584.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-115768-AIRC2ISINC2",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-115768-AIRC2ISINC2",
+      "title": {
+        "en": "AIR COMMAND AND CONTROL INFORMATION SYSTEM INCREMENT 2 (AIRC2IS INC2) PLANNER",
+        "es": "SISTEMA DE INFORMACIÓN DE MANDO Y CONTROL AÉREO INCREMENTO 2 (AIRC2IS INC2) — PLANIFICADOR"
+      },
+      "description": {
+        "en": "The AirC2IS Inc2 project provides a system to enhance NATO BMD planning for the IAMD mission, via a unified tool suite: (i) a Planner including AirC2IS functional services, and (ii) a D2A simulation-based application. This NPO's scope is the capability's Planner portion.",
+        "es": "El proyecto AirC2IS Inc2 proporciona un sistema para mejorar la planificación de la BMD de la OTAN para la misión IAMD, mediante un conjunto unificado de herramientas: (i) un Planificador que incluye los servicios funcionales de AirC2IS, y (ii) una aplicación basada en simulación D2A. El alcance de esta NPO es la parte del Planificador de la capacidad."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "06/02/2026",
+      "ncia:plannedSolicitationRelease": "31/03/2026",
+      "ncia:plannedClosingDate": "05/05/2026",
+      "ncia:plannedContractAward": "30/09/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2583&ver=2",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-115768-AIRC2ISINC2_pg2583.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFP-CO-424322-SOF",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFP-CO-424322-SOF",
+      "title": {
+        "en": "COMMUNITY OF INTEREST (COL) SERVICES INSTALLATIONS TO SOF C2 CIS",
+        "es": "INSTALACIONES DE SERVICIOS DE COMUNIDAD DE INTERÉS (CoI) PARA EL SOF C2 CIS"
+      },
+      "description": {
+        "en": "Installation and basic (standard) configuration of around 20 selected Community of Interest (CoI) Services (formerly Functional Area Services), including databases and dependencies, deployed across the SOF C2 CIS capability: Mission Anchor Function (MAF) and Deployable Points of Presence (DPoPs) supporting SOCC, SOCC FWD, SOTG, SOPLE, SOLE and SOLO.",
+        "es": "Instalación y configuración básica (estándar) de unos 20 Servicios de Comunidad de Interés (CoI) seleccionados (antes denominados Servicios de Área Funcional), incluidas las bases de datos y sus dependencias, desplegados en toda la capacidad SOF C2 CIS: Mission Anchor Function (MAF) y Puntos de Presencia Desplegables (DPoPs) que dan apoyo a SOCC, SOCC FWD, SOTG, SOPLE, SOLE y SOLO."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "4.500.000,00 €",
+      "ncia:estimatedValueEUR": 4500000,
+      "ncia:opportunityRelease": "20/02/2026",
+      "ncia:plannedSolicitationRelease": "31/03/2026",
+      "ncia:plannedClosingDate": "30/05/2026",
+      "ncia:plannedContractAward": "30/09/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2578&ver=5",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFP-CO-424322-SOF_pg2578.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424239",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424239",
+      "title": {
+        "en": "DATA CENTRE MODULES - INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) FRAMEWORK FOR THE PROVISION OF CONTAINERISED, MODULE DATA CENTRE CAPABILITIES",
+        "es": "MÓDULOS DE CENTRO DE DATOS - CONTRATO MARCO DE ENTREGA INDEFINIDA Y CANTIDAD INDEFINIDA (IDIQ) PARA LA PROVISIÓN DE CAPACIDADES DE CENTRO DE DATOS MODULAR Y CONTENERIZADO"
+      },
+      "description": {
+        "en": "Indefinite Delivery, Indefinite Quantity (IDIQ) Framework for the provision of containerised, modular Data Centre capabilities.",
+        "es": "Contrato Marco de Entrega Indefinida y Cantidad Indefinida (IDIQ) para la provisión de capacidades de Centro de Datos modular y contenerizado."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "200.000.000,00 €",
+      "ncia:estimatedValueEUR": 200000000,
+      "ncia:opportunityRelease": "22/01/2026",
+      "ncia:plannedSolicitationRelease": "31/03/2026",
+      "ncia:plannedClosingDate": "05/05/2026",
+      "ncia:plannedContractAward": "31/05/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2576&ver=4",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424239_pg2576.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424325-SOCC-SOLO",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424325-SOCC-SOLO",
+      "title": {
+        "en": "PROVIDE DEPLOYABLE POINTS OF PRESENCE TO LIAISON ELEMENTS (LES) TO SPECIAL OPERATIONS FORCES – WP2 (SOLO)",
+        "es": "PROPORCIONAR PUNTOS DE PRESENCIA DESPLEGABLES A LOS ELEMENTOS DE ENLACE (LEs) DE LAS FUERZAS DE OPERACIONES ESPECIALES – WP2 (SOLO)"
+      },
+      "description": {
+        "en": "Provide Deployable Points of Presence to Liaison Elements (LEs) to Special Operations Forces – Work Package 2 (SOLO — Special Operations Liaison Officers).",
+        "es": "Proporcionar Puntos de Presencia Desplegables a los Elementos de Enlace (LEs) de las Fuerzas de Operaciones Especiales – Paquete de Trabajo 2 (SOLO — Oficiales de Enlace de Operaciones Especiales)."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "22/12/2025",
+      "ncia:plannedSolicitationRelease": "16/03/2026",
+      "ncia:plannedClosingDate": "29/05/2026",
+      "ncia:plannedContractAward": "31/07/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2568&ver=2",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424325-SOCC-SOLO_pg2568.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424324-SOCC-LES",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424324-SOCC-LES",
+      "title": {
+        "en": "PROVIDE DEPLOYABLE POINTS OF PRESENCE TO LIAISON ELEMENTS (LES) TO SPECIAL OPERATIONS FORCES – WP1 (SOPLE & SOLE)",
+        "es": "PROPORCIONAR PUNTOS DE PRESENCIA DESPLEGABLES A LOS ELEMENTOS DE ENLACE (LEs) DE LAS FUERZAS DE OPERACIONES ESPECIALES – WP1 (SOPLE Y SOLE)"
+      },
+      "description": {
+        "en": "Provide Deployable Points of Presence to Liaison Elements (LEs) to Special Operations Forces – Work Package 1 (SOPLE — Special Operations Planning Liaison Element & SOLE — Special Operations Liaison Element).",
+        "es": "Proporcionar Puntos de Presencia Desplegables a los Elementos de Enlace (LEs) de las Fuerzas de Operaciones Especiales – Paquete de Trabajo 1 (SOPLE — Elemento de Enlace de Planificación de Operaciones Especiales y SOLE — Elemento de Enlace de Operaciones Especiales)."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": null,
+      "ncia:estimatedValueEUR": null,
+      "ncia:opportunityRelease": "22/12/2025",
+      "ncia:plannedSolicitationRelease": "29/05/2026",
+      "ncia:plannedClosingDate": "13/07/2026",
+      "ncia:plannedContractAward": "04/09/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2567&ver=4",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424324-SOCC-LES_pg2567.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424323",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424323",
+      "title": {
+        "en": "INITIAL SOLUTIONS FOR ENABLEMENT SUPPORT SERVICES (ESS) LOGISTICS SUITE (LOGSUITE)",
+        "es": "SOLUCIONES INICIALES PARA EL CONJUNTO LOGÍSTICO (LOGSUITE) DE LOS SERVICIOS DE APOYO A LA HABILITACIÓN (ESS)"
+      },
+      "description": {
+        "en": "Provide an ESS capability with a coherent suite of interoperable functional services to improve NATO logistics, military engineering and medical capabilities, enabling SACEUR, the NATO Command Structure (NCS) and the NATO Force Structure (NFS) to address shortfalls in sustainment services across the full spectrum of NATO operations.",
+        "es": "Proporcionar una capacidad ESS con un conjunto coherente de servicios funcionales interoperables para mejorar las capacidades logísticas, de ingeniería militar y médicas de la OTAN, permitiendo a SACEUR, a la Estructura de Mando de la OTAN (NCS) y a la Estructura de Fuerzas de la OTAN (NFS) subsanar las carencias en los servicios de sostenimiento en todo el espectro de las operaciones de la OTAN."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "3.000.000,00 €",
+      "ncia:estimatedValueEUR": 3000000,
+      "ncia:opportunityRelease": "19/12/2025",
+      "ncia:plannedSolicitationRelease": "20/05/2026",
+      "ncia:plannedClosingDate": "16/07/2026",
+      "ncia:plannedContractAward": "09/09/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2565&ver=6",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424323_pg2565.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424256-SOFC2CIS-ACE",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424256-SOFC2CIS-ACE",
+      "title": {
+        "en": "ALTERNATE, CONTINGENCY AND EMERGENCY (ACE) TRANSMISSION MEANS AND AUTOMATIC SWITCHING FOR SOF SUPPORTING SOCC, SOTG AND LES - WP2",
+        "es": "MEDIOS DE TRANSMISIÓN ALTERNATIVOS, DE CONTINGENCIA Y DE EMERGENCIA (ACE) Y CONMUTACIÓN AUTOMÁTICA PARA LAS SOF EN APOYO DE SOCC, SOTG Y LES - WP2"
+      },
+      "description": {
+        "en": "Provision of NATO-Owned Equipment – Multi-Bearer Switching Solution and Additional Terminals. Estimated value: EUR 100,000,000 ceiling over the five-year contract life; EUR 27,601,766 initial Task Order placed at contract award as Firm-Fixed-Price.",
+        "es": "Provisión de Equipo Propiedad de la OTAN – Solución de Conmutación Multiportadora y Terminales Adicionales. Valor estimado: techo de 100.000.000 EUR durante la vida del contrato de cinco años; Orden de Trabajo inicial de 27.601.766 EUR emitida en el momento de la adjudicación del contrato como Precio Fijo Firme."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "27.601.766,00 €",
+      "ncia:estimatedValueEUR": 27601766,
+      "ncia:opportunityRelease": "18/12/2025",
+      "ncia:plannedSolicitationRelease": "30/06/2026",
+      "ncia:plannedClosingDate": "31/08/2026",
+      "ncia:plannedContractAward": "31/10/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2564&ver=10",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424256-SOFC2CIS-ACE_pg2564.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-422181-ASNMC",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-422181-ASNMC",
+      "title": {
+        "en": "ADVANCED SATCOM NETWORK MANAGEMENT CAPABILITY (ASNMC)",
+        "es": "CAPACIDAD AVANZADA DE GESTIÓN DE RED SATCOM (ASNMC)"
+      },
+      "description": {
+        "en": "Technology refresh for the existing Advanced SATCOM Network Management Capability (ASNMC) system and its significant enhancement to support additional NATO static and deployable satellite ground terminals. Estimated value: 19,835,514 EUR (INV) + 3,953,028 EUR (O&M).",
+        "es": "Renovación tecnológica del sistema existente de Capacidad Avanzada de Gestión de Red SATCOM (ASNMC) y su mejora significativa para dar soporte a terminales terrestres de satélite adicionales, estáticos y desplegables, de la OTAN. Valor estimado: 19.835.514 EUR (INV) + 3.953.028 EUR (O&M)."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "19.835.514,00 €",
+      "ncia:estimatedValueEUR": 19835514,
+      "ncia:opportunityRelease": "05/11/2025",
+      "ncia:plannedSolicitationRelease": "22/04/2026",
+      "ncia:plannedClosingDate": "30/07/2026",
+      "ncia:plannedContractAward": "01/10/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2539&ver=8",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-422181-ASNMC_pg2539.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-15571-TACSAT",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-15571-TACSAT",
+      "title": {
+        "en": "PROCUREMENT OF ULTRA HIGH FREQUENCY (UHF) TACTICAL SATELLITE (TACSAT) RADIOS – ANCILLARIES AND INSTALLATION FOR STATIC SITES",
+        "es": "ADQUISICIÓN DE RADIOS DE SATÉLITE TÁCTICO (TACSAT) DE FRECUENCIA ULTRA ALTA (UHF) – ACCESORIOS E INSTALACIÓN PARA EMPLAZAMIENTOS ESTÁTICOS"
+      },
+      "description": {
+        "en": "The NCI Agency notifies the NATO Nations of its intent to invite bids for the procurement of Ultra High Frequency (UHF) Tactical Satellite (TACSAT) Radios – Ancillaries and Installation for Static Sites.",
+        "es": "La Agencia NCI notifica a las Naciones de la OTAN su intención de invitar a presentar ofertas para la adquisición de Radios de Satélite Táctico (TACSAT) de Frecuencia Ultra Alta (UHF) – Accesorios e Instalación para Emplazamientos Estáticos."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "9.142.952,00 €",
+      "ncia:estimatedValueEUR": 9142952,
+      "ncia:opportunityRelease": "12/01/2026",
+      "ncia:plannedSolicitationRelease": "31/03/2026",
+      "ncia:plannedClosingDate": "30/06/2026",
+      "ncia:plannedContractAward": "30/09/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2536&ver=5",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-15571-TACSAT_pg2536.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-424244-SATCOM",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-424244-SATCOM",
+      "title": {
+        "en": "PROVISION OF AUGMENTATION SATCOM SERVICES",
+        "es": "PROVISIÓN DE SERVICIOS SATCOM DE AUMENTO (AUGMENTATION)"
+      },
+      "description": {
+        "en": "Establish a pre-competed contractual framework serving as the preferred vehicle for various categories of commercial Augmentation SATCOM Services on an 'as needed' basis, supporting expedient commencement of COMSATCOM service delivery in response to emergent operational requirements.",
+        "es": "Establecer un marco contractual precompetido que sirva de vehículo preferente para diversas categorías de Servicios SATCOM de Aumento comerciales 'según se necesite', respaldando el inicio ágil de la prestación de servicios COMSATCOM en respuesta a requisitos operativos emergentes."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "8.071.406,00 €",
+      "ncia:estimatedValueEUR": 8071406,
+      "ncia:opportunityRelease": "24/10/2025",
+      "ncia:plannedSolicitationRelease": "21/05/2026",
+      "ncia:plannedClosingDate": "13/08/2026",
+      "ncia:plannedContractAward": "01/11/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2529&ver=4",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-424244-SATCOM_pg2529.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-115686-SGSCLS",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-115686-SGSCLS",
+      "title": {
+        "en": "CONTRACTOR LOGISTIC SUPPORT (CLS) FOR NATO SATELLITE GROUND STATIONS",
+        "es": "APOYO LOGÍSTICO DEL CONTRATISTA (CLS) PARA LAS ESTACIONES TERRESTRES DE SATÉLITE DE LA OTAN"
+      },
+      "description": {
+        "en": "Procurement method: International Competitive Bidding (ICB). RFBV Closing Date: 20 July 2026. The project anticipates utilising commercially available SATCOM products and services; product development is not anticipated. A Request for Bidder Views (RFBV) is presented as a draft of the prospective IFB.",
+        "es": "Método de adquisición: Licitación Competitiva Internacional (ICB). Fecha de cierre de la RFBV: 20 de julio de 2026. El proyecto prevé utilizar productos y servicios SATCOM disponibles comercialmente; no se prevé desarrollo de producto. Se presenta una Solicitud de Opinión de Licitadores (RFBV) como borrador de la prospectiva IFB."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "6.500.000,00 €",
+      "ncia:estimatedValueEUR": 6500000,
+      "ncia:opportunityRelease": "24/10/2025",
+      "ncia:plannedSolicitationRelease": "03/06/2026",
+      "ncia:plannedClosingDate": "14/09/2026",
+      "ncia:plannedContractAward": "01/11/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2528&ver=5",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/IFB-CO-115686-SGSCLS_pg2528.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/RFP-CO-424296-CSDM",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "RFP-CO-424296-CSDM",
+      "title": {
+        "en": "CYBER SECURITY DYNAMIC MARKETPLACE LOT 1",
+        "es": "MERCADO DINÁMICO DE CIBERSEGURIDAD LOTE 1"
+      },
+      "description": {
+        "en": "Establish the Cyber Security Dynamic Marketplace (CSDM), a multiple-award IDIQ framework designed to give NATO faster, more flexible and more effective access to cyber security capabilities, tools and services — a structured marketplace of qualified suppliers across defined functional domains, with additional Lots anticipated in future phases.",
+        "es": "Establecer el Mercado Dinámico de Ciberseguridad (CSDM), un marco IDIQ de adjudicación múltiple diseñado para dar a la OTAN un acceso más rápido, flexible y eficaz a capacidades, herramientas y servicios de ciberseguridad — un mercado estructurado de proveedores cualificados en dominios funcionales definidos, con Lotes adicionales previstos en fases futuras."
+      },
+      "ncia:method": {
+        "en": "NATO Competitive Procurement",
+        "es": "Licitación Competitiva OTAN"
+      },
+      "ncia:estimatedValue": "500.000.000,00 €",
+      "ncia:estimatedValueEUR": 500000000,
+      "ncia:opportunityRelease": "03/10/2025",
+      "ncia:plannedSolicitationRelease": "31/12/2025",
+      "ncia:plannedClosingDate": "26/02/2026",
+      "ncia:plannedContractAward": "31/03/2026",
+      "ncia:category": "Competitive-Procurement",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2517&ver=4",
+      "ncia:localPdf": "pdfs/Competitive-Procurement/RFP-CO-424296-CSDM_pg2517.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-422181-ASNMC-2",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-422181-ASNMC",
+      "title": {
+        "en": "ADVANCED SATCOM NETWORK MONITORING AND CONTROL (ASNMC) CAPABILITY",
+        "es": "CAPACIDAD AVANZADA DE MONITORIZACIÓN Y CONTROL DE RED SATCOM (ASNMC)"
+      },
+      "description": {
+        "en": "Technology refresh for the existing ASNMC system and its significant enhancement to support additional NATO static and deployable satellite ground terminals. The system allows remote monitoring and control of satellite communication assets from a centralised location.",
+        "es": "Renovación tecnológica del sistema ASNMC existente y su mejora significativa para dar soporte a terminales terrestres de satélite adicionales, estáticos y desplegables, de la OTAN. El sistema permite la monitorización y el control remotos de los activos de comunicación por satélite desde una ubicación centralizada."
+      },
+      "ncia:method": {
+        "en": "ICB or BOA+",
+        "es": "ICB o BOA+"
+      },
+      "ncia:estimatedValue": "19.835.514,00 €",
+      "ncia:estimatedValueEUR": 19835514,
+      "ncia:opportunityRelease": "24/03/2025",
+      "ncia:plannedSolicitationRelease": "22/04/2026",
+      "ncia:plannedClosingDate": "15/07/2026",
+      "ncia:plannedContractAward": "01/10/2026",
+      "ncia:category": "ICB-BOA",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2406&ver=2",
+      "ncia:localPdf": "pdfs/ICB-BOA/IFB-CO-422181-ASNMC_pg2406.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-423300-SSSB",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-423300-SSSB",
+      "title": {
+        "en": "ACQUISITION AND INSTALLATION OF LINK 22 TACTICAL DATA LINK (TDL) TEST CAPABILITY AT NATO SWACR RANGES",
+        "es": "ADQUISICIÓN E INSTALACIÓN DE LA CAPACIDAD DE PRUEBA DEL ENLACE DE DATOS TÁCTICO (TDL) LINK 22 EN LOS POLÍGONOS SWACR DE LA OTAN"
+      },
+      "description": {
+        "en": "Procurement, assembly, integration and installation of COTS hardware and site adaptation for the Link 22 Tactical Data Link (TDL) Test Capability at NATO Sensors and Weapons Accuracy Check Ranges (SWACR). Replaces the obsolete Link 11 test string at 3 test ranges: USA (1 site), Greece (1 site) and Norway (1 site).",
+        "es": "Adquisición, ensamblaje, integración e instalación de hardware COTS y adaptación de emplazamientos para la Capacidad de Prueba del Enlace de Datos Táctico (TDL) Link 22 en los Polígonos de Verificación de Precisión de Sensores y Armamento (SWACR) de la OTAN. Sustituye la cadena de pruebas obsoleta Link 11 en 3 polígonos de prueba: EE. UU. (1 emplazamiento), Grecia (1 emplazamiento) y Noruega (1 emplazamiento)."
+      },
+      "ncia:method": {
+        "en": "ICB or BOA+",
+        "es": "ICB o BOA+"
+      },
+      "ncia:estimatedValue": "4.100.000,00 €",
+      "ncia:estimatedValueEUR": 4100000,
+      "ncia:opportunityRelease": "29/11/2024",
+      "ncia:plannedSolicitationRelease": "15/05/2025",
+      "ncia:plannedClosingDate": "30/06/2025",
+      "ncia:plannedContractAward": "01/09/2025",
+      "ncia:category": "ICB-BOA",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2341&ver=3",
+      "ncia:localPdf": "pdfs/ICB-BOA/IFB-CO-423300-SSSB_pg2341.pdf"
+    },
+    {
+      "@id": "ncia:opportunity/IFB-CO-423291-PPFA",
+      "@type": "ncia:ProcurementOpportunity",
+      "identifier": "IFB-CO-423291-PPFA",
+      "title": {
+        "en": "PROVIDE MULTI-BAND PERSON-PACK & FLY-AWAY SATELLITE TERMINALS",
+        "es": "PROPORCIONAR TERMINALES DE SATÉLITE MULTIBANDA TIPO PERSON-PACK Y FLY-AWAY"
+      },
+      "description": {
+        "en": "Establish an IDIQ Framework Contract for SATCOM on-the-Pause (SOTP) terminals of different sizes and capabilities over 5 years. These Flexibly Assigned SATCOM Terminals (FAST) — Very Small Fly-Away (VSFA), Small Fly-Away (SFA), Medium Fly-Away (MFA) and Large Fly-Away (LFA) — range from Person Packs to 2.4m fly-away terminals.",
+        "es": "Establecer un Contrato Marco IDIQ para terminales SATCOM on-the-Pause (SOTP) de diferentes tamaños y capacidades a lo largo de 5 años. Estos Terminales SATCOM de Asignación Flexible (FAST) — Very Small Fly-Away (VSFA), Small Fly-Away (SFA), Medium Fly-Away (MFA) y Large Fly-Away (LFA) — abarcan desde Person Packs hasta terminales fly-away de 2,4 m."
+      },
+      "ncia:method": {
+        "en": "ICB or BOA+",
+        "es": "ICB o BOA+"
+      },
+      "ncia:estimatedValue": "65.000.000,00 €",
+      "ncia:estimatedValueEUR": 65000000,
+      "ncia:opportunityRelease": "03/10/2024",
+      "ncia:plannedSolicitationRelease": "31/10/2025",
+      "ncia:plannedClosingDate": "26/06/2026",
+      "ncia:plannedContractAward": "31/07/2026",
+      "ncia:category": "ICB-BOA",
+      "url": "https://www.ncia.nato.int/systems/file_download.ashx?pg=2233&ver=7",
+      "ncia:localPdf": "pdfs/ICB-BOA/IFB-CO-423291-PPFA_pg2233.pdf"
+    }
+  ]
+}

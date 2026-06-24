@@ -1,0 +1,1061 @@
+{
+  "note": {
+    "en": "Glossary of NATO / NCI Agency acronyms relevant to Command, Control, Communications (C3), CIS and procurement. Definitions are drawn from authoritative NATO sources where possible. The 'verbatim' flag is true only when the wording closely matches a published NATO source (e.g. AAP-06, AJP-6, NISP, NAF); otherwise it is a faithful summary. Always validate against the primary source before official use.",
+    "es": "Glosario de acronimos de la OTAN / Agencia NCI relevantes para Mando, Control y Comunicaciones (C3), CIS y contratacion. Las definiciones proceden de fuentes autorizadas de la OTAN siempre que es posible. El indicador 'verbatim' es verdadero solo cuando la redaccion coincide estrechamente con una fuente publicada de la OTAN (p. ej. AAP-06, AJP-6, NISP, NAF); de lo contrario es un resumen fiel. Verifique siempre con la fuente primaria antes de un uso oficial."
+  },
+  "primarySources": [
+    { "id": "aap-06", "name": "AAP-06 NATO Glossary of Terms and Definitions", "url": "https://nso.nato.int/nso/nsdd/main/standards/ap-details/1217/EN" },
+    { "id": "ajp-6", "name": "AJP-6 Allied Joint Doctrine for CIS", "url": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-communication-and-information-systems-ajp-6" },
+    { "id": "nisp", "name": "NISP Baseline 16 (ADatP-34)", "url": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf" },
+    { "id": "naf", "name": "NATO Architecture Framework v4.1", "url": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf" },
+    { "id": "nato-web", "name": "NATO official website (topic pages)", "url": "https://www.nato.int/" },
+    { "id": "ncia-web", "name": "NCI Agency website", "url": "https://www.ncia.nato.int/" },
+    { "id": "shape-web", "name": "SHAPE / ACO website", "url": "https://shape.nato.int/" }
+  ],
+  "items": [
+    {
+      "acronym": "AAP-06",
+      "term": "Allied Administrative Publication 06 - NATO Glossary of Terms and Definitions",
+      "definition": "The authoritative NATO glossary listing terms and definitions of military significance for use throughout NATO, maintained by the NATO Standardization Office.",
+      "verbatim": false,
+      "sourceId": "aap-06",
+      "sourceUrl": "https://nso.nato.int/nso/nsdd/main/standards/ap-details/1217/EN",
+      "description": {
+        "en": "The single, agreed reference for NATO terminology, updated periodically and binding across the Alliance.",
+        "es": "La referencia unica y acordada para la terminologia de la OTAN, actualizada periodicamente y vinculante en toda la Alianza."
+      }
+    },
+    {
+      "acronym": "AC/322",
+      "term": "Consultation, Command and Control Board (C3 Board) committee reference",
+      "definition": "The NATO committee reference designation for the C3 Board (formerly the NATO C3 Board), the senior multinational body responsible for consultation, command and control policy, CIS interoperability and standardization.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_69330.htm",
+      "description": {
+        "en": "AC/322 documents set NATO C3 and CIS policy and standards; the reference is widely cited in interoperability agreements.",
+        "es": "Los documentos AC/322 fijan la politica y normas C3 y CIS de la OTAN; la referencia se cita ampliamente en acuerdos de interoperabilidad."
+      }
+    },
+    {
+      "acronym": "ACO",
+      "term": "Allied Command Operations",
+      "definition": "One of NATO's two strategic commands, responsible for planning and executing all Alliance operations; headquartered at SHAPE in Mons, Belgium, and led by SACEUR.",
+      "verbatim": false,
+      "sourceId": "shape-web",
+      "sourceUrl": "https://shape.nato.int/",
+      "description": {
+        "en": "ACO conducts NATO's operational missions worldwide through its subordinate joint and component commands.",
+        "es": "ACO dirige las misiones operativas de la OTAN en todo el mundo a traves de sus mandos conjuntos y de componente subordinados."
+      }
+    },
+    {
+      "acronym": "ACT",
+      "term": "Allied Command Transformation",
+      "definition": "NATO's strategic command responsible for driving the transformation of Alliance forces and capabilities, including warfare development, training, doctrine and concepts; headquartered in Norfolk, Virginia, USA.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.act.nato.int/",
+      "description": {
+        "en": "ACT shapes the future of NATO by developing concepts, capabilities and interoperability standards.",
+        "es": "ACT moldea el futuro de la OTAN desarrollando conceptos, capacidades y normas de interoperabilidad."
+      }
+    },
+    {
+      "acronym": "ADatP-34",
+      "term": "Allied Data Publication 34 - NATO Interoperability Standards and Profiles (NISP)",
+      "definition": "The NATO publication that promulgates mandatory and candidate interoperability standards and profiles for C3 systems, published as the NISP.",
+      "verbatim": false,
+      "sourceId": "nisp",
+      "sourceUrl": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+      "description": {
+        "en": "ADatP-34 / NISP guides procurement and engineering toward interoperable NATO information systems.",
+        "es": "ADatP-34 / NISP orienta la contratacion y la ingenieria hacia sistemas de informacion interoperables de la OTAN."
+      }
+    },
+    {
+      "acronym": "AGS",
+      "term": "Alliance Ground Surveillance",
+      "definition": "A NATO-owned and operated system providing wide-area ground and maritime surveillance using RQ-4D Phoenix high-altitude unmanned aircraft, based at Sigonella, Italy.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_48892.htm",
+      "description": {
+        "en": "AGS gives commanders a persistent, all-weather ISR picture of the situation on the ground.",
+        "es": "AGS ofrece a los mandos una imagen ISR persistente y en todo tiempo de la situacion terrestre."
+      }
+    },
+    {
+      "acronym": "AIRCOM",
+      "term": "Allied Air Command",
+      "definition": "NATO's single command for air and space power, responsible for all Alliance air operations; headquartered at Ramstein Air Base, Germany.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://ac.nato.int/",
+      "description": {
+        "en": "AIRCOM directs NATO air policing, air defence and air operations across the European theatre.",
+        "es": "AIRCOM dirige la policia aerea, la defensa aerea y las operaciones aereas de la OTAN en el teatro europeo."
+      }
+    },
+    {
+      "acronym": "AJP-6",
+      "term": "Allied Joint Publication 6 - Allied Joint Doctrine for Communication and Information Systems",
+      "definition": "The keystone NATO doctrine publication setting out principles for the planning, provision and management of communication and information systems in support of joint operations.",
+      "verbatim": false,
+      "sourceId": "ajp-6",
+      "sourceUrl": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-communication-and-information-systems-ajp-6",
+      "description": {
+        "en": "AJP-6 is the doctrinal foundation for CIS support to NATO joint operations.",
+        "es": "AJP-6 es la base doctrinal para el apoyo CIS a las operaciones conjuntas de la OTAN."
+      }
+    },
+    {
+      "acronym": "APT",
+      "term": "Advanced Persistent Threat",
+      "definition": "A sophisticated, well-resourced threat actor (often state-sponsored) that gains and maintains long-term unauthorized access to networks to achieve espionage or disruption objectives.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/about-us/cyber-security.html",
+      "description": {
+        "en": "APTs are a primary concern for NATO cyber defence given their stealth and persistence.",
+        "es": "Las APT son una preocupacion principal para la ciberdefensa de la OTAN por su sigilo y persistencia."
+      }
+    },
+    {
+      "acronym": "ARF",
+      "term": "Architecture Requirements Framework",
+      "definition": "A structured set of requirements and processes used within NATO architecture work to capture, organize and trace capability and system requirements.",
+      "verbatim": false,
+      "sourceId": "naf",
+      "sourceUrl": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf",
+      "description": {
+        "en": "Used to align architecture products with capability needs in NATO programmes.",
+        "es": "Se utiliza para alinear los productos de arquitectura con las necesidades de capacidad en los programas de la OTAN."
+      }
+    },
+    {
+      "acronym": "ARTEMIS",
+      "term": "Allied Reconnaissance Tactical Electronic Maritime Intelligence System (NATO ISR/data context)",
+      "definition": "A NATO-context designation associated with intelligence, surveillance and reconnaissance data exploitation and federated ISR services; used in several NCI Agency and Allied programme contexts.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/",
+      "description": {
+        "en": "Project/system name appearing in NATO ISR and data-exploitation initiatives; verify the specific programme context.",
+        "es": "Nombre de proyecto/sistema que aparece en iniciativas de ISR y explotacion de datos de la OTAN; verifique el contexto especifico del programa."
+      }
+    },
+    {
+      "acronym": "ATO",
+      "term": "Authorization to Operate (also Air Tasking Order)",
+      "definition": "In security accreditation, the formal management decision authorizing an information system to operate and accepting the residual risk. In air operations, the Air Tasking Order is the order assigning air missions and sorties.",
+      "verbatim": false,
+      "sourceId": "nisp",
+      "sourceUrl": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+      "description": {
+        "en": "Two common meanings in NATO C3: accreditation Authorization to Operate, and the air operations Air Tasking Order.",
+        "es": "Dos significados comunes en C3 de la OTAN: la Autorizacion para Operar de acreditacion y la Orden de Asignacion de Tareas Aereas."
+      }
+    },
+    {
+      "acronym": "AWACS",
+      "term": "Airborne Warning and Control System",
+      "definition": "NATO's fleet of E-3A Sentry aircraft providing airborne early warning, surveillance and command and control, operated by the NATO Airborne Early Warning and Control Force.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_48904.htm",
+      "description": {
+        "en": "AWACS aircraft give the Alliance a long-range radar and battle-management capability from the air.",
+        "es": "Los aviones AWACS dan a la Alianza una capacidad de radar de largo alcance y gestion de batalla desde el aire."
+      }
+    },
+    {
+      "acronym": "BOA",
+      "term": "Basic Ordering Agreement",
+      "definition": "A framework contractual instrument used in NATO/NCI Agency procurement that establishes terms and conditions under which future orders may be placed, without being a contract for specific quantities in itself.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "BOAs streamline repeat purchasing by pre-agreeing terms with selected suppliers.",
+        "es": "Los BOA agilizan las compras repetidas acordando previamente las condiciones con proveedores seleccionados."
+      }
+    },
+    {
+      "acronym": "C2",
+      "term": "Command and Control",
+      "definition": "The exercise of authority and direction by a properly designated commander over assigned and attached forces in the accomplishment of the mission.",
+      "verbatim": true,
+      "sourceId": "aap-06",
+      "sourceUrl": "https://nso.nato.int/nso/nsdd/main/standards/ap-details/1217/EN",
+      "description": {
+        "en": "C2 is the foundational function that the Alliance's CIS exists to support.",
+        "es": "El C2 es la funcion fundamental para cuyo apoyo existen los CIS de la Alianza."
+      }
+    },
+    {
+      "acronym": "C3",
+      "term": "Consultation, Command and Control",
+      "definition": "The integrated NATO framework of consultation, command and control capabilities, encompassing the people, processes, information and systems that enable the Alliance to decide and act.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_69330.htm",
+      "description": {
+        "en": "C3 is the overarching concept under which NATO CIS and command capabilities are organized.",
+        "es": "C3 es el concepto general bajo el cual se organizan las capacidades CIS y de mando de la OTAN."
+      }
+    },
+    {
+      "acronym": "CAOC",
+      "term": "Combined Air Operations Centre",
+      "definition": "A NATO command and control facility for planning, tasking and executing air operations within an assigned area; NATO operates CAOCs at Uedem (Germany) and Torrejon (Spain).",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://ac.nato.int/",
+      "description": {
+        "en": "CAOCs conduct NATO's day-to-day air policing and air battle management.",
+        "es": "Los CAOC realizan la policia aerea diaria y la gestion de la batalla aerea de la OTAN."
+      }
+    },
+    {
+      "acronym": "CIS",
+      "term": "Communication and Information Systems",
+      "definition": "The assembly of equipment, methods, procedures and personnel organized to accomplish information conveyance and processing functions in support of command and control.",
+      "verbatim": false,
+      "sourceId": "ajp-6",
+      "sourceUrl": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-communication-and-information-systems-ajp-6",
+      "description": {
+        "en": "CIS underpins all modern NATO command, control and consultation activities.",
+        "es": "Los CIS sustentan todas las actividades modernas de mando, control y consulta de la OTAN."
+      }
+    },
+    {
+      "acronym": "CNAD",
+      "term": "Conference of National Armaments Directors",
+      "definition": "The senior NATO committee responsible for fostering cooperation in armaments, capability development and defence procurement among Allies.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49154.htm",
+      "description": {
+        "en": "CNAD coordinates multinational armaments cooperation and equipment programmes.",
+        "es": "La CNAD coordina la cooperacion multinacional en armamento y los programas de equipamiento."
+      }
+    },
+    {
+      "acronym": "COI",
+      "term": "Community of Interest",
+      "definition": "A collaborative grouping of users who share common goals, interests or business processes and who exchange information within a defined NATO information-sharing context.",
+      "verbatim": false,
+      "sourceId": "naf",
+      "sourceUrl": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf",
+      "description": {
+        "en": "COIs structure information exchange and service requirements in federated NATO environments.",
+        "es": "Las COI estructuran el intercambio de informacion y los requisitos de servicio en entornos federados de la OTAN."
+      }
+    },
+    {
+      "acronym": "COTS",
+      "term": "Commercial Off-The-Shelf",
+      "definition": "Commercially available products that can be procured and used with little or no modification, frequently used in NATO acquisition to reduce cost and delivery time.",
+      "verbatim": false,
+      "sourceId": "nisp",
+      "sourceUrl": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+      "description": {
+        "en": "COTS solutions are favoured where they meet NATO interoperability and security needs.",
+        "es": "Las soluciones COTS se prefieren cuando cumplen las necesidades de interoperabilidad y seguridad de la OTAN."
+      }
+    },
+    {
+      "acronym": "CyOC",
+      "term": "Cyberspace Operations Centre",
+      "definition": "NATO's theatre-level centre at SHAPE that provides situational awareness of cyberspace and coordinates the operational employment of cyberspace as a domain in support of Alliance operations.",
+      "verbatim": false,
+      "sourceId": "shape-web",
+      "sourceUrl": "https://shape.nato.int/",
+      "description": {
+        "en": "The CyOC integrates cyberspace into NATO operational planning and execution.",
+        "es": "El CyOC integra el ciberespacio en la planificacion y ejecucion operativa de la OTAN."
+      }
+    },
+    {
+      "acronym": "DACCC",
+      "term": "Deployable Air Command and Control Centre",
+      "definition": "A NATO deployable capability providing air command and control, surveillance and air battle management in support of operations; based at Poggio Renatico, Italy.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://ac.nato.int/",
+      "description": {
+        "en": "The DACCC extends NATO air C2 to areas without fixed infrastructure.",
+        "es": "El DACCC extiende el mando y control aereo de la OTAN a zonas sin infraestructura fija."
+      }
+    },
+    {
+      "acronym": "DCIS",
+      "term": "Deployable Communication and Information Systems",
+      "definition": "Transportable CIS capabilities provided by the NCI Agency and NCISG to extend NATO networks and services to deployed headquarters and forces in the field.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/",
+      "description": {
+        "en": "DCIS gives deployed commanders connectivity and services equivalent to static infrastructure.",
+        "es": "Los DCIS dan a los mandos desplegados conectividad y servicios equivalentes a la infraestructura estatica."
+      }
+    },
+    {
+      "acronym": "DIANA",
+      "term": "Defence Innovation Accelerator for the North Atlantic",
+      "definition": "A NATO body that connects defence, government and innovators to accelerate the development and adoption of dual-use emerging technologies for Alliance security.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.diana.nato.int/",
+      "description": {
+        "en": "DIANA runs accelerator programmes and test centres to bring deep-tech innovation to NATO.",
+        "es": "DIANA gestiona programas de aceleracion y centros de prueba para llevar la innovacion de alta tecnologia a la OTAN."
+      }
+    },
+    {
+      "acronym": "DOTMLPFI",
+      "term": "Doctrine, Organization, Training, Materiel, Leadership, Personnel, Facilities and Interoperability",
+      "definition": "The set of capability lines of development used by NATO to analyse and deliver military capability in a balanced and coherent way.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49137.htm",
+      "description": {
+        "en": "DOTMLPFI ensures capabilities are developed across all enabling dimensions, not just equipment.",
+        "es": "DOTMLPFI garantiza que las capacidades se desarrollen en todas las dimensiones habilitadoras, no solo el equipamiento."
+      }
+    },
+    {
+      "acronym": "FMN",
+      "term": "Federated Mission Networking",
+      "definition": "A NATO and partner capability and governance framework that enables rapid establishment of secure, interoperable mission networks by federating national and NATO networks and services.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_119806.htm",
+      "description": {
+        "en": "FMN provides agreed standards and processes so coalition partners can share information from day one of an operation.",
+        "es": "FMN proporciona normas y procesos acordados para que los socios de coalicion compartan informacion desde el primer dia de una operacion."
+      }
+    },
+    {
+      "acronym": "FOB",
+      "term": "Forward Operating Base",
+      "definition": "A secured forward position used to support tactical operations, often hosting deployed CIS and command nodes closer to the area of operations.",
+      "verbatim": false,
+      "sourceId": "aap-06",
+      "sourceUrl": "https://nso.nato.int/nso/nsdd/main/standards/ap-details/1217/EN",
+      "description": {
+        "en": "FOBs extend operational reach and may host deployable NATO communications.",
+        "es": "Las FOB amplian el alcance operativo y pueden albergar comunicaciones desplegables de la OTAN."
+      }
+    },
+    {
+      "acronym": "HVP",
+      "term": "High Value Procurement",
+      "definition": "Category of NCI Agency / NATO procurement covering contracts above defined financial thresholds, subject to more stringent competition, approval and oversight rules.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "HVP actions follow enhanced governance to ensure value for money and fair competition.",
+        "es": "Las acciones HVP siguen una gobernanza reforzada para garantizar la relacion calidad-precio y la competencia justa."
+      }
+    },
+    {
+      "acronym": "ICB",
+      "term": "International Competitive Bidding",
+      "definition": "The standard NATO procurement procedure under which contracts are openly competed among eligible firms from NATO nations to ensure fair and transparent competition.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "ICB is the default competitive method for NATO-funded acquisitions.",
+        "es": "El ICB es el metodo competitivo por defecto para las adquisiciones financiadas por la OTAN."
+      }
+    },
+    {
+      "acronym": "IDIQ",
+      "term": "Indefinite Delivery, Indefinite Quantity",
+      "definition": "A contract type that provides for an indefinite quantity of supplies or services during a fixed period, with deliveries scheduled by placing orders against the contract.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "IDIQ vehicles give flexibility to order goods or services as needs arise.",
+        "es": "Los contratos IDIQ aportan flexibilidad para pedir bienes o servicios segun surjan las necesidades."
+      }
+    },
+    {
+      "acronym": "IFB",
+      "term": "Invitation for Bid",
+      "definition": "A formal solicitation issued in NATO procurement inviting qualified suppliers to submit sealed bids against defined requirements, typically awarded on lowest compliant price.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "An IFB is used when requirements are well defined and price is the main award factor.",
+        "es": "Una IFB se utiliza cuando los requisitos estan bien definidos y el precio es el factor principal de adjudicacion."
+      }
+    },
+    {
+      "acronym": "IMS",
+      "term": "International Military Staff",
+      "definition": "The integrated staff that supports the NATO Military Committee, composed of military personnel from member nations, providing strategic military advice and staff support.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_64557.htm",
+      "description": {
+        "en": "The IMS prepares assessments and plans that underpin Military Committee decisions.",
+        "es": "El IMS prepara evaluaciones y planes que sustentan las decisiones del Comite Militar."
+      }
+    },
+    {
+      "acronym": "IS",
+      "term": "International Staff",
+      "definition": "The civilian staff supporting the work of the North Atlantic Council and its committees, providing advice, analysis and administrative support to NATO decision-making.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_58110.htm",
+      "description": {
+        "en": "The IS supports consensus-building and policy implementation at NATO HQ.",
+        "es": "El IS apoya la construccion de consenso y la implementacion de politicas en la Sede de la OTAN."
+      }
+    },
+    {
+      "acronym": "ISR",
+      "term": "Intelligence, Surveillance and Reconnaissance",
+      "definition": "An activity that synchronizes and integrates the planning and operation of sensors, assets and processing, exploitation and dissemination systems in direct support of current and future operations.",
+      "verbatim": true,
+      "sourceId": "aap-06",
+      "sourceUrl": "https://nso.nato.int/nso/nsdd/main/standards/ap-details/1217/EN",
+      "description": {
+        "en": "ISR delivers the information advantage that underpins NATO decision-making.",
+        "es": "La ISR proporciona la ventaja de informacion que sustenta la toma de decisiones de la OTAN."
+      }
+    },
+    {
+      "acronym": "JFC",
+      "term": "Joint Force Command",
+      "definition": "An operational-level NATO command responsible for planning and conducting joint operations within an assigned area, subordinate to Allied Command Operations.",
+      "verbatim": false,
+      "sourceId": "shape-web",
+      "sourceUrl": "https://shape.nato.int/",
+      "description": {
+        "en": "NATO operates JFCs (e.g. Brunssum, Naples) and Joint Force Command Norfolk for operational command.",
+        "es": "La OTAN opera JFC (p. ej. Brunssum, Napoles) y el Mando de Fuerza Conjunta de Norfolk para el mando operativo."
+      }
+    },
+    {
+      "acronym": "JFCBS",
+      "term": "Joint Force Command Brunssum",
+      "definition": "A NATO operational-level joint force command located at Brunssum, Netherlands, responsible for planning and conducting assigned Alliance operations.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://jfcbs.nato.int/",
+      "description": {
+        "en": "JFCBS commands NATO operations and missions in its assigned area of responsibility.",
+        "es": "JFCBS dirige operaciones y misiones de la OTAN en su area de responsabilidad asignada."
+      }
+    },
+    {
+      "acronym": "JISR",
+      "term": "Joint Intelligence, Surveillance and Reconnaissance",
+      "definition": "The integrated, multi-domain ISR enterprise that collects, processes and shares intelligence across NATO joint forces to support decision superiority.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_111830.htm",
+      "description": {
+        "en": "JISR federates national and NATO ISR capabilities into a coherent capability for commanders.",
+        "es": "JISR federa las capacidades ISR nacionales y de la OTAN en una capacidad coherente para los mandos."
+      }
+    },
+    {
+      "acronym": "LANDCOM",
+      "term": "Allied Land Command",
+      "definition": "NATO's single command for land forces, responsible for the readiness, interoperability and standardization of Alliance land forces; headquartered in Izmir, Turkey.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://lc.nato.int/",
+      "description": {
+        "en": "LANDCOM ensures NATO land forces are ready and able to operate together.",
+        "es": "LANDCOM garantiza que las fuerzas terrestres de la OTAN esten listas y puedan operar juntas."
+      }
+    },
+    {
+      "acronym": "LoA",
+      "term": "Level of Ambition",
+      "definition": "The agreed measure of the scale and types of operations and missions NATO must be able to conduct simultaneously, used to drive force and capability planning.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49202.htm",
+      "description": {
+        "en": "The LoA sets the demand signal for the NATO Defence Planning Process.",
+        "es": "El LoA establece la senal de demanda para el Proceso de Planificacion de la Defensa de la OTAN."
+      }
+    },
+    {
+      "acronym": "MAP",
+      "term": "Membership Action Plan",
+      "definition": "A NATO programme of advice, assistance and practical support tailored to the individual needs of countries wishing to join the Alliance.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_37356.htm",
+      "description": {
+        "en": "MAP helps aspirant nations prepare for the responsibilities of NATO membership.",
+        "es": "El MAP ayuda a las naciones aspirantes a prepararse para las responsabilidades de la adhesion a la OTAN."
+      }
+    },
+    {
+      "acronym": "MARCOM",
+      "term": "Allied Maritime Command",
+      "definition": "NATO's single command for maritime forces, responsible for the readiness and employment of Alliance naval capabilities; headquartered at Northwood, United Kingdom.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://mc.nato.int/",
+      "description": {
+        "en": "MARCOM commands NATO standing naval forces and maritime operations.",
+        "es": "MARCOM dirige las fuerzas navales permanentes y las operaciones maritimas de la OTAN."
+      }
+    },
+    {
+      "acronym": "MC",
+      "term": "Military Committee",
+      "definition": "The senior military authority in NATO, composed of the Chiefs of Defence of member nations, providing consensus-based military advice to the North Atlantic Council and Nuclear Planning Group.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49633.htm",
+      "description": {
+        "en": "The MC is the principal source of military advice to NATO's political leadership.",
+        "es": "El MC es la principal fuente de asesoramiento militar al liderazgo politico de la OTAN."
+      }
+    },
+    {
+      "acronym": "MDO",
+      "term": "Multi-Domain Operations",
+      "definition": "The orchestration of military activities across the land, maritime, air, space and cyberspace domains, and the information environment, to create converging effects at the speed of relevance.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.act.nato.int/activities/multi-domain-operations/",
+      "description": {
+        "en": "MDO is a central concept in NATO's warfare development and future force design.",
+        "es": "Las MDO son un concepto central en el desarrollo de la guerra y el diseno de la fuerza futura de la OTAN."
+      }
+    },
+    {
+      "acronym": "NAC",
+      "term": "North Atlantic Council",
+      "definition": "The principal political decision-making body of NATO, in which member nations consult and take decisions by consensus on all matters affecting their security.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49763.htm",
+      "description": {
+        "en": "The NAC is the only body in NATO that derives its authority explicitly from the North Atlantic Treaty.",
+        "es": "El NAC es el unico organo de la OTAN que deriva su autoridad explicitamente del Tratado del Atlantico Norte."
+      }
+    },
+    {
+      "acronym": "NAEW&CF",
+      "term": "NATO Airborne Early Warning and Control Force",
+      "definition": "The multinational NATO force that operates the Alliance's E-3A AWACS fleet to provide airborne early warning, surveillance and command and control; main operating base at Geilenkirchen, Germany.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_48904.htm",
+      "description": {
+        "en": "The NAEW&CF is one of NATO's few directly owned and operated military capabilities.",
+        "es": "La NAEW&CF es una de las pocas capacidades militares de propiedad y operacion directa de la OTAN."
+      }
+    },
+    {
+      "acronym": "NAF",
+      "term": "NATO Architecture Framework",
+      "definition": "The standardized framework that defines methods and viewpoints for developing, presenting and integrating architectures across NATO and national enterprises to support interoperability and capability development.",
+      "verbatim": false,
+      "sourceId": "naf",
+      "sourceUrl": "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/NATO-Architecture-Framework-v4-1-en.pdf",
+      "description": {
+        "en": "NAF v4 provides the common language for describing NATO architectures.",
+        "es": "NAF v4 proporciona el lenguaje comun para describir las arquitecturas de la OTAN."
+      }
+    },
+    {
+      "acronym": "NAGSMA",
+      "term": "NATO Alliance Ground Surveillance Management Agency",
+      "definition": "The NATO agency responsible for the acquisition and life-cycle management of the Alliance Ground Surveillance (AGS) system.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_48892.htm",
+      "description": {
+        "en": "NAGSMA manages the procurement and support of NATO's AGS capability.",
+        "es": "NAGSMA gestiona la adquisicion y el soporte de la capacidad AGS de la OTAN."
+      }
+    },
+    {
+      "acronym": "NAHEMA",
+      "term": "NATO Helicopter Management Agency",
+      "definition": "The NATO agency responsible for the management of the NH90 helicopter programme on behalf of participating nations.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nahema.nato.int/",
+      "description": {
+        "en": "NAHEMA manages development, production and in-service support of the NH90 helicopter.",
+        "es": "NAHEMA gestiona el desarrollo, la produccion y el soporte en servicio del helicoptero NH90."
+      }
+    },
+    {
+      "acronym": "NAPMA",
+      "term": "NATO Airborne Early Warning and Control Programme Management Agency",
+      "definition": "The NATO agency responsible for the acquisition, modernization and life-cycle management of the NATO AWACS (E-3A) fleet.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.napma.nato.int/",
+      "description": {
+        "en": "NAPMA manages upgrades and support of the Alliance's airborne early warning capability.",
+        "es": "NAPMA gestiona las mejoras y el soporte de la capacidad de alerta temprana aerea de la Alianza."
+      }
+    },
+    {
+      "acronym": "NATO",
+      "term": "North Atlantic Treaty Organization",
+      "definition": "An intergovernmental political and military alliance of European and North American countries, established by the North Atlantic Treaty of 1949, founded on the principle of collective defence.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/",
+      "description": {
+        "en": "NATO's core purpose is to guarantee the freedom and security of its members by political and military means.",
+        "es": "El proposito central de la OTAN es garantizar la libertad y la seguridad de sus miembros por medios politicos y militares."
+      }
+    },
+    {
+      "acronym": "NC",
+      "term": "NATO Confidential",
+      "definition": "A NATO security classification level applied to information whose unauthorized disclosure would be damaging to the interests of NATO.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_69275.htm",
+      "description": {
+        "en": "NC is one of NATO's four security classification levels.",
+        "es": "NC es uno de los cuatro niveles de clasificacion de seguridad de la OTAN."
+      }
+    },
+    {
+      "acronym": "NCI Agency",
+      "term": "NATO Communications and Information Agency",
+      "definition": "NATO's principal C4ISR and cyber services provider, delivering and operating secure communications, information systems and technology services for the Alliance; the same body as the NCIA.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/",
+      "description": {
+        "en": "Commonly written as both NCI Agency and NCIA; it is NATO's technology and cyber hub.",
+        "es": "Se escribe comunmente como NCI Agency y NCIA; es el centro tecnologico y cibernetico de la OTAN."
+      }
+    },
+    {
+      "acronym": "NCIA",
+      "term": "NATO Communications and Information Agency",
+      "definition": "The agency that acquires, deploys, operates and defends NATO's communications and information systems, providing C4ISR, cyber and technology services to the Alliance; headquartered in Brussels with a major site in The Hague.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/about-us.html",
+      "description": {
+        "en": "The NCI Agency is NATO's main technology and cyber services provider.",
+        "es": "La Agencia NCI es el principal proveedor de servicios tecnologicos y ciberneticos de la OTAN."
+      }
+    },
+    {
+      "acronym": "NCIRC",
+      "term": "NATO Computer Incident Response Capability",
+      "definition": "NATO's capability for detecting, responding to and recovering from cyber security incidents affecting NATO networks, operated by the NCI Agency.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/about-us/cyber-security.html",
+      "description": {
+        "en": "NCIRC provides centralized cyber defence protection for NATO's networks.",
+        "es": "NCIRC proporciona proteccion centralizada de ciberdefensa para las redes de la OTAN."
+      }
+    },
+    {
+      "acronym": "NCISG",
+      "term": "NATO Communications and Information Systems Group",
+      "definition": "A NATO military unit that provides deployable CIS and signal support to NATO commands and forces, ensuring connectivity for deployed headquarters; subordinate to Allied Command Operations.",
+      "verbatim": false,
+      "sourceId": "shape-web",
+      "sourceUrl": "https://shape.nato.int/",
+      "description": {
+        "en": "NCISG fields the signal battalions that deploy NATO's tactical and operational communications.",
+        "es": "NCISG aporta los batallones de transmisiones que despliegan las comunicaciones tacticas y operativas de la OTAN."
+      }
+    },
+    {
+      "acronym": "NCS",
+      "term": "NATO Command Structure",
+      "definition": "The permanent, integrated military command structure of NATO, comprising the strategic, operational and tactical-level commands manned by personnel from member nations.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_50110.htm",
+      "description": {
+        "en": "The NCS provides NATO's standing command and control framework, distinct from the NATO Force Structure.",
+        "es": "La NCS proporciona el marco permanente de mando y control de la OTAN, distinto de la Estructura de Fuerzas."
+      }
+    },
+    {
+      "acronym": "NCSC",
+      "term": "NATO Cyber Security Centre",
+      "definition": "The NCI Agency centre responsible for protecting NATO's networks, providing cyber security services, monitoring and incident response across the Alliance.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/about-us/cyber-security.html",
+      "description": {
+        "en": "The NCSC is the operational hub for defending NATO's information infrastructure.",
+        "es": "El NCSC es el centro operativo para defender la infraestructura de informacion de la OTAN."
+      }
+    },
+    {
+      "acronym": "NDPP",
+      "term": "NATO Defence Planning Process",
+      "definition": "The framework through which NATO identifies required capabilities and promotes their coherent development and acquisition by Allies to meet the Alliance's level of ambition.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49202.htm",
+      "description": {
+        "en": "The NDPP harmonizes national defence plans with NATO's collective capability needs.",
+        "es": "El NDPP armoniza los planes nacionales de defensa con las necesidades colectivas de capacidad de la OTAN."
+      }
+    },
+    {
+      "acronym": "NETMA",
+      "term": "NATO Eurofighter and Tornado Management Agency",
+      "definition": "The NATO agency responsible for the management of the Eurofighter and Tornado weapon system programmes on behalf of participating nations.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.netma.nato.int/",
+      "description": {
+        "en": "NETMA manages procurement and in-service support of the Eurofighter and Tornado fleets.",
+        "es": "NETMA gestiona la adquisicion y el soporte en servicio de las flotas Eurofighter y Tornado."
+      }
+    },
+    {
+      "acronym": "NISP",
+      "term": "NATO Interoperability Standards and Profiles",
+      "definition": "The NATO catalogue (published as ADatP-34) of mandatory and candidate standards and interoperability profiles to be applied in the procurement and development of NATO C3 systems.",
+      "verbatim": false,
+      "sourceId": "nisp",
+      "sourceUrl": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+      "description": {
+        "en": "The NISP is the reference for ensuring technical interoperability of NATO information systems.",
+        "es": "El NISP es la referencia para garantizar la interoperabilidad tecnica de los sistemas de informacion de la OTAN."
+      }
+    },
+    {
+      "acronym": "NISRF",
+      "term": "NATO Intelligence, Surveillance and Reconnaissance Force",
+      "definition": "The NATO force command that integrates AGS, AWACS and related capabilities to deliver joint ISR for the Alliance; based at Sigonella, Italy.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_111830.htm",
+      "description": {
+        "en": "The NISRF brings NATO's airborne ISR capabilities under a single force command.",
+        "es": "La NISRF reune las capacidades ISR aerotransportadas de la OTAN bajo un unico mando de fuerza."
+      }
+    },
+    {
+      "acronym": "NPG",
+      "term": "Nuclear Planning Group",
+      "definition": "The senior NATO body on nuclear policy, in which member nations (except those that opt out) participate in consultations and decision-making on the Alliance's nuclear deterrence posture.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_50069.htm",
+      "description": {
+        "en": "The NPG provides the forum for Allied consultation on nuclear deterrence matters.",
+        "es": "El NPG proporciona el foro para la consulta aliada sobre asuntos de disuasion nuclear."
+      }
+    },
+    {
+      "acronym": "NR",
+      "term": "NATO Restricted",
+      "definition": "A NATO security classification level applied to information whose unauthorized disclosure would be disadvantageous to the interests of NATO.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_69275.htm",
+      "description": {
+        "en": "NR is the lowest of NATO's four classified security levels.",
+        "es": "NR es el mas bajo de los cuatro niveles de seguridad clasificados de la OTAN."
+      }
+    },
+    {
+      "acronym": "NRF",
+      "term": "NATO Response Force",
+      "definition": "A highly ready and technologically advanced multinational force comprising land, air, maritime and special operations components that the Alliance can deploy quickly wherever needed.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_49755.htm",
+      "description": {
+        "en": "The NRF provides NATO with a rapid military response capability and a vehicle for transformation.",
+        "es": "La NRF proporciona a la OTAN una capacidad de respuesta militar rapida y un vehiculo para la transformacion."
+      }
+    },
+    {
+      "acronym": "NS",
+      "term": "NATO Secret",
+      "definition": "A NATO security classification level applied to information whose unauthorized disclosure would be seriously damaging to the interests of NATO.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_69275.htm",
+      "description": {
+        "en": "NS is a high classification level used for sensitive operational and policy information.",
+        "es": "NS es un nivel de clasificacion alto utilizado para informacion operativa y de politica sensible."
+      }
+    },
+    {
+      "acronym": "NSPA",
+      "term": "NATO Support and Procurement Agency",
+      "definition": "NATO's principal acquisition, logistics, support and services agency, providing integrated multinational support and procurement solutions to Allies; headquartered in Capellen, Luxembourg.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nspa.nato.int/",
+      "description": {
+        "en": "NSPA delivers life-cycle logistics, procurement and support services across NATO programmes.",
+        "es": "NSPA presta servicios de logistica de ciclo de vida, adquisicion y soporte en los programas de la OTAN."
+      }
+    },
+    {
+      "acronym": "NU",
+      "term": "NATO Unclassified",
+      "definition": "A NATO information marking applied to official information that is not classified but is intended for use within NATO and not for unrestricted public release.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_69275.htm",
+      "description": {
+        "en": "NU information is releasable within NATO contexts under defined handling conditions.",
+        "es": "La informacion NU es divulgable en contextos de la OTAN bajo condiciones de manejo definidas."
+      }
+    },
+    {
+      "acronym": "PED",
+      "term": "Processing, Exploitation and Dissemination",
+      "definition": "The intelligence functions of converting collected data into usable intelligence and delivering it to consumers; a core element of the ISR enterprise.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_111830.htm",
+      "description": {
+        "en": "PED turns raw sensor collection into actionable intelligence for commanders.",
+        "es": "PED convierte la recoleccion bruta de sensores en inteligencia accionable para los mandos."
+      }
+    },
+    {
+      "acronym": "PfP",
+      "term": "Partnership for Peace",
+      "definition": "A NATO programme of bilateral cooperation between NATO and individual partner countries, allowing partners to build relationships and tailor cooperation with the Alliance.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_50349.htm",
+      "description": {
+        "en": "PfP enables practical security cooperation and interoperability with non-member states.",
+        "es": "La PfP permite la cooperacion practica en seguridad y la interoperabilidad con Estados no miembros."
+      }
+    },
+    {
+      "acronym": "QRA",
+      "term": "Quick Reaction Alert",
+      "definition": "The posture of having armed aircraft on continuous standby to launch within minutes to intercept and identify unknown or hostile aircraft, central to NATO air policing.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://ac.nato.int/",
+      "description": {
+        "en": "QRA is the readiness state that enables NATO's 24/7 air policing mission.",
+        "es": "La QRA es el estado de alerta que permite la mision de policia aerea 24/7 de la OTAN."
+      }
+    },
+    {
+      "acronym": "RFBV",
+      "term": "Request for Best Value",
+      "definition": "A NATO/NCI Agency solicitation method seeking offers that provide the best combination of price and technical merit rather than lowest price alone.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "An RFBV is used where quality and value, not just cost, determine the award.",
+        "es": "Una RFBV se utiliza cuando la calidad y el valor, no solo el coste, determinan la adjudicacion."
+      }
+    },
+    {
+      "acronym": "RFI",
+      "term": "Request for Information",
+      "definition": "A solicitation issued to gather market information and supplier capabilities prior to a procurement, without constituting a commitment to buy.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "An RFI helps NATO understand the market before launching a formal competition.",
+        "es": "Una RFI ayuda a la OTAN a entender el mercado antes de lanzar una competencia formal."
+      }
+    },
+    {
+      "acronym": "RFP",
+      "term": "Request for Proposal",
+      "definition": "A formal solicitation inviting suppliers to submit technical and price proposals against stated requirements, typically evaluated on a combination of factors.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "An RFP is used for more complex acquisitions where solutions and approach matter.",
+        "es": "Una RFP se utiliza para adquisiciones mas complejas donde importan las soluciones y el enfoque."
+      }
+    },
+    {
+      "acronym": "RFQ",
+      "term": "Request for Quotation",
+      "definition": "A solicitation inviting suppliers to provide price quotations for defined goods or services, typically used for lower-value or well-specified requirements.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/business.html",
+      "description": {
+        "en": "An RFQ is used when the requirement is clear and price is the main consideration.",
+        "es": "Una RFQ se utiliza cuando el requisito es claro y el precio es la consideracion principal."
+      }
+    },
+    {
+      "acronym": "RMP",
+      "term": "Recognized Maritime Picture",
+      "definition": "A continuously maintained, fused display of maritime tracks and information providing situational awareness of the maritime domain to commanders.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://mc.nato.int/",
+      "description": {
+        "en": "The RMP gives NATO maritime commanders a shared, near-real-time operating picture.",
+        "es": "La RMP da a los mandos maritimos de la OTAN una imagen operativa compartida y casi en tiempo real."
+      }
+    },
+    {
+      "acronym": "SAA",
+      "term": "Security Accreditation Authority",
+      "definition": "The body responsible for accrediting NATO communication and information systems, authorizing them to handle classified information after assessing and accepting the residual security risk.",
+      "verbatim": false,
+      "sourceId": "nisp",
+      "sourceUrl": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+      "description": {
+        "en": "The SAA grants the authorization to operate after a system meets security requirements.",
+        "es": "La SAA concede la autorizacion para operar despues de que un sistema cumpla los requisitos de seguridad."
+      }
+    },
+    {
+      "acronym": "SACEUR",
+      "term": "Supreme Allied Commander Europe",
+      "definition": "The NATO strategic commander who heads Allied Command Operations and is responsible for the planning and conduct of all Alliance military operations; based at SHAPE.",
+      "verbatim": false,
+      "sourceId": "shape-web",
+      "sourceUrl": "https://shape.nato.int/",
+      "description": {
+        "en": "SACEUR is one of NATO's two strategic commanders and a key military-strategic authority.",
+        "es": "SACEUR es uno de los dos comandantes estrategicos de la OTAN y una autoridad militar-estrategica clave."
+      }
+    },
+    {
+      "acronym": "SATCOM",
+      "term": "Satellite Communications",
+      "definition": "Communications services provided via satellite that give NATO beyond-line-of-sight connectivity for deployed and strategic command and control.",
+      "verbatim": false,
+      "sourceId": "ajp-6",
+      "sourceUrl": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-communication-and-information-systems-ajp-6",
+      "description": {
+        "en": "SATCOM is essential for reaching deployed forces beyond terrestrial networks.",
+        "es": "SATCOM es esencial para alcanzar a las fuerzas desplegadas mas alla de las redes terrestres."
+      }
+    },
+    {
+      "acronym": "SHAPE",
+      "term": "Supreme Headquarters Allied Powers Europe",
+      "definition": "The headquarters of Allied Command Operations, located in Mons, Belgium, from which SACEUR directs all NATO operations.",
+      "verbatim": false,
+      "sourceId": "shape-web",
+      "sourceUrl": "https://shape.nato.int/",
+      "description": {
+        "en": "SHAPE is the strategic-level operational headquarters of NATO.",
+        "es": "SHAPE es el cuartel general operativo de nivel estrategico de la OTAN."
+      }
+    },
+    {
+      "acronym": "SIEM",
+      "term": "Security Information and Event Management",
+      "definition": "A cyber security technology that aggregates, correlates and analyses log and event data from across an enterprise to detect, alert on and support response to security incidents.",
+      "verbatim": false,
+      "sourceId": "ncia-web",
+      "sourceUrl": "https://www.ncia.nato.int/about-us/cyber-security.html",
+      "description": {
+        "en": "SIEM platforms are central to NATO's cyber monitoring and incident detection.",
+        "es": "Las plataformas SIEM son centrales para la monitorizacion cibernetica y la deteccion de incidentes de la OTAN."
+      }
+    },
+    {
+      "acronym": "SSRS",
+      "term": "System Security Requirements Statement",
+      "definition": "A formal document defining the security requirements that a NATO communication and information system must meet to be accredited and authorized to operate.",
+      "verbatim": false,
+      "sourceId": "nisp",
+      "sourceUrl": "https://nhqc3s.hq.nato.int/apps/nisp/NISP_Baseline_16_Catalogue_5SEP2024_enclosure_only.pdf",
+      "description": {
+        "en": "The SSRS is a key artefact in the NATO security accreditation process.",
+        "es": "El SSRS es un artefacto clave en el proceso de acreditacion de seguridad de la OTAN."
+      }
+    },
+    {
+      "acronym": "STANAG",
+      "term": "Standardization Agreement",
+      "definition": "A NATO document that records an agreement among member nations to adopt common processes, procedures, terms, conditions or equipment standards to achieve interoperability.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://nso.nato.int/nso/home/main/home",
+      "description": {
+        "en": "STANAGs are the principal instruments of NATO standardization and interoperability.",
+        "es": "Los STANAG son los principales instrumentos de normalizacion e interoperabilidad de la OTAN."
+      }
+    },
+    {
+      "acronym": "STO",
+      "term": "Science and Technology Organization",
+      "definition": "NATO's body responsible for conducting and promoting cooperative defence research and technology to support Alliance capability development and decision-making.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.sto.nato.int/",
+      "description": {
+        "en": "The STO networks Allied scientists to deliver decisive science and technology advantage.",
+        "es": "La STO conecta a cientificos aliados para ofrecer una ventaja decisiva en ciencia y tecnologia."
+      }
+    },
+    {
+      "acronym": "STRIKFORNATO",
+      "term": "Naval Striking and Support Forces NATO",
+      "definition": "NATO's premier maritime battle staff and the Alliance's primary link for integrating US and Allied carrier strike and amphibious forces into NATO operations; headquartered in Oeiras, Portugal.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://sfn.nato.int/",
+      "description": {
+        "en": "STRIKFORNATO provides a rapidly deployable, scalable maritime command capability.",
+        "es": "STRIKFORNATO proporciona una capacidad de mando maritimo desplegable rapidamente y escalable."
+      }
+    },
+    {
+      "acronym": "TACSAT",
+      "term": "Tactical Satellite Communications",
+      "definition": "Satellite communications optimized for tactical users, providing mobile, beyond-line-of-sight voice and data connectivity to deployed forces.",
+      "verbatim": false,
+      "sourceId": "ajp-6",
+      "sourceUrl": "https://www.gov.uk/government/publications/allied-joint-doctrine-for-communication-and-information-systems-ajp-6",
+      "description": {
+        "en": "TACSAT gives small, mobile units reliable connectivity in the field.",
+        "es": "TACSAT da a las unidades pequenas y moviles conectividad fiable sobre el terreno."
+      }
+    },
+    {
+      "acronym": "TEMPEST",
+      "term": "Compromising Emanations security standard (TEMPEST)",
+      "definition": "The codename and set of standards for protecting equipment and facilities against the leakage of classified information through unintentional electromagnetic emanations.",
+      "verbatim": false,
+      "sourceId": "nato-web",
+      "sourceUrl": "https://www.nato.int/cps/en/natohq/topics_69275.htm",
+      "description": {
+        "en": "TEMPEST measures prevent eavesdropping on classified systems via stray emissions.",
+        "es": "Las medidas TEMPEST evitan la interceptacion de sistemas clasificados a traves de emisiones parasitas."
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ncia": "https://www.ncia.nato.int/ns#",
+    "name": {
+      "@container": "@language"
+    },
+    "title": {
+      "@container": "@language"
+    },
+    "description": {
+      "@container": "@language"
+    },
+    "label": {
+      "@container": "@language"
+    },
+    "note": {
+      "@container": "@language"
+    }
+  },
+  "@id": "ncia:naf",
+  "@type": "Dataset",
+  "ncia:generated": "2026-06-24",
+  "@graph": [
+    {
+      "@id": "ncia:naf/component/Methodology",
+      "@type": "ncia:ArchitectureComponent",
+      "name": {
+        "en": "Methodology",
+        "es": "Metodología"
+      },
+      "description": {
+        "en": "Guidance for developing architectures and running architecture projects (the Architecture Development Method).",
+        "es": "Guía para desarrollar arquitecturas y ejecutar proyectos de arquitectura (Método de Desarrollo de Arquitectura)."
+      }
+    },
+    {
+      "@id": "ncia:naf/component/Viewpoints",
+      "@type": "ncia:ArchitectureComponent",
+      "name": {
+        "en": "Viewpoints",
+        "es": "Puntos de Vista"
+      },
+      "description": {
+        "en": "Conventions for the construction, interpretation and use of architecture views to communicate the enterprise architecture to different stakeholders.",
+        "es": "Convenciones para la construcción, interpretación y uso de vistas de arquitectura para comunicar la arquitectura empresarial a distintos interesados."
+      }
+    },
+    {
+      "@id": "ncia:naf/component/MetaModel",
+      "@type": "ncia:ArchitectureComponent",
+      "name": {
+        "en": "Meta-Model (NMM)",
+        "es": "Meta-Modelo (NMM)"
+      },
+      "description": {
+        "en": "The NATO Meta-Model: commercial meta-models (UAF, ArchiMate) aligned with NATO policy that define the elements and relationships used in views.",
+        "es": "El Meta-Modelo OTAN: meta-modelos comerciales (UAF, ArchiMate) alineados con la política OTAN que definen los elementos y relaciones usados en las vistas."
+      }
+    },
+    {
+      "@id": "ncia:naf/component/Supporting",
+      "@type": "ncia:ArchitectureComponent",
+      "name": {
+        "en": "Supporting Material",
+        "es": "Material de Apoyo"
+      },
+      "description": {
+        "en": "Glossary, references, bibliography and modelling guidelines (UAF DMM and ArchiMate).",
+        "es": "Glosario, referencias, bibliografía y guías de modelado (UAF DMM y ArchiMate)."
+      }
+    }
+  ]
+}
